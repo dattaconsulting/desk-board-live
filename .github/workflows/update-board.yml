@@ -1,1 +1,81 @@
+name: Update news board
 
+# Keeps Jay's News Portal (LED Ticker Board) fresh with zero fleet
+# resources: this Action runs entirely inside GitHub on the built-in
+# GITHUB_TOKEN. It rebuilds index.html from Google News RSS, StockTwits
+# trending and Open-Meteo weather (tools/build_board.py), commits the
+# fallback state back to main, and publishes the page to gh-pages,
+# which GitHub Pages serves at
+# https://dattaconsulting.github.io/desk-board-live/
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - ".github/workflows/update-board.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: board-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Build the board
+        run: python3 tools/build_board.py --out "$RUNNER_TEMP/board/index.html"
+
+      - name: Commit fallback state back to main (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/state
+          if git diff --cached --quiet; then
+            echo "State unchanged; nothing to commit."
+          else
+            git commit -m "Board state $(TZ=America/New_York date +'%Y-%m-%d %-I:%M %p ET')"
+            git push origin HEAD:main
+          fi
+
+      - name: Publish page to gh-pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          PUB="$RUNNER_TEMP/pages"
+          mkdir -p "$PUB"
+          cd "$PUB"
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git fetch -q --depth 1 origin gh-pages
+          git checkout -q -B gh-pages FETCH_HEAD
+          cp "$RUNNER_TEMP/board/index.html" index.html
+          git add index.html
+          if git diff --cached --quiet; then
+            echo "Page unchanged; nothing to publish."
+            exit 0
+          fi
+          git commit -m "Board refresh $(TZ=America/New_York date +'%Y-%m-%d %-I:%M %p ET')"
+          git push origin gh-pages
