@@ -1,11 +1,18 @@
 {
-  "generated": "Wednesday, December 30, 2026 \u00b7 9:30 PM ET",
-  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida  \u2022  FSU FOOTBALL: FSU Football's 5 biggest needs in transfer portal  \u2022  FSU MEN'S BASKETBALL: What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $TLT $PLTR $BIDU $MRNA $BB $PANW $COIN $WULF  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes  \u2022  AI MODEL HEADLINES: DeepSeek and Doubao quietly modified their business licenses.",
+  "generated": "Wednesday, December 30, 2026 \u00b7 9:50 PM ET",
+  "ticker": "US HEADLINES: Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News  \u2022  TALLAHASSEE LOCAL NEWS: Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida  \u2022  FSU FOOTBALL: FSU Football's 5 biggest needs in transfer portal  \u2022  FSU MEN'S BASKETBALL: What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $PLTR $BIDU $TLT $PANW $MRNA $ZS $USO $S  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes  \u2022  AI MODEL HEADLINES: DeepSeek and Doubao quietly modified their business licenses.",
   "desks": [
     {
       "name": "US Headlines",
       "type": "rss",
       "items": [
+        {
+          "title": "Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlNDVk5nWHZiMXpUNFowVVVZa084bHdFaDZnUzRTYVVBT2hxRUhSNzZSLXpKWEFpTnZIN24xVS1kT3p2QTREamRhemRYNWp2bHRQM0ZWQWVYaEY0MlQxX0dGMmNkS2wxZm5JcFBaOGpwVzctZnp2OHdMOER1Q0tsNXBINDhpQTZDX01XcUYydF9tMXZSOWxpWF9Xbm9xME92VEhTWGhiN1pwYTljSjVKTm94UEZFMjV0LTF1Wkh2bjJUelVSSm5fSjdyWFVfZw?oc=5",
+          "source": "U.S. News & World Report",
+          "when": "Wed 2:41 PM",
+          "ts": 1798659660.0
+        },
         {
           "title": "Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pYmdDNHlwVE5HeWF0T2FkRDQ0SmhVeUxwVDZ6YXd2bGxXZldGYTR2aEN2bVY3d3Rad1NaYXFQYzJGNzJTVl9HNDhtd21ENmMxelBpSHY2M3cxbjRHUGZ6dzVyZVRaalV6WDZKSXVyNWd1TEFncWlN?oc=5",
@@ -19,13 +26,6 @@
           "source": "Reno Gazette Journal",
           "when": "Wed 1:11 PM",
           "ts": 1798654260.0
-        },
-        {
-          "title": "Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlNDVk5nWHZiMXpUNFowVVVZa084bHdFaDZnUzRTYVVBT2hxRUhSNzZSLXpKWEFpTnZIN24xVS1kT3p2QTREamRhemRYNWp2bHRQM0ZWQWVYaEY0MlQxX0dGMmNkS2wxZm5JcFBaOGpwVzctZnp2OHdMOER1Q0tsNXBINDhpQTZDX01XcUYydF9tMXZSOWxpWF9Xbm9xME92VEhTWGhiN1pwYTljSjVKTm94UEZFMjV0LTF1Wkh2bjJUelVSSm5fSjdyWFVfZw?oc=5",
-          "source": "U.S. News & World Report",
-          "when": "Wed 2:41 PM",
-          "ts": 1798659660.0
         },
         {
           "title": "Check out Ohio's best colleges, ranked by U.S. News",
@@ -117,11 +117,11 @@
           "ts": 1798655658.0
         },
         {
-          "title": "Louisville 44-20 Florida State (Oct 9, 2026) Final Score",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGhWZFQ4cUh5aXlxTlp5RVR1Uk10NHF2VTJjWFJtYXgxOTNURTVpcFJkdGdvVnVKSUhIY3dvLUU5dFZwcXVLdk02cFdQdjJhYThoaEFkSV9Va1l5dzNPbmoyY3VOeHktR3Q1c0tobE1GeVh1b0xtLXBUbmJIX1UwLW05ZnZOTTVIcV93?oc=5",
-          "source": "ESPN",
-          "when": "Mon 7:20 PM",
-          "ts": 1769473257.0
+          "title": "Noles News: ESPN ranks Glenn Schumann as seventh-best hire of 2026 college football coaching carousel",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQThURDM4R1NNV3NXRzcyV0Zhdk1za2xsdzNWdVBUNGFySGZaanZlcjBScWtXR2FmS0R2SzhVdnZUc3ZleG04ejhScXVfTUprc0ZsUkNHMmlVSVRwZFBvRUE4ZjNGTzR5UXBhY3dvb0cxMF81R1F4dk9WWnhoVEczZUw3SU0yVTdHS1k4WHNzbVNrTlhHX2lSLWxaX2twNnhicHlyag?oc=5",
+          "source": "Tomahawk Nation",
+          "when": "Wed 6:00 AM",
+          "ts": 1798628400.0
         }
       ]
     },
@@ -158,11 +158,11 @@
           "ts": 1798475694.0
         },
         {
-          "title": "Kam Taylor scores 30 to lead short-handed Seminoles past Syracuse, 67-53",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNFNkMkRqUWhPYlRmNk9Sel82RkJ3dGpxSnN4WFM1eDd4ODdOeXBLcDNBUXdLdTlWNEN0Q2tPdVR6dUNFTEhaTnFLMVIySDhaZnBXbllnYjlXSGdEQVU4UDlfQ0gzOFpEMjI0cTlwUEZZa1pKUmJGcXB1ZGNhUUFEQm9uNmRjM0loNkllVVhHWlk2ODdyZEMzVGNxeHFxUUthUTA5UzVYNENfMlIxVVRPTFZZeXJVeURlZnlGeGNEdWs1NGowWVE?oc=5",
-          "source": "On3",
-          "when": "Tue 8:26 PM",
-          "ts": 1798594009.0
+          "title": "Grade Syracuse basketball performance at Florida State, vote on player of game",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlBjV282SEwwNTI1MXNsTE1JUEtLUFplamNXWDNQWUxkQUp5ZThRc2h2bDlySF80QjBCcU9IUVJwV1JSV2NtZ1FiMEtaN21QVTZGRXUtNFl6TV9WQVdMQ3RCWTFzd0RRTk9aNDdSTjd4ZWlYX016Umh6ak1tVnNnLWZrdEpiSGQwN0VKY19wcDNTWTBhWWpmYkdqSEM0QktVMjh0OGluM2xza1RQczBhMFJiTmtmSHE5Z0lybURLM3gtdWhIX1Q4YlkyVU8?oc=5",
+          "source": "Syracuse.com",
+          "when": "Tue 8:10 PM",
+          "ts": 1798593000.0
         }
       ]
     },
@@ -226,11 +226,11 @@
           "ts": 1798476679.0
         },
         {
-          "title": "Panthers troll Colin Cowherd after beating Steelers: \u2018Surprise, surprise\u2019",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEVTalR3Z0tzWFh2SnZPOTdEekJHRWJ3M0JWa3BkSWVnajZBM0prMGRqOG1NczVFTjB5TXY5eE81QzJQbXpUSEtQb1E4ckxwREotV1FXUE9pcnBEZ195UnBhbEhrYmFTSGQ4UUlGenJ3NmRwMFJkQlQ0UUQ2dU9vdmtYdWdJRmlnT3hJZldpZTdlZw?oc=5",
-          "source": "Awful Announcing",
-          "when": "Sun 9:01 PM",
-          "ts": 1798423282.0
+          "title": "3 encouraging trends from Panthers' win over Steelers that could define January",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFpVMTBXWk1fM1J2X19mcGxrNDBmdGN5OHAwNEJQTG12Z05jbHZ1LVVRdDdndXJJWU9fZExVYjR0NmRQRFZkQXpSM3RFcm9VLUhEWkV6VE9qRkROS0luczVLS2QtTHZSTVB5LVlhbFV0b2JxZS1wZ2dJdWFoRFRuVzVJVWVnc1ZFZVJ1b3dndk9jYTJRSC1mMGl2QTdTTzIxUnF2eV9R?oc=5",
+          "source": "Cat Crave",
+          "when": "Mon 10:00 AM",
+          "ts": 1798470052.0
         },
         {
           "title": "Bryce Young is mastering the art Carolina Panthers need most in the playoffs",
@@ -240,11 +240,11 @@
           "ts": 1798563601.0
         },
         {
-          "title": "Sammy Brown on Day 2 could bring some athleticism to the Panthers linebacking corps",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDYxNzRFYXcyLXRoY2lTVUJhTVlJZWNsWXZONHNtYkktTmtqQXE3cy1Mc09jTDMyRWxGLXRBREdZSWpGV1l6OXJEYTUwMktTaFZqMjVOT2NXZjBTQ2UxbWtrbUxsdzRsUFYybnB5YXk2LVRIb3JBQ3dEdVM5cUxwS2pQa0xvclJ3ajlLQy1hVlJicTFUdm1LZnRJeno0Y3VBSlNkcm1NcG9qVWJlMlhCVmJIT1d2R1lMbjMxekdZVlpZUQ?oc=5",
-          "source": "Cat Scratch Reader",
-          "when": "Tue 7:00 AM",
-          "ts": 1798545600.0
+          "title": "Panthers 25-14 Eagles (Oct 18, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QWjFDS0lSSEJPazE1LVBXMUdQU1Q5MHhJc1lFOXBKTldyeFZpMm9kT2lmd1ppMXNyWXhwN1NTRDhleTVkVUx3YnZLalE0WWhaMDhBa0cyZnlvMk1qR0ROeGMtT2laMFJ5akJ3V3g2TWNUQQ?oc=5",
+          "source": "ESPN",
+          "when": "Thu 9:07 PM",
+          "ts": 1778807261.0
         }
       ]
     },
@@ -295,11 +295,6 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "TLT",
-          "title": "iShares 20+ Year Treasury Bond ETF",
-          "watchlist_count": 31863
-        },
-        {
           "symbol": "PLTR",
           "title": "Palantir Technologies Inc",
           "watchlist_count": 326601
@@ -307,17 +302,12 @@
         {
           "symbol": "BIDU",
           "title": "Baidu Inc - ADR",
-          "watchlist_count": 66576
+          "watchlist_count": 66577
         },
         {
-          "symbol": "MRNA",
-          "title": "Moderna Inc",
-          "watchlist_count": 118433
-        },
-        {
-          "symbol": "BB",
-          "title": "BlackBerry Ltd",
-          "watchlist_count": 153036
+          "symbol": "TLT",
+          "title": "iShares 20+ Year Treasury Bond ETF",
+          "watchlist_count": 31863
         },
         {
           "symbol": "PANW",
@@ -325,14 +315,9 @@
           "watchlist_count": 42434
         },
         {
-          "symbol": "COIN",
-          "title": "Coinbase Global Inc",
-          "watchlist_count": 139427
-        },
-        {
-          "symbol": "WULF",
-          "title": "TeraWulf Inc",
-          "watchlist_count": 32885
+          "symbol": "MRNA",
+          "title": "Moderna Inc",
+          "watchlist_count": 118436
         },
         {
           "symbol": "ZS",
@@ -345,14 +330,29 @@
           "watchlist_count": 75843
         },
         {
+          "symbol": "S",
+          "title": "SentinelOne Inc",
+          "watchlist_count": 33282
+        },
+        {
+          "symbol": "BB",
+          "title": "BlackBerry Ltd",
+          "watchlist_count": 153037
+        },
+        {
           "symbol": "JASMY.X",
           "title": "JasmyCoin",
           "watchlist_count": 25360
         },
         {
-          "symbol": "XLE",
-          "title": "Energy Select Sector SPDR Fund",
-          "watchlist_count": 24955
+          "symbol": "JLHL",
+          "title": "Julong Holding Ltd. - Ordinary Shares - Class A",
+          "watchlist_count": 1193
+        },
+        {
+          "symbol": "BONK.X",
+          "title": "Bonk",
+          "watchlist_count": 15611
         }
       ]
     },
@@ -368,6 +368,13 @@
           "ts": 1798664652.0
         },
         {
+          "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObG50SGRGcHVRQWRvSW1aV3VmSGJQNmhFODBtenFrTjI3d0dqS1c5MUdZQl9OV1d6T29iSXR3eUFzZjEwc2xNUTNRMUJZVHNOQXZIY3VuZlRWUFJ2OTlUNEJDd3VncnBtUTV5RGx1eUhjSXp2Y3lyVTlJQ2NpdGQwczEtUS1JVFNDbllVN1lSNWk1LVplaXN1TVhqc0ltZEhS?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Wed 9:50 PM",
+          "ts": 1798685401.0
+        },
+        {
           "title": "Tokyo and Some Other Asian Markets Are Closed for a Holiday, While Those That Are Open Trade Mixed",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUXFReG5ITVZpVVFfcmhzSzFqWGJ6ZVRhUG5wRGN6YW1FQ2JjVGxxdkdSTS15cWRpZ21fVlZBelIzcVMxWk51X3Y1NmppMW9RNnYtWThjeGU4b2hhN0FNZ0QxeXRSZEhBdlFYdlg1bmJaMHctdGV1OTRaVHJkanRiZ3dRSVA0Q0NPbTd5cjlkV1oxblNTNlFuMldhczhSczRoRkhmd1hyaEdpVjRIUFk0Y3h5eUV0WGdvTm9nQU93UG1zeXBiQWJyLUhpNVhHcVFtSndtb0xxc0xDTW91OGVLR0pGMzRCZ2pGMkE?oc=5",
           "source": "U.S. News & World Report",
@@ -375,18 +382,11 @@
           "ts": 1798683000.0
         },
         {
-          "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQlpMQW8xeElZYWRPSWZQTU1GWElXUGI4VjVWTmNqRDY1V2JEbEEzTkdPeURyTzFuSHRfRXdjRDFsY3B3Zlhuci1rQzE5ZTVpd0M3ZnhGNE0wRzdudXpJbm5WYWxJOWdmSmJhTlNGaklYR0drcWc2eWo0NWhSZ3FWVTI3Y3dxVDFlV3JMRjkxX3ZOQ3VLOFUzRlRiUko0RDJQbU53?oc=5",
-          "source": "Yahoo Finance",
-          "when": "Wed 8:46 PM",
-          "ts": 1798681560.0
-        },
-        {
-          "title": "Alibaba vs. Dick's Sporting Goods: Which Retailer Stock Is a Better Buy for 2027?",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGw4Q290dVczdFAtQUR2aXZzLWlrZ1ZKLVcxRjFSOXlKdHhHa0ZGTXNMV0hDLWd2UnNIWUdhcXp2RFczNVV6dFBaZG5HNlhFeEc4VzlZM2dzOWkzRFVSbl9vVjdrLXF3NDRDQ0Z1SjFONzdhQ1Z1WGNQdEtIY3lpbEhaRjZ3STEzTldRSF90VVBtRjlPOUhlYVZKX2ViY2tuOUJScmYtdEM1Ukp6WVFGOThyd3FPQVpXWlVzWTVUNm5oYTUwVHY3eHBsVQ?oc=5",
+          "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2JFU25rWGFBUGwzNlNIV3JUYUltYU9XVmpkUjlMdTlZU19uOTVydDlHcGVkX3RURzB0N0JXaXl5Rm5VRVpCcEdzWGltV3pVSjY5el9BekNVU2h5N1Q0MTBDQUxfVWlEc3VEcTNGaWpBSThQWjZxR1pIZDl4Vmc0UXk3ZUdNd0I3bnBRWVV2cVZOVk1QNjN6U1BaQzBBY3VNQVpMWUFDdjQ2OW5SSjNTUmZPb3ItdkZnYUdGMG0wZEJVS083RHJRbQ?oc=5",
           "source": "The Motley Fool",
-          "when": "Wed 9:13 PM",
-          "ts": 1798683180.0
+          "when": "Wed 9:45 PM",
+          "ts": 1798685100.0
         },
         {
           "title": "Will the stock market crash at last in 2027?",
@@ -418,6 +418,14 @@
           "label": "Grok"
         },
         {
+          "title": "OpenAI's chip bet could change its IPO story",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW9PeWpuWmtCcjhZU2dVWnlJVzI4NGtOam9GXzhfd1pnRHlfQ0VTTFd6bS1TNlg5alRiaWJTNWlhX184N1Bmd1VTdmJhOWI3TkFVRTlHVGVYMHJwZl85NFhsZ1VYREpTNmtVN3UyOVVMWWZXWllEdF9SU1l3THdWaEhZTEl0OHlyQ0RlX0t3M3Rja0RS?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Wed 5:03 PM",
+          "ts": 1798668235.0,
+          "label": "OpenAI"
+        },
+        {
           "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
           "source": "Reuters",
@@ -432,24 +440,11 @@
           "when": "Wed 2:22 PM",
           "ts": 1798658563.0,
           "label": "Meta Muse"
-        },
-        {
-          "title": "Meta\u2019s Muse AI Agent Faces Lawsuit Over Signal Message Access",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERXX2JaYzdCM3BzcTVTanBFQ1lLY3BONGw0OTNOWmtCYmZSZTdZMXduUFBLXzZNQ2tZaTFtSzlYeWJXLXpubFVleUlZaWgtazJLUzNCRXBxQ3dCcTRCbFhwY3BjcmpCQlJjWHFtNldKcE1lNjR3NVRoY1M4ZnVhYXViWHVQU0FfM2EwM2c5MFJ5YTQ?oc=5",
-          "source": "Gadget Review",
-          "when": "Wed 1:52 PM",
-          "ts": 1798656752.0,
-          "label": "Meta Muse"
         }
       ]
     }
   ],
   "trending": [
-    {
-      "symbol": "TLT",
-      "title": "iShares 20+ Year Treasury Bond ETF",
-      "watchlist_count": 31863
-    },
     {
       "symbol": "PLTR",
       "title": "Palantir Technologies Inc",
@@ -458,17 +453,12 @@
     {
       "symbol": "BIDU",
       "title": "Baidu Inc - ADR",
-      "watchlist_count": 66576
+      "watchlist_count": 66577
     },
     {
-      "symbol": "MRNA",
-      "title": "Moderna Inc",
-      "watchlist_count": 118433
-    },
-    {
-      "symbol": "BB",
-      "title": "BlackBerry Ltd",
-      "watchlist_count": 153036
+      "symbol": "TLT",
+      "title": "iShares 20+ Year Treasury Bond ETF",
+      "watchlist_count": 31863
     },
     {
       "symbol": "PANW",
@@ -476,14 +466,9 @@
       "watchlist_count": 42434
     },
     {
-      "symbol": "COIN",
-      "title": "Coinbase Global Inc",
-      "watchlist_count": 139427
-    },
-    {
-      "symbol": "WULF",
-      "title": "TeraWulf Inc",
-      "watchlist_count": 32885
+      "symbol": "MRNA",
+      "title": "Moderna Inc",
+      "watchlist_count": 118436
     },
     {
       "symbol": "ZS",
@@ -496,14 +481,29 @@
       "watchlist_count": 75843
     },
     {
+      "symbol": "S",
+      "title": "SentinelOne Inc",
+      "watchlist_count": 33282
+    },
+    {
+      "symbol": "BB",
+      "title": "BlackBerry Ltd",
+      "watchlist_count": 153037
+    },
+    {
       "symbol": "JASMY.X",
       "title": "JasmyCoin",
       "watchlist_count": 25360
     },
     {
-      "symbol": "XLE",
-      "title": "Energy Select Sector SPDR Fund",
-      "watchlist_count": 24955
+      "symbol": "JLHL",
+      "title": "Julong Holding Ltd. - Ordinary Shares - Class A",
+      "watchlist_count": 1193
+    },
+    {
+      "symbol": "BONK.X",
+      "title": "Bonk",
+      "watchlist_count": 15611
     }
   ],
   "stocktwits_status": "ok",
