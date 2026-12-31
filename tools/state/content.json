@@ -1,17 +1,17 @@
 {
-  "generated": "Wednesday, December 30, 2026 \u00b7 8:58 PM ET",
-  "ticker": "US HEADLINES: Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News  \u2022  TALLAHASSEE LOCAL NEWS: Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida  \u2022  FSU FOOTBALL: USF 5-Star QB Transferring After Florida State, Mississippi State  \u2022  FSU MEN'S BASKETBALL: What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $ETH.X $BTC.X $PLTR $TOSHI.X $COIN $IREN $BMNR $ZEC.X  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes  \u2022  AI MODEL HEADLINES: DeepSeek and Doubao quietly modified their business licenses.",
+  "generated": "Wednesday, December 30, 2026 \u00b7 9:30 PM ET",
+  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida  \u2022  FSU FOOTBALL: FSU Football's 5 biggest needs in transfer portal  \u2022  FSU MEN'S BASKETBALL: What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $TLT $PLTR $BIDU $MRNA $BB $PANW $COIN $WULF  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes  \u2022  AI MODEL HEADLINES: DeepSeek and Doubao quietly modified their business licenses.",
   "desks": [
     {
       "name": "US Headlines",
       "type": "rss",
       "items": [
         {
-          "title": "Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlNDVk5nWHZiMXpUNFowVVVZa084bHdFaDZnUzRTYVVBT2hxRUhSNzZSLXpKWEFpTnZIN24xVS1kT3p2QTREamRhemRYNWp2bHRQM0ZWQWVYaEY0MlQxX0dGMmNkS2wxZm5JcFBaOGpwVzctZnp2OHdMOER1Q0tsNXBINDhpQTZDX01XcUYydF9tMXZSOWxpWF9Xbm9xME92VEhTWGhiN1pwYTljSjVKTm94UEZFMjV0LTF1Wkh2bjJUelVSSm5fSjdyWFVfZw?oc=5",
-          "source": "U.S. News & World Report",
-          "when": "Wed 2:41 PM",
-          "ts": 1798659660.0
+          "title": "Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pYmdDNHlwVE5HeWF0T2FkRDQ0SmhVeUxwVDZ6YXd2bGxXZldGYTR2aEN2bVY3d3Rad1NaYXFQYzJGNzJTVl9HNDhtd21ENmMxelBpSHY2M3cxbjRHUGZ6dzVyZVRaalV6WDZKSXVyNWd1TEFncWlN?oc=5",
+          "source": "EnergyNow.com",
+          "when": "Wed 8:01 AM",
+          "ts": 1798635691.0
         },
         {
           "title": "US News said these are Nevada's best colleges for 2027",
@@ -19,6 +19,13 @@
           "source": "Reno Gazette Journal",
           "when": "Wed 1:11 PM",
           "ts": 1798654260.0
+        },
+        {
+          "title": "Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlNDVk5nWHZiMXpUNFowVVVZa084bHdFaDZnUzRTYVVBT2hxRUhSNzZSLXpKWEFpTnZIN24xVS1kT3p2QTREamRhemRYNWp2bHRQM0ZWQWVYaEY0MlQxX0dGMmNkS2wxZm5JcFBaOGpwVzctZnp2OHdMOER1Q0tsNXBINDhpQTZDX01XcUYydF9tMXZSOWxpWF9Xbm9xME92VEhTWGhiN1pwYTljSjVKTm94UEZFMjV0LTF1Wkh2bjJUelVSSm5fSjdyWFVfZw?oc=5",
+          "source": "U.S. News & World Report",
+          "when": "Wed 2:41 PM",
+          "ts": 1798659660.0
         },
         {
           "title": "Check out Ohio's best colleges, ranked by U.S. News",
@@ -33,13 +40,6 @@
           "source": "The State",
           "when": "Wed 5:33 AM",
           "ts": 1798626780.0
-        },
-        {
-          "title": "Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pYmdDNHlwVE5HeWF0T2FkRDQ0SmhVeUxwVDZ6YXd2bGxXZldGYTR2aEN2bVY3d3Rad1NaYXFQYzJGNzJTVl9HNDhtd21ENmMxelBpSHY2M3cxbjRHUGZ6dzVyZVRaalV6WDZKSXVyNWd1TEFncWlN?oc=5",
-          "source": "EnergyNow.com",
-          "when": "Tue 5:06 PM",
-          "ts": 1798582015.0
         }
       ]
     },
@@ -69,11 +69,11 @@
           "ts": 1798582740.0
         },
         {
-          "title": "Tallahassee city attorney Amy Toman floats 'voluntary resignation' deal",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZThUZG9RbjBtbjZZOVROUEMzZXJwM2RlQlBnUnBnaGs3RHdQNTBHOVd1djhUTnNFUmlfUm5HdGpieXNQSjg1V3dNS2RFa0ZMQURlUjZOYTVaUkZNelBVWlBtX2dNTE8xTHRFak5EQkJBNF9XSGlJRm5mTktYSzBsNlREOUFYcU43MUJsX2tIX3NtVHNXVDQyODE4Z3FqM2tLSG9XQTR2QTZBc2d2VVpkV2IxME1RbWVDU2lEWlJkYjhGekVxOUE?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Tue 5:28 PM",
-          "ts": 1798583280.0
+          "title": "BREAKING: City Attorney Toman to Step Down Following Discussions with Matlow",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY1N2LXNWQ0xUMW1WeWRvaW9RZE5sMTkydy1JTy0xTlJJNjJ5OHlkYUR5VGlrcnFGZ3M4NXlYV3JzMy14SjZBVENrWGplcy1iU0hZMlhqNE4tMGxESlRacHM2OXRPRmdZWmlKTHRtZ2pLV3I3RzhRQ2NvUWxockN6UlZvdGNnd05WcTl3V0tlUHoyUUtMcGxFNHk4aUxwVlUwZVozenZNV250OVp5RDZBcUppc0FKYkRGR1E?oc=5",
+          "source": "Tallahassee Reports",
+          "when": "Mon 9:35 PM",
+          "ts": 1798511755.0
         },
         {
           "title": "Another longtime exec exiting as Tallahassee City Hall shake-up continues",
@@ -89,11 +89,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "USF 5-Star QB Transferring After Florida State, Mississippi State",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05uTVYwUVQ2WlUyRWlJM3dMamVfTHFuUmcwTnFqUUpGQUExWkkwZmp0T19fOGVBRTJPaXM2aGRYcEg2Z1RGQzlIT2xmTDZ5NFFBeDRNaDUxS2VlZDhMR3FxZGpkeDVsRGtVUVhOelZsU1hnVDNfX3lZTy1XNjRRelZHcVlwNTVaT2Q1ZWVxME03RmJfZnhj?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Wed 6:22 PM",
-          "ts": 1798672978.0
+          "title": "FSU Football's 5 biggest needs in transfer portal",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2JBSFEwenFhbGY4SXFCcEhUekNBYXM4YTdJX1Rwd1lmRVBjUXNUb0RHUU80VTdmd1RtN1pFb0x4dkFQTWFlTURYdldoZlZpY05waUNwQTFOblhhR3B2OFNzTkp2b2E3NjhXSzJqU1FWazFlODRjSWVUSHlweEkwZTVHU3gyRXlsMElnYkhFU1NpUkZITnA5Y1NuQXhTcjVmUnJfdmxUNA?oc=5",
+          "source": "On3",
+          "when": "Tue 5:21 PM",
+          "ts": 1798582877.0
         },
         {
           "title": "Report: FSU center plans to enter transfer portal",
@@ -103,11 +103,11 @@
           "ts": 1798674490.0
         },
         {
-          "title": "Florida State DL to enter the transfer portal",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFlYX1M5X3dreFBoeml0NmN0UmQycjJMYjBjUENBYkN5RVIxU3NOeFdPVkczWnMwYjNuSjdxR3NiXzlJQWd3T3hEa2hnenBJa3pwUzVoNzNfYzByMVpMQy1tRWVFem1LSWkwenFwUVpmenNTT0RMLW1OMGctaXIxdGo3Tl8zMUJGRlNBVXpDdHprU1plY3hiVUxpUmF5UQ?oc=5",
+          "title": "USF 5-Star QB Transferring After Florida State, Mississippi State",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05uTVYwUVQ2WlUyRWlJM3dMamVfTHFuUmcwTnFqUUpGQUExWkkwZmp0T19fOGVBRTJPaXM2aGRYcEg2Z1RGQzlIT2xmTDZ5NFFBeDRNaDUxS2VlZDhMR3FxZGpkeDVsRGtVUVhOelZsU1hnVDNfX3lZTy1XNjRRelZHcVlwNTVaT2Q1ZWVxME03RmJfZnhj?oc=5",
           "source": "Yahoo Sports",
-          "when": "Wed 7:28 PM",
-          "ts": 1798676880.0
+          "when": "Wed 6:22 PM",
+          "ts": 1798672978.0
         },
         {
           "title": "FSU Gets Its Biggest Retention Win Yet Ahead of 2027 Season",
@@ -117,11 +117,11 @@
           "ts": 1798655658.0
         },
         {
-          "title": "Roundtable: Analyzing, grading Glenn Schumann\u2019s inaugural FSU coaching staff",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSlYyZnVJMXlRM3U1bWtoX1BDZ1NlbDRKRXJVYzlrXzJrWVlHR0FnQjYzQzN2UnluRm9xRVdueE9PS0V5ek5zZkFzM2daUm9OWkVWTW95ZXk3MTlnd2NQblp6X21Kc3ptTUF4LWZZYmJ1VTVYX29hZllzX2hPMmh1VFRTQ2hxQzRCQUktNENYdDRBWUk5RHlJTm8xUzY1S0M4NmtIaDJIZ0luLWwzSG5yTWtuR084RnR6UkJBTGlMa01uRHViekZfY0JYUzVHeC1uMGJENVJ3WEdoSHo0QzdZVXdQOU04a2ZRZVZ4bXZKQkZxbGppeTBzLVh5MktBelhud3c?oc=5",
-          "source": "Tomahawk Nation",
-          "when": "Wed 7:00 AM",
-          "ts": 1798632000.0
+          "title": "Louisville 44-20 Florida State (Oct 9, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGhWZFQ4cUh5aXlxTlp5RVR1Uk10NHF2VTJjWFJtYXgxOTNURTVpcFJkdGdvVnVKSUhIY3dvLUU5dFZwcXVLdk02cFdQdjJhYThoaEFkSV9Va1l5dzNPbmoyY3VOeHktR3Q1c0tobE1GeVh1b0xtLXBUbmJIX1UwLW05ZnZOTTVIcV93?oc=5",
+          "source": "ESPN",
+          "when": "Mon 7:20 PM",
+          "ts": 1769473257.0
         }
       ]
     },
@@ -240,11 +240,11 @@
           "ts": 1798563601.0
         },
         {
-          "title": "Panthers 25-14 Eagles (Oct 18, 2026) Final Score",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QWjFDS0lSSEJPazE1LVBXMUdQU1Q5MHhJc1lFOXBKTldyeFZpMm9kT2lmd1ppMXNyWXhwN1NTRDhleTVkVUx3YnZLalE0WWhaMDhBa0cyZnlvMk1qR0ROeGMtT2laMFJ5akJ3V3g2TWNUQQ?oc=5",
-          "source": "ESPN",
-          "when": "Thu 9:07 PM",
-          "ts": 1778807261.0
+          "title": "Sammy Brown on Day 2 could bring some athleticism to the Panthers linebacking corps",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRDYxNzRFYXcyLXRoY2lTVUJhTVlJZWNsWXZONHNtYkktTmtqQXE3cy1Mc09jTDMyRWxGLXRBREdZSWpGV1l6OXJEYTUwMktTaFZqMjVOT2NXZjBTQ2UxbWtrbUxsdzRsUFYybnB5YXk2LVRIb3JBQ3dEdVM5cUxwS2pQa0xvclJ3ajlLQy1hVlJicTFUdm1LZnRJeno0Y3VBSlNkcm1NcG9qVWJlMlhCVmJIT1d2R1lMbjMxekdZVlpZUQ?oc=5",
+          "source": "Cat Scratch Reader",
+          "when": "Tue 7:00 AM",
+          "ts": 1798545600.0
         }
       ]
     },
@@ -260,18 +260,25 @@
           "ts": 1798643047.0
         },
         {
-          "title": "Contenders or Pretenders? What Exactly Is Behind the Charlotte Hornets' Surge?",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjhQS3c1YlFjUlpqS0pfOGY2THc1UW9jdjJfeVpRN3VZME81eWlRc3ZsaVhya0MzU3JpUDdreDBwem55N3pqX0lWaUo3R1FKSmdMYmhFZjZPVV9IWTc4Wl91YllRWHV6cmQ1RVNQRXEtOVhFV1NSQ3Q5UnMwX1NhS3hlOXZZWkhlbG81a3haM0lCZWxHWC1ZQ1ozYTBQdy1p?oc=5",
+          "title": "Charlotte Hornets 96 - Washington Wizards 90: Final score, results, recap, box score, stats",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQWNxd0hfejN4U25VWFl5amk0TW9oRC1rN0Q2WnBqczdzTlhsN29MeW5yTGVLOUtqYUNnNnRpWWY4aVItdjdqLXhIM0xJNGNrNlN4aEdwUWNGTW5ndGZ6TkRDOTJ5RUlDR2dUQXlDdTNRS1NweFNhQjJSbTJPT3d5R0Fibw?oc=5",
           "source": "Yahoo Sports",
-          "when": "Wed 2:12 PM",
-          "ts": 1798657957.0
+          "when": "Sat 3:00 AM",
+          "ts": 1797062400.0
         },
         {
-          "title": "Hornets And Spurs Clash With Nine Wins In Last 10 Games",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVU0TnlfVk12LW1LTkVPT1p1bTF1SllvS2FHWjFRUXRxT0ppZUZJWHE4cmVOcEw0XzE2bjBScVVzME5obFk3RzB0QkQwdGxYZ2pONW5kSFZncVNxa0dQb1FKXzNSZjRzN2NIN296V3FRT2t6S0lHd3BBZmhEN0lheGxzMUNYcnlTZUE?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Wed 4:29 PM",
-          "ts": 1798666151.0
+          "title": "Hornets 110-99 Raptors (Dec 14, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBva01XOWw4ZW92Wkw3bWQ2SE1MbXNIb29iN1ctNElGcVhrcm92R3ZSZkllb0dleFh3SkxMeGZGMlNwMVQzU2VqU0FFaHYzUmM0VmlqenYzYmRMLVQzcFljamNBMnYzM2lfSlhxbmliV2dNZw?oc=5",
+          "source": "ESPN",
+          "when": "Thu 4:32 PM",
+          "ts": 1786653143.0
+        },
+        {
+          "title": "2 Things the Box Score Won't Tell You After Magic Loss vs. Hornets",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmM0enhQQkpZSVFXN1A0NWxQWTBVeUpjNFJZZXFWeGtHcV9qQUItUkxJZkVscEJQVVpKajdFSFBtMldHMkZ5Rm1YdnpvZHVNUlZ1dlBWU25yRTBvdnNDS3VLOG5IcEFlX1dQbWl6c2tKUUl6RFZUc29KTlM3ZWRQZUw1RGdRZDJCN0lhRGxoMEFqc25OVXNTZU1La1FPSkk?oc=5",
+          "source": "Sports Illustrated",
+          "when": "Tue 9:29 PM",
+          "ts": 1798597744.0
         },
         {
           "title": "Charlotte Hornets vs Orlando Magic: Game 31 recap and analysis",
@@ -279,13 +286,6 @@
           "source": "At The Hive",
           "when": "Tue 10:34 PM",
           "ts": 1798601642.0
-        },
-        {
-          "title": "Charlotte Hornets vs. Miami Heat Live Score and Stats - December 27, 2026 Gametracker",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80ZjJxNGVMQkVIT2Z4N3p5YWM3VHNqbGdFQUQzcGhVcXlWZ2cwVGFTQTVwQmt2bkxUYXJLNlp3TE5vZ0hoaE5tTE9xMFFIdUJJLWdfT2FxY2sxZDBpOFdjVmVQeHdJOGpNamhEcERhVDRDUTlWdURKMw?oc=5",
-          "source": "CBS Sports",
-          "when": "Sun 8:49 PM",
-          "ts": 1798422555.0
         }
       ]
     },
@@ -295,54 +295,44 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "ETH.X",
-          "title": "Ethereum",
-          "watchlist_count": 345818
-        },
-        {
-          "symbol": "BTC.X",
-          "title": "Bitcoin",
-          "watchlist_count": 695521
+          "symbol": "TLT",
+          "title": "iShares 20+ Year Treasury Bond ETF",
+          "watchlist_count": 31863
         },
         {
           "symbol": "PLTR",
           "title": "Palantir Technologies Inc",
-          "watchlist_count": 326598
+          "watchlist_count": 326601
         },
         {
-          "symbol": "TOSHI.X",
-          "title": "Toshi",
-          "watchlist_count": 5824
+          "symbol": "BIDU",
+          "title": "Baidu Inc - ADR",
+          "watchlist_count": 66576
+        },
+        {
+          "symbol": "MRNA",
+          "title": "Moderna Inc",
+          "watchlist_count": 118433
+        },
+        {
+          "symbol": "BB",
+          "title": "BlackBerry Ltd",
+          "watchlist_count": 153036
+        },
+        {
+          "symbol": "PANW",
+          "title": "Palo Alto Networks Inc",
+          "watchlist_count": 42434
         },
         {
           "symbol": "COIN",
           "title": "Coinbase Global Inc",
-          "watchlist_count": 139423
+          "watchlist_count": 139427
         },
         {
-          "symbol": "IREN",
-          "title": "IREN Limited",
-          "watchlist_count": 57038
-        },
-        {
-          "symbol": "BMNR",
-          "title": "BitMine Immersion Technologies Inc",
-          "watchlist_count": 29627
-        },
-        {
-          "symbol": "ZEC.X",
-          "title": "Zcash",
-          "watchlist_count": 13587
-        },
-        {
-          "symbol": "ANT",
-          "title": "Anthropic",
-          "watchlist_count": 56735
-        },
-        {
-          "symbol": "XRP.X",
-          "title": "XRP",
-          "watchlist_count": 245320
+          "symbol": "WULF",
+          "title": "TeraWulf Inc",
+          "watchlist_count": 32885
         },
         {
           "symbol": "ZS",
@@ -350,9 +340,19 @@
           "watchlist_count": 24104
         },
         {
-          "symbol": "WULF",
-          "title": "TeraWulf Inc",
-          "watchlist_count": 32886
+          "symbol": "USO",
+          "title": "United States Oil Fund",
+          "watchlist_count": 75843
+        },
+        {
+          "symbol": "JASMY.X",
+          "title": "JasmyCoin",
+          "watchlist_count": 25360
+        },
+        {
+          "symbol": "XLE",
+          "title": "Energy Select Sector SPDR Fund",
+          "watchlist_count": 24955
         }
       ]
     },
@@ -368,25 +368,25 @@
           "ts": 1798664652.0
         },
         {
-          "title": "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnVwaERRQUNidlN3US02R2c4UnI2RmxmUTZIYTZLN05xNG5lblVwS1VqLVNteklHUlhTbF9jUFNqX2huU1ZKVXBrV3dqaGJIVmpjUUlGcndWcUFFaXREMHllRE5sN0NibXo0bGVHZl8yMEpBNXJIQy1OTFJHTlRoSnRfdlBFM0RuSUU5bXB6bEFGVUswUmlpbGtqUQ?oc=5",
-          "source": "Yahoo Finance",
-          "when": "Wed 8:31 PM",
-          "ts": 1798680701.0
+          "title": "Tokyo and Some Other Asian Markets Are Closed for a Holiday, While Those That Are Open Trade Mixed",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUXFReG5ITVZpVVFfcmhzSzFqWGJ6ZVRhUG5wRGN6YW1FQ2JjVGxxdkdSTS15cWRpZ21fVlZBelIzcVMxWk51X3Y1NmppMW9RNnYtWThjeGU4b2hhN0FNZ0QxeXRSZEhBdlFYdlg1bmJaMHctdGV1OTRaVHJkanRiZ3dRSVA0Q0NPbTd5cjlkV1oxblNTNlFuMldhczhSczRoRkhmd1hyaEdpVjRIUFk0Y3h5eUV0WGdvTm9nQU93UG1zeXBiQWJyLUhpNVhHcVFtSndtb0xxc0xDTW91OGVLR0pGMzRCZ2pGMkE?oc=5",
+          "source": "U.S. News & World Report",
+          "when": "Wed 9:10 PM",
+          "ts": 1798683000.0
         },
         {
           "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3Q1clRabmRvU3h1Z0tpUDc0RkVKTTFHdldPOEZsOVhTZm10dE9WWlU5VzlnTWRSZ1lSTzJ2TWQ5YnBHZmJ4OHVQam5wdUJlMHdIeVVJWDFaa1VaX1llSjRGRU5Nb0R1TnNwaTUyZXZsa2pyd2pxZFhHMDJVZ1RILVR2RlBfM2FrZmdBSmtLcEJ3RE9zLVdZOEo0Q3gzQnM?oc=5",
-          "source": "The Motley Fool",
-          "when": "Wed 8:26 PM",
-          "ts": 1798680360.0
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQlpMQW8xeElZYWRPSWZQTU1GWElXUGI4VjVWTmNqRDY1V2JEbEEzTkdPeURyTzFuSHRfRXdjRDFsY3B3Zlhuci1rQzE5ZTVpd0M3ZnhGNE0wRzdudXpJbm5WYWxJOWdmSmJhTlNGaklYR0drcWc2eWo0NWhSZ3FWVTI3Y3dxVDFlV3JMRjkxX3ZOQ3VLOFUzRlRiUko0RDJQbU53?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Wed 8:46 PM",
+          "ts": 1798681560.0
         },
         {
-          "title": "Celestica (TSX:CLS) Stock Looks Underpriced Relative To Its Earnings Power",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGtMYm9zQWlsLWFaMTdRZ1VvQzdtc19rUDBNT1ZnWEx6VjQxN2Exc0drLU1JNnpJRm9SQVk3Mkg2OTRxOXJFWXdtZE9GQ2s5OFc1THVoREdrQnN1NjZTeFhBYmpUb05KQTJBTzJpUWJ1THA1Ykw0Q3doX0Vha1A2ZEdHTUt0el9QQzFUazlsYi1vcUZBSHBVVEpn?oc=5",
-          "source": "Yahoo Finance",
-          "when": "Wed 8:10 PM",
-          "ts": 1798679400.0
+          "title": "Alibaba vs. Dick's Sporting Goods: Which Retailer Stock Is a Better Buy for 2027?",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGw4Q290dVczdFAtQUR2aXZzLWlrZ1ZKLVcxRjFSOXlKdHhHa0ZGTXNMV0hDLWd2UnNIWUdhcXp2RFczNVV6dFBaZG5HNlhFeEc4VzlZM2dzOWkzRFVSbl9vVjdrLXF3NDRDQ0Z1SjFONzdhQ1Z1WGNQdEtIY3lpbEhaRjZ3STEzTldRSF90VVBtRjlPOUhlYVZKX2ViY2tuOUJScmYtdEM1Ukp6WVFGOThyd3FPQVpXWlVzWTVUNm5oYTUwVHY3eHBsVQ?oc=5",
+          "source": "The Motley Fool",
+          "when": "Wed 9:13 PM",
+          "ts": 1798683180.0
         },
         {
           "title": "Will the stock market crash at last in 2027?",
@@ -446,54 +446,44 @@
   ],
   "trending": [
     {
-      "symbol": "ETH.X",
-      "title": "Ethereum",
-      "watchlist_count": 345818
-    },
-    {
-      "symbol": "BTC.X",
-      "title": "Bitcoin",
-      "watchlist_count": 695521
+      "symbol": "TLT",
+      "title": "iShares 20+ Year Treasury Bond ETF",
+      "watchlist_count": 31863
     },
     {
       "symbol": "PLTR",
       "title": "Palantir Technologies Inc",
-      "watchlist_count": 326598
+      "watchlist_count": 326601
     },
     {
-      "symbol": "TOSHI.X",
-      "title": "Toshi",
-      "watchlist_count": 5824
+      "symbol": "BIDU",
+      "title": "Baidu Inc - ADR",
+      "watchlist_count": 66576
+    },
+    {
+      "symbol": "MRNA",
+      "title": "Moderna Inc",
+      "watchlist_count": 118433
+    },
+    {
+      "symbol": "BB",
+      "title": "BlackBerry Ltd",
+      "watchlist_count": 153036
+    },
+    {
+      "symbol": "PANW",
+      "title": "Palo Alto Networks Inc",
+      "watchlist_count": 42434
     },
     {
       "symbol": "COIN",
       "title": "Coinbase Global Inc",
-      "watchlist_count": 139423
+      "watchlist_count": 139427
     },
     {
-      "symbol": "IREN",
-      "title": "IREN Limited",
-      "watchlist_count": 57038
-    },
-    {
-      "symbol": "BMNR",
-      "title": "BitMine Immersion Technologies Inc",
-      "watchlist_count": 29627
-    },
-    {
-      "symbol": "ZEC.X",
-      "title": "Zcash",
-      "watchlist_count": 13587
-    },
-    {
-      "symbol": "ANT",
-      "title": "Anthropic",
-      "watchlist_count": 56735
-    },
-    {
-      "symbol": "XRP.X",
-      "title": "XRP",
-      "watchlist_count": 245320
+      "symbol": "WULF",
+      "title": "TeraWulf Inc",
+      "watchlist_count": 32885
     },
     {
       "symbol": "ZS",
@@ -501,9 +491,19 @@
       "watchlist_count": 24104
     },
     {
-      "symbol": "WULF",
-      "title": "TeraWulf Inc",
-      "watchlist_count": 32886
+      "symbol": "USO",
+      "title": "United States Oil Fund",
+      "watchlist_count": 75843
+    },
+    {
+      "symbol": "JASMY.X",
+      "title": "JasmyCoin",
+      "watchlist_count": 25360
+    },
+    {
+      "symbol": "XLE",
+      "title": "Energy Select Sector SPDR Fund",
+      "watchlist_count": 24955
     }
   ],
   "stocktwits_status": "ok",
