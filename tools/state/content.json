@@ -1,6 +1,6 @@
 {
-  "generated": "Wednesday, December 30, 2026 \u00b7 8:36 PM ET",
-  "ticker": "US HEADLINES: Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News  \u2022  TALLAHASSEE LOCAL NEWS: Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida  \u2022  FSU FOOTBALL: USF 5-Star QB Transferring After Florida State, Mississippi State  \u2022  FSU MEN'S BASKETBALL: What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Panthers' Ickey Ekwonu to make season debut at left guard  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $BTC.X $ETH.X $PLTR $TOSHI.X $PANW $IREN $MSTR $COIN  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes  \u2022  AI MODEL HEADLINES: Musk on Claude at SpaceX: \u2018They did not cut us off, I cut them off\u2019",
+  "generated": "Wednesday, December 30, 2026 \u00b7 8:58 PM ET",
+  "ticker": "US HEADLINES: Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News  \u2022  TALLAHASSEE LOCAL NEWS: Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida  \u2022  FSU FOOTBALL: USF 5-Star QB Transferring After Florida State, Mississippi State  \u2022  FSU MEN'S BASKETBALL: What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $ETH.X $BTC.X $PLTR $TOSHI.X $COIN $IREN $BMNR $ZEC.X  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes  \u2022  AI MODEL HEADLINES: DeepSeek and Doubao quietly modified their business licenses.",
   "desks": [
     {
       "name": "US Headlines",
@@ -144,18 +144,18 @@
           "ts": 1798640547.0
         },
         {
+          "title": "FSU men's basketball opens ACC play at home vs. Syracuse",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNkVwTU8xOTczWGwzRGVjRDhlazRXSWt2cnlDN1FIaXl4WUhsMUxIeGpkamtWV1NvRFZtTHlxYnhLekFHZlNGVm5kZ1I2cVI3aHFPU0FNMUZzbjJLc2M4b2JQZTg1OFFsQ2UtYmsxSWpQcklmYlVpZXItbk45TnVCTlQtcThxOVdMTkxTeDc2bzI5OWF0ZHFVTkwxcFNIVVdhMVV3VUhSTTRxTjJCS2pQdFRhWVpyOW5Nb3RIRVgwMi1OTEtIbGpEMXBGRTRBYmhWdmlqQzhQa1Fqck0?oc=5",
+          "source": "Tallahassee Democrat",
+          "when": "Mon 3:17 PM",
+          "ts": 1798489020.0
+        },
+        {
           "title": "Florida State Opens ACC Play Against Syracuse - Florida State University",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREpOTzh5U2JuS1BaQS1rbUg0aXJ3WkFtYnFES2g3YVpPZjExSkh5RVFXazNCWGRjbzVWcDFSWHFWaEtjS3ZFUnZsWmpXOXlvT0FJQzFvWGhfRkxtdHRPUlFqbFVHbU9lOXdIUjE1VmdXdXpDMGNGSEVDS3BzVTZEZHFWb3VaYUszSFBBaWh2OGVMVDdjbVljYVd6Skk2cGNo?oc=5",
           "source": "Seminoles.com",
           "when": "Mon 11:34 AM",
           "ts": 1798475694.0
-        },
-        {
-          "title": "Florida State wins ACC basketball opener vs Syracuse",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVGtZaHdGTE0zQzNaY2t4czlGTC1TNXhuNFY3Zkk0bW5wUFB0blFCcXpxd0VZVFF0OU1YdUVZc3AtUTFjejVUdVE3ZlNLTElQVGtoNmZ5LXhMdTdMMGEtWllCdl9YNUZoUFZ3TGFRQUJkdVFpazQ4VUFvVHpjNndnRkd2dThZX0ttNURSRHVNMkhtV1BkT2NTVkFfbF9GRnRaYmR0VE1PQWluOExjOGt1Szkxbi0zWHlaRG5BZUhaeVNQd21sZlU2UXQxZzVmRXNoUGlEdlVsUDJCanN1eEVReWc5WFd2UjZVRWc?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Wed 10:37 AM",
-          "ts": 1798645020.0
         },
         {
           "title": "Kam Taylor scores 30 to lead short-handed Seminoles past Syracuse, 67-53",
@@ -212,25 +212,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "Panthers' Ickey Ekwonu to make season debut at left guard",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTBRZC1sc1lYN3NUVHhQcTdjQlgzQWM1VjdDSFBVa25CUE9aeS02SlExaDhJcTd1dmYxamtWOGx3akUzeHJ3blU3a0FVNGVDcHFDZVhhaXRkcjlyR3ZtUEQxdjN5ZDdMdUtraDhKQ3J5eUhtNmJEbWUtdHVRYkdXZWtNbWhlZkRwS3hXQ3hteDFGb2FfZGhQWlJtSQ?oc=5",
-          "source": "ESPN",
-          "when": "Wed 4:44 PM",
-          "ts": 1798667040.0
-        },
-        {
-          "title": "Panthers expect 2 starters back from injury for game vs Seahawks",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMTdYZGVSNWZfbGlDUEpCN0wzRmo1UXRCWk5RWUdRVmhOYldjY3lTQkQ5X2k1VkNyTHlIS0RXNkVYWl83WXhISHJJRkxHVTFlN09NcE9CVDgwbUkySUVEaVBLQVhnSFBzYnpGQTVwSjl2THhySXpjdFBOaWsxZjU0MWhmZDJvSHdvdGRhaFdra3R3bWVsX0xUejRxbmFzSlJGR3c?oc=5",
-          "source": "Seattle Sports",
-          "when": "Wed 4:15 PM",
-          "ts": 1798665302.0
-        },
-        {
-          "title": "Should Carolina Panthers Fans Want the 4 Seed?",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYldDN2JoZWs4aVVtYjBHWW5aWVUxWXV1Sm1BZVlDRnlqZDVSWjNWaWNfOHhETVRrTzJwTE5IWS05R2VDVF95clJ4T1BUSS1TV2hhek5IZFduczhkMVNQWHBmMkxwSkU3ZWlGN0phRUhaTmtFN0xGcXBHLW5Ia1VDdjZ5dkJRYXB3alE?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Wed 2:38 PM",
-          "ts": 1798659517.0
+          "title": "NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVER2cmdCQUg4UmZQOW9iNTkteUNyaHFmM1FNLWNrMFVhYzQ1c3ZuVHRWVXN6U0F6UHhleXJpOGNqdGtiLWdBV2tYVUloMmJiVjJQMUFGSUR0UURZLXQ4ZzVkcV9HXzNXcTBtQTJKVV9VNm1NNmlzanhQRXVubXZ4cTR5SVpXbHdBdDd1RTBkVEtqbG0wYk1OMTVHalAtcUxHNXVRWG9rc2J0SlN1T1AyTVJwVXYtNHlaajRXcno3SV9fdw?oc=5",
+          "source": "WRAL",
+          "when": "Tue 6:28 PM",
+          "ts": 1798586926.0
         },
         {
           "title": "Bryce Young Becomes Third Panthers QB With 4,000 Passing Yards",
@@ -245,6 +231,20 @@
           "source": "Awful Announcing",
           "when": "Sun 9:01 PM",
           "ts": 1798423282.0
+        },
+        {
+          "title": "Bryce Young is mastering the art Carolina Panthers need most in the playoffs",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcldKY0VmaS16aUh3emw0ZkNUQWt2T1JORVZxZUw1LU9sUWVpZDV3NWxFZVB1MUt6R2ZBVFBoaWhMQ2p5RlhUWElTQlNKZ2hqcTNfVExsc2N5bTFTVXQxZ2FPakkzc0wtSVdiLV9XMXdJTmVVN05mOURaeEJhWmlaZXQxTnB2ZVc0Y05n?oc=5",
+          "source": "Cat Crave",
+          "when": "Tue 12:00 PM",
+          "ts": 1798563601.0
+        },
+        {
+          "title": "Panthers 25-14 Eagles (Oct 18, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QWjFDS0lSSEJPazE1LVBXMUdQU1Q5MHhJc1lFOXBKTldyeFZpMm9kT2lmd1ppMXNyWXhwN1NTRDhleTVkVUx3YnZLalE0WWhaMDhBa0cyZnlvMk1qR0ROeGMtT2laMFJ5akJ3V3g2TWNUQQ?oc=5",
+          "source": "ESPN",
+          "when": "Thu 9:07 PM",
+          "ts": 1778807261.0
         }
       ]
     },
@@ -281,11 +281,11 @@
           "ts": 1798601642.0
         },
         {
-          "title": "Hornets 129-123 Heat (Dec 27, 2026) Game Recap",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WODh0bG8ycERTNzhORmNfVU9BZXM0YzhlZE51eExzcDh5N0J6Ni1lRy1xYlpvTmo5OEktQktjRFdlY2FVd1RwUnBhdWFjQUFsX3o3c05HXzZEZ28?oc=5",
-          "source": "ESPN",
-          "when": "Sun 8:53 PM",
-          "ts": 1798422781.0
+          "title": "Charlotte Hornets vs. Miami Heat Live Score and Stats - December 27, 2026 Gametracker",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80ZjJxNGVMQkVIT2Z4N3p5YWM3VHNqbGdFQUQzcGhVcXlWZ2cwVGFTQTVwQmt2bkxUYXJLNlp3TE5vZ0hoaE5tTE9xMFFIdUJJLWdfT2FxY2sxZDBpOFdjVmVQeHdJOGpNamhEcERhVDRDUTlWdURKMw?oc=5",
+          "source": "CBS Sports",
+          "when": "Sun 8:49 PM",
+          "ts": 1798422555.0
         }
       ]
     },
@@ -295,19 +295,19 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "BTC.X",
-          "title": "Bitcoin",
-          "watchlist_count": 695520
-        },
-        {
           "symbol": "ETH.X",
           "title": "Ethereum",
-          "watchlist_count": 345816
+          "watchlist_count": 345818
+        },
+        {
+          "symbol": "BTC.X",
+          "title": "Bitcoin",
+          "watchlist_count": 695521
         },
         {
           "symbol": "PLTR",
           "title": "Palantir Technologies Inc",
-          "watchlist_count": 326594
+          "watchlist_count": 326598
         },
         {
           "symbol": "TOSHI.X",
@@ -315,44 +315,44 @@
           "watchlist_count": 5824
         },
         {
-          "symbol": "PANW",
-          "title": "Palo Alto Networks Inc",
-          "watchlist_count": 42436
+          "symbol": "COIN",
+          "title": "Coinbase Global Inc",
+          "watchlist_count": 139423
         },
         {
           "symbol": "IREN",
           "title": "IREN Limited",
-          "watchlist_count": 57037
-        },
-        {
-          "symbol": "MSTR",
-          "title": "Strategy",
-          "watchlist_count": 85470
-        },
-        {
-          "symbol": "COIN",
-          "title": "Coinbase Global Inc",
-          "watchlist_count": 139420
+          "watchlist_count": 57038
         },
         {
           "symbol": "BMNR",
           "title": "BitMine Immersion Technologies Inc",
-          "watchlist_count": 29626
+          "watchlist_count": 29627
         },
         {
-          "symbol": "S",
-          "title": "SentinelOne Inc",
-          "watchlist_count": 33277
+          "symbol": "ZEC.X",
+          "title": "Zcash",
+          "watchlist_count": 13587
         },
         {
-          "symbol": "CRWD",
-          "title": "Crowdstrike Holdings Inc",
-          "watchlist_count": 66199
+          "symbol": "ANT",
+          "title": "Anthropic",
+          "watchlist_count": 56735
         },
         {
           "symbol": "XRP.X",
           "title": "XRP",
-          "watchlist_count": 245321
+          "watchlist_count": 245320
+        },
+        {
+          "symbol": "ZS",
+          "title": "Zscaler Inc",
+          "watchlist_count": 24104
+        },
+        {
+          "symbol": "WULF",
+          "title": "TeraWulf Inc",
+          "watchlist_count": 32886
         }
       ]
     },
@@ -369,10 +369,10 @@
         },
         {
           "title": "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTjdWYlVIX012eU9VZnpiWDBBOXF2QVNhVVlLejJZNkVmSDMwV3NUcW1iMUNoQUQ4aHRkS3FEVTMxRTV5V3BaOGpXODR2alJqY19TWlZ6cXpJOTloM0lIMFFQcTdzMXlHYU1sWFVJS0lwVGlBZmxDQ0hDMnZMWlNLODMxb2Y5QWhCV29ia2xLX0dDdVRGTXNabkVmNmQ0R1AxaGtLRmhKaWIwUWhiaVUwMlAwbHpybDkzRDNzdTJUbHpnRGRqbkY3aHdhcUdMLUoxX2d0M1lhRjZEM2RYakl5MDZDeWlzU3Z2OWQ3bkhJamdNOUEzN1hzLQ?oc=5",
-          "source": "The Motley Fool",
-          "when": "Wed 8:00 PM",
-          "ts": 1798678800.0
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnVwaERRQUNidlN3US02R2c4UnI2RmxmUTZIYTZLN05xNG5lblVwS1VqLVNteklHUlhTbF9jUFNqX2huU1ZKVXBrV3dqaGJIVmpjUUlGcndWcUFFaXREMHllRE5sN0NibXo0bGVHZl8yMEpBNXJIQy1OTFJHTlRoSnRfdlBFM0RuSUU5bXB6bEFGVUswUmlpbGtqUQ?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Wed 8:31 PM",
+          "ts": 1798680701.0
         },
         {
           "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
@@ -382,18 +382,18 @@
           "ts": 1798680360.0
         },
         {
-          "title": "Why Oruka Therapeutics Stock Wilted on Wednesday",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMTZ0OC15QkIyR1djV2F6ZkpjTUdtV1ZIdnVpa1BGcWdhbVJSTFNCaDZJX0c3VVFFSGJjMkpXcDB1WFBRQ2dWSGJBVlFTMDdpcnRseElsYmpSUkt4NEhZU3drcGlITEtlcThsVE9nZFByR1FCYkNVR3JIY2lHSU1hUE1uc21rdkVMSGZDcWxJV0Rmd3RPUVE?oc=5",
-          "source": "The Motley Fool",
-          "when": "Wed 8:00 PM",
-          "ts": 1798678800.0
+          "title": "Celestica (TSX:CLS) Stock Looks Underpriced Relative To Its Earnings Power",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGtMYm9zQWlsLWFaMTdRZ1VvQzdtc19rUDBNT1ZnWEx6VjQxN2Exc0drLU1JNnpJRm9SQVk3Mkg2OTRxOXJFWXdtZE9GQ2s5OFc1THVoREdrQnN1NjZTeFhBYmpUb05KQTJBTzJpUWJ1THA1Ykw0Q3doX0Vha1A2ZEdHTUt0el9QQzFUazlsYi1vcUZBSHBVVEpn?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Wed 8:10 PM",
+          "ts": 1798679400.0
         },
         {
-          "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-          "source": "Bloomberg",
-          "when": "Tue 5:20 PM",
-          "ts": 1798582855.0
+          "title": "Will the stock market crash at last in 2027?",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
+          "source": "The Economist",
+          "when": "Tue 12:53 PM",
+          "ts": 1798566785.0
         }
       ]
     },
@@ -401,6 +401,14 @@
       "name": "AI Model Headlines",
       "type": "merged",
       "items": [
+        {
+          "title": "DeepSeek and Doubao quietly modified their business licenses.",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tVTRkdzJjbU5RbGx4T19pRURDZ2xabEFXSVdXcFdPak9xTDAyRHVDT0RhU2JxcjJNd0VTa1N3T005ZlowRnpmdW9KS1QteEotQ2J3?oc=5",
+          "source": "36Kr",
+          "when": "Wed 8:40 PM",
+          "ts": 1798681242.0,
+          "label": "DeepSeek Flash"
+        },
         {
           "title": "Musk on Claude at SpaceX: \u2018They did not cut us off, I cut them off\u2019",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
@@ -432,33 +440,25 @@
           "when": "Wed 1:52 PM",
           "ts": 1798656752.0,
           "label": "Meta Muse"
-        },
-        {
-          "title": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-          "source": "The New York Times",
-          "when": "Wed 1:35 PM",
-          "ts": 1798655708.0,
-          "label": "OpenAI"
         }
       ]
     }
   ],
   "trending": [
     {
-      "symbol": "BTC.X",
-      "title": "Bitcoin",
-      "watchlist_count": 695520
-    },
-    {
       "symbol": "ETH.X",
       "title": "Ethereum",
-      "watchlist_count": 345816
+      "watchlist_count": 345818
+    },
+    {
+      "symbol": "BTC.X",
+      "title": "Bitcoin",
+      "watchlist_count": 695521
     },
     {
       "symbol": "PLTR",
       "title": "Palantir Technologies Inc",
-      "watchlist_count": 326594
+      "watchlist_count": 326598
     },
     {
       "symbol": "TOSHI.X",
@@ -466,44 +466,44 @@
       "watchlist_count": 5824
     },
     {
-      "symbol": "PANW",
-      "title": "Palo Alto Networks Inc",
-      "watchlist_count": 42436
+      "symbol": "COIN",
+      "title": "Coinbase Global Inc",
+      "watchlist_count": 139423
     },
     {
       "symbol": "IREN",
       "title": "IREN Limited",
-      "watchlist_count": 57037
-    },
-    {
-      "symbol": "MSTR",
-      "title": "Strategy",
-      "watchlist_count": 85470
-    },
-    {
-      "symbol": "COIN",
-      "title": "Coinbase Global Inc",
-      "watchlist_count": 139420
+      "watchlist_count": 57038
     },
     {
       "symbol": "BMNR",
       "title": "BitMine Immersion Technologies Inc",
-      "watchlist_count": 29626
+      "watchlist_count": 29627
     },
     {
-      "symbol": "S",
-      "title": "SentinelOne Inc",
-      "watchlist_count": 33277
+      "symbol": "ZEC.X",
+      "title": "Zcash",
+      "watchlist_count": 13587
     },
     {
-      "symbol": "CRWD",
-      "title": "Crowdstrike Holdings Inc",
-      "watchlist_count": 66199
+      "symbol": "ANT",
+      "title": "Anthropic",
+      "watchlist_count": 56735
     },
     {
       "symbol": "XRP.X",
       "title": "XRP",
-      "watchlist_count": 245321
+      "watchlist_count": 245320
+    },
+    {
+      "symbol": "ZS",
+      "title": "Zscaler Inc",
+      "watchlist_count": 24104
+    },
+    {
+      "symbol": "WULF",
+      "title": "TeraWulf Inc",
+      "watchlist_count": 32886
     }
   ],
   "stocktwits_status": "ok",
