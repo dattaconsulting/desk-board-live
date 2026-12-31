@@ -1,6 +1,6 @@
 {
-  "generated": "Thursday, December 31, 2026 \u00b7 1:33 AM ET",
-  "ticker": "US HEADLINES: NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles  \u2022  TALLAHASSEE LOCAL NEWS: Tallahassee City Attorney Amy Toman files agreement to step down  \u2022  FSU FOOTBALL: What FSU Fans Should Watch For in Future Coach During UGA's CFP Run  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: takeaways from the Orange\u2019s disappointing loss to FSU  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $BB $USAR $SLV $PLTR $USO $RBRK $XLE $HBAR.X  \u2022  STOCK MARKET HEADLINES: Stock futures inch lower as traders limp into final trading day of 2026: Live updates  \u2022  AI MODEL HEADLINES: Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
+  "generated": "Thursday, December 31, 2026 \u00b7 2:51 AM ET",
+  "ticker": "US HEADLINES: NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles  \u2022  TALLAHASSEE LOCAL NEWS: Tallahassee City Attorney Amy Toman files agreement to step down  \u2022  FSU FOOTBALL: What FSU Fans Should Watch For in Future Coach During UGA's CFP Run  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: takeaways from the Orange\u2019s disappointing loss to FSU  \u2022  FSU BASEBALL: All-ACC linebacker Chris Jones re-signing with Florida State  \u2022  CAROLINA PANTHERS: NFL moves Carolina Panthers-Seattle Seahawks game on Jan. 3 from FOX to CBS  \u2022  CHARLOTTE HORNETS: What Does a Win-Now Deadline Trade For the Charlotte Hornets Look Like?  \u2022  TRENDING: $PLTR $BIDU $SLV $RBRK $CMG $MCD $USAR $ZEC.X  \u2022  STOCK MARKET HEADLINES: Stock futures inch lower as traders limp into final trading day of 2026: Live updates  \u2022  AI MODEL HEADLINES: Google joins OpenAI and Anthropic in banning AI from cracking encryption\u2014with a policy catch",
   "desks": [
     {
       "name": "US Headlines",
@@ -55,13 +55,6 @@
           "ts": 1798582740.0
         },
         {
-          "title": "BREAKING: City Attorney Toman to Step Down Following Discussions with Matlow",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY1N2LXNWQ0xUMW1WeWRvaW9RZE5sMTkydy1JTy0xTlJJNjJ5OHlkYUR5VGlrcnFGZ3M4NXlYV3JzMy14SjZBVENrWGplcy1iU0hZMlhqNE4tMGxESlRacHM2OXRPRmdZWmlKTHRtZ2pLV3I3RzhRQ2NvUWxockN6UlZvdGNnd05WcTl3V0tlUHoyUUtMcGxFNHk4aUxwVlUwZVozenZNV250OVp5RDZBcUppc0FKYkRGR1E?oc=5",
-          "source": "Tallahassee Reports",
-          "when": "Mon 9:35 PM",
-          "ts": 1798511755.0
-        },
-        {
           "title": "Tallahassee city attorney Amy Toman floats 'voluntary resignation' deal",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZThUZG9RbjBtbjZZOVROUEMzZXJwM2RlQlBnUnBnaGs3RHdQNTBHOVd1djhUTnNFUmlfUm5HdGpieXNQSjg1V3dNS2RFa0ZMQURlUjZOYTVaUkZNelBVWlBtX2dNTE8xTHRFak5EQkJBNF9XSGlJRm5mTktYSzBsNlREOUFYcU43MUJsX2tIX3NtVHNXVDQyODE4Z3FqM2tLSG9XQTR2QTZBc2d2VVpkV2IxME1RbWVDU2lEWlJkYjhGekVxOUE?oc=5",
           "source": "Tallahassee Democrat",
@@ -69,11 +62,11 @@
           "ts": 1798583280.0
         },
         {
-          "title": "TPD: Man critically injured in Tallahassee gas station shooting",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS2RsUEZyejdReHhSQjBXeDJEWUdMRklUSW14VF94WFo1MXFlLV9DLXY0Z1NFX2hvU0dLRE5sNmsxaUd6bUFoRXBWNlZBYlVBRUJNcUxQSUt1Y2twOGVjRlQxLU9lT2EtaDFfbjlzMGE2c1NaYUgxUjEwWTUtSERHMFRVWFc2TWowZ0V1akFXaGFhUnB5dUJIZzlURTdVb0ZXc1JzOGtfT0RfTXpxeEl4TFdaaVlaNzIzZUU5bU94QUF3WEYwczdtSktyQ3dUa1FZV0E?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Tue 11:15 AM",
-          "ts": 1798560900.0
+          "title": "Mayor Matlow Names Three Directors to Oversee Mayor\u2019s Office",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUE0ybGZZM0JRUUVxM1dUMzlBM1hsVlRaWmMySUlUd1JmaERaSTVoSm5lZ1dCWF9UYXFzTml0eEh5al9qVVBGdl80MlJMVmtzZU5veE1VN05DUTBtbnF5N3Q5OFgwVS1tUTFZVDF6eU0yVGVYSmxKdUtFRkd0dHMxNnZCTmZuUEYyT2R3c01vTVJmSWpHNWhBOC1CWVpkLWRKdTFCUA?oc=5",
+          "source": "Tallahassee Reports",
+          "when": "Mon 4:35 PM",
+          "ts": 1798493724.0
         },
         {
           "title": "Man charged with attempted homicide in Dian Road shooting",
@@ -81,6 +74,13 @@
           "source": "WCTV",
           "when": "Tue 2:55 PM",
           "ts": 1798574100.0
+        },
+        {
+          "title": "TPD: Man critically injured in Tallahassee gas station shooting",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS2RsUEZyejdReHhSQjBXeDJEWUdMRklUSW14VF94WFo1MXFlLV9DLXY0Z1NFX2hvU0dLRE5sNmsxaUd6bUFoRXBWNlZBYlVBRUJNcUxQSUt1Y2twOGVjRlQxLU9lT2EtaDFfbjlzMGE2c1NaYUgxUjEwWTUtSERHMFRVWFc2TWowZ0V1akFXaGFhUnB5dUJIZzlURTdVb0ZXc1JzOGtfT0RfTXpxeEl4TFdaaVlaNzIzZUU5bU94QUF3WEYwczdtSktyQ3dUa1FZV0E?oc=5",
+          "source": "Tallahassee Democrat",
+          "when": "Tue 11:15 AM",
+          "ts": 1798560900.0
         }
       ]
     },
@@ -96,32 +96,32 @@
           "ts": 1798686360.0
         },
         {
-          "title": "All-ACC linebacker Chris Jones re-signing with Florida State",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VabU1Qa1F5UU5oMlJtalR5ZlBBQVluNzJkMk9WT2NLLWNnek50SXp4Z19nQi1jZXVEa1U2MmNXVW1WQlRESUJ6aUxFbV9TVmZtMzZhUGxNbUdfMHQ1aVhqUXlTQ2xDVnRmbVJoNzkxRUJRSGNtTDh1YzBFdnp4czRwY3Z3SFB0WS1YNWxVakVKWmNJcG5WY0ZoRm9xVFJpN25ZNzRJNDM3OVlsR01qUmRuRHpobWs?oc=5",
+          "title": "Louisville 44-20 Florida State (Oct 9, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGhWZFQ4cUh5aXlxTlp5RVR1Uk10NHF2VTJjWFJtYXgxOTNURTVpcFJkdGdvVnVKSUhIY3dvLUU5dFZwcXVLdk02cFdQdjJhYThoaEFkSV9Va1l5dzNPbmoyY3VOeHktR3Q1c0tobE1GeVh1b0xtLXBUbmJIX1UwLW05ZnZOTTVIcV93?oc=5",
+          "source": "ESPN",
+          "when": "Mon 7:20 PM",
+          "ts": 1769473257.0
+        },
+        {
+          "title": "FSU Football's 5 biggest needs in transfer portal",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2JBSFEwenFhbGY4SXFCcEhUekNBYXM4YTdJX1Rwd1lmRVBjUXNUb0RHUU80VTdmd1RtN1pFb0x4dkFQTWFlTURYdldoZlZpY05waUNwQTFOblhhR3B2OFNzTkp2b2E3NjhXSzJqU1FWazFlODRjSWVUSHlweEkwZTVHU3gyRXlsMElnYkhFU1NpUkZITnA5Y1NuQXhTcjVmUnJfdmxUNA?oc=5",
           "source": "On3",
-          "when": "Wed 1:02 PM",
-          "ts": 1798653743.0
+          "when": "Tue 5:21 PM",
+          "ts": 1798582877.0
         },
         {
-          "title": "FSU center Sandman Thompson plans to enter the NCAA Transfer Portal",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEdlOS03bGVvSkVyRExOVGt5R3AtakhIenp4eGNvSmNLTi00V3FmRUxZbzI5WGJoaGNZTzhSNEVuQ3Q0ODEyOHl0WllocjVNb2lQN1NjSkt6SzFqazQ3UXFpalFPUGo2VnU1MGVyVUljcTJoQllRRll6aUwyT2NoTktJYTlWc3h0MVJwNHMzaXRCYUlYLUJtdjBpLVR5TTlzZ1BuRDZ3MzVMLXZzQm5KcjJB?oc=5",
-          "source": "247Sports",
-          "when": "Wed 7:03 PM",
-          "ts": 1798675438.0
-        },
-        {
-          "title": "FSU center Chavez \u201cSandman\u201d Thompson plans to enter transfer portal",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVhGbVV6SlNNbWI5UGJTcExhZ1lVZzg0MC1NdHI2SmF5U1RWVVFwT0lLdmdxclVzaVd6LWVzcmJCOTJxSlU5Wm1SUGxpQUstVVk2ZHV1MkJMb0FCTmhHQmkySWZUdjdWamYwUmFvV1ZPRWhZVHBtS3FLaGttQ2lOU3ZsRnpKcnZTZGJvZkF3MUI3eFVjV0hEZHIyQTc5YWE3V1lzOHNuQXhvZFc4VVcyU2JkbGM2U2FTLWZ5VjdB?oc=5",
+          "title": "All-ACC linebacker Chris Jones to return to Florida State in 2027",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2taWVA3dFM5LTVPZDVNclNYSWlNZF8yWnM5X2VOMUFQU01WeVNMWFFPdlFIMU1KMVlSMmlXalhFNElHb1h6Wmx3eE1iTVdiejMtNVBxUDVlTVVkSVZSS2NqUnZoX25NWUpZcE1ydlBZUS1NNV9ZdmFmSkNRN1ZvY2l0V0tOaG1DWmZXZjJUekJMVnkzWDVaMkJKNnRSREJFai1DaEc3dDhUcVlvLThHWUNJN1dlZVBIQ0twd0NVWkloa0Z1?oc=5",
           "source": "Tomahawk Nation",
-          "when": "Wed 6:48 PM",
-          "ts": 1798674490.0
+          "when": "Wed 1:44 PM",
+          "ts": 1798656282.0
         },
         {
-          "title": "Veteran FSU linebacker Blake Nichelson intends to enter transfer portal",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWN2Y211TEMtUlpReFk0MWtMemFva2JfU3VaaXlnRWhPbEx0aHVuQjlEb3MtQVJPUWFKNmd6cHJ1bUpkZkhFR3dYTTNNY1NVc2JEYUhvZDBUVG9RcGd1LU9RMzVFMUo3SkdLdmZCekh5cUpyNGVXd2g0bkg0WThvTTdsQVZqVGI1RWRPZXhTZjRLczJ0VlFhY0l1YmxxeU1RcjRJcUhINWlmUmhuM1llQ2kxSFFmTk5DZWtaOC1WSDJaZFlwQ1E?oc=5",
-          "source": "On3",
-          "when": "Mon 3:57 PM",
-          "ts": 1798491457.0
+          "title": "Glenn Schumann adds Billy Napier disciple to his Florida State coaching staff",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0VDYXRHdzd2WGdibVRIYTFzNFJuQlRqRjRLSkZ5dWFsU25abV9SOFRXSzN4cHpkeUM2OXBrSWpqdG9vRGcxM1NzR1RuN1Z5SWFQTENwajBkZURzOEZJZm1zREo0UEItZUtlMEVQbS13OU53ZGd5X3JlUng3UzFjbjFqcG03azhjdVVnT2s0UVQyS3BDNzJEeUsxb1VYaEJtVkp5dzRYNlBBS3RnY3Y2cm05eEdFVDBGUlE?oc=5",
+          "source": "Hail Florida Hail",
+          "when": "Wed 3:00 PM",
+          "ts": 1798660800.0
         }
       ]
     },
@@ -171,11 +171,18 @@
       "type": "rss",
       "items": [
         {
-          "title": "Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmI1eXJIRHN3N2lZREpIWHpTSFJBMzZLTlQ0VWxRZ0J4eUYxdExIb2kzdElLd2xMdzlNbEtiN1ItVUhZUEZQYzJyOEwwUk9ieDQtemoybjR1dnRpVUpwUFZvU0JodVFpS2JRbzd4ejFJTjZiOVRBUFB1OWdyaExmc1NIRW5TM01XZjJR?oc=5",
+          "title": "All-ACC linebacker Chris Jones re-signing with Florida State",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VabU1Qa1F5UU5oMlJtalR5ZlBBQVluNzJkMk9WT2NLLWNnek50SXp4Z19nQi1jZXVEa1U2MmNXVW1WQlRESUJ6aUxFbV9TVmZtMzZhUGxNbUdfMHQ1aVhqUXlTQ2xDVnRmbVJoNzkxRUJRSGNtTDh1YzBFdnp4czRwY3Z3SFB0WS1YNWxVakVKWmNJcG5WY0ZoRm9xVFJpN25ZNzRJNDM3OVlsR01qUmRuRHpobWs?oc=5",
+          "source": "On3",
+          "when": "Wed 1:02 PM",
+          "ts": 1798653743.0
+        },
+        {
+          "title": "Three Homers Open Fall Ball at Howser - Florida State University",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcDJQSTB1dEJock9pWkk1Sm53cmVvT2RqdlhPM0RjcF93WVA5Y25jZjduTGlRZzExNWxMV1REc0RLRmFPN013WDRoQW9IVXpGakVnOElwUzRzSDhhM0x6ME5zeWJSazdfLVRlQ29qNFJmNU03N1J0SHpLU0x4WEhWODR2NElaMlhoZFVF?oc=5",
           "source": "Seminoles.com",
-          "when": "Tue 3:00 AM",
-          "ts": 1791270000.0
+          "when": "Fri 3:00 AM",
+          "ts": 1792134000.0
         },
         {
           "title": "Bulls Continue Fall Ball Saturday vs. Florida State",
@@ -185,25 +192,18 @@
           "ts": 1792825200.0
         },
         {
-          "title": "All-ACC linebacker Chris Jones re-signing with Florida State",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VabU1Qa1F5UU5oMlJtalR5ZlBBQVluNzJkMk9WT2NLLWNnek50SXp4Z19nQi1jZXVEa1U2MmNXVW1WQlRESUJ6aUxFbV9TVmZtMzZhUGxNbUdfMHQ1aVhqUXlTQ2xDVnRmbVJoNzkxRUJRSGNtTDh1YzBFdnp4czRwY3Z3SFB0WS1YNWxVakVKWmNJcG5WY0ZoRm9xVFJpN25ZNzRJNDM3OVlsR01qUmRuRHpobWs?oc=5",
-          "source": "On3",
-          "when": "Wed 1:02 PM",
-          "ts": 1798653743.0
+          "title": "Two FSU baseball stars named to top 50 MLB prospect list",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemU3OUFlRVFGbTVVVUVGQk1zdkdKMEdtaHhqRVVLNzJldUpldHZBa2RsUGFpU0ZIWDVETnJEYi14LWw2Z0d4cTQxaGVmczZFU3dsT3lPREE1UlNSVU5OcUVxUWVYLTQxZTZlVzhkVU81LUxkWW5zRGlaUjVROS1KMG8wQ0FDZVlL?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Wed 3:46 PM",
+          "ts": 1798058809.0
         },
         {
-          "title": "Florida State baseball announces 2027 fall ball roster",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDh3c0U3QTFISWw2cW9mUEIwYmdObGduRl9IRnMwekwwSFduTUVySWs0NHlURHBiQWgyTjZONVo1OV9SbEF5R0NzU1FYUjJabDJQWF9hN05RSXktS3RUN2IwaS12YW5uQU8wQUhvNllNa1I0ZVdUb24ycmNOMWRiUmdWcS1jdGlQVklFM2x3UTZQMER3UU1YVGZqdGRJZWtDeW13XzZCTHlUWXVfSjhPUUZtMUN6QzJmWU9HU2dNeWx4Zw?oc=5",
-          "source": "Tomahawk Nation",
-          "when": "Wed 3:00 AM",
-          "ts": 1787727600.0
-        },
-        {
-          "title": "Three Homers Open Fall Ball at Howser - Florida State University",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcDJQSTB1dEJock9pWkk1Sm53cmVvT2RqdlhPM0RjcF93WVA5Y25jZjduTGlRZzExNWxMV1REc0RLRmFPN013WDRoQW9IVXpGakVnOElwUzRzSDhhM0x6ME5zeWJSazdfLVRlQ29qNFJmNU03N1J0SHpLU0x4WEhWODR2NElaMlhoZFVF?oc=5",
-          "source": "Seminoles.com",
-          "when": "Fri 3:00 AM",
-          "ts": 1792134000.0
+          "title": "Florida State baseball splits fall doubleheader with North Florida",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEdrdERNVXY2YzJmUno3OUdETm9teUNfQm8zdWt6c0xuZFVkX1VfYURrTndiS21iSngyTVBHUi1BclMtSnNsdHc5LVc5ZjJnQ2dfTG9vSU0xMGFJNUswX3VNckJaNl90T0ZGdHI4VU1SMkJqOHZqazFWeEtDbGdSY2dtelRuX2tkQUtaaFpScXhXd1FyR0h5UzBrYVlhQVk4akI2U0tRWkRXNWNQcTZHaUQ4eUpjaHl1Mk8zZFlNVQ?oc=5",
+          "source": "FSView & Florida Flambeau",
+          "when": "Sun 3:00 AM",
+          "ts": 1792306800.0
         }
       ]
     },
@@ -219,20 +219,6 @@
           "ts": 1798586926.0
         },
         {
-          "title": "Bryce Young is mastering the art Carolina Panthers need most in the playoffs",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcldKY0VmaS16aUh3emw0ZkNUQWt2T1JORVZxZUw1LU9sUWVpZDV3NWxFZVB1MUt6R2ZBVFBoaWhMQ2p5RlhUWElTQlNKZ2hqcTNfVExsc2N5bTFTVXQxZ2FPakkzc0wtSVdiLV9XMXdJTmVVN05mOURaeEJhWmlaZXQxTnB2ZVc0Y05n?oc=5",
-          "source": "Cat Crave",
-          "when": "Tue 12:00 PM",
-          "ts": 1798563601.0
-        },
-        {
-          "title": "Ask The Old Guy: The vibes are immaculate",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSUltR3FRMy1rbldNNFNaMndJREhLV3Z5N2RWZDY1N3RzcXhaZUpIWkExUjQ3LTBKNU1MeDB1NlVsX0lnaVpJRkhMbWlCSEl2cmZ3SWlnV0VqcTFrZWtzY29NN3lDZk04X1ZLMEo0bndPTGRJWG5VVi1Bckg3U3AxQVBUNDNsTXdIQjVRSFA5VE92RzBYTi1obnFWUzNyMHVDQWdyVGMzYlVXdWZLbnVJcnFoOEdhU1VuZGh5VUw1bWJOMm5EcG9wOHdYTW9nY0pRd1dQT0tGNjNfN1NFRzI0?oc=5",
-          "source": "Carolina Panthers",
-          "when": "Tue 4:27 PM",
-          "ts": 1798579647.0
-        },
-        {
           "title": "Bryce Young Becomes Third Panthers QB With 4,000 Passing Yards",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0tOSmZodUE3ZnpyYUh5XzdiR2NJbThReUpFaEMxbEdKMGhRNHJQOXE4X0NvZGJRTndVcS1NT2l1SFpWSEVTV2JneTF0UnFnd0k0LXV2ZV9FV2p0ay15X2s0eWduejZlYTYtZDlqSThTbzB3dmhSRi1DbGEzSXNrUTdsYWdrVUt0endIYlJtYk4?oc=5",
           "source": "Yahoo Sports",
@@ -240,11 +226,25 @@
           "ts": 1798476679.0
         },
         {
-          "title": "Panthers fans up in arms after Chuba Hubbard\u2019s Pro Bowl snub",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWttODc0c21TcnFKaVVEbkVZaXM4TTVNSVd3SVUxbmVyRUJHanRGZEJ3NkFsMzBjVE5Hc2hyRkU3MVJ5b3oxNVNNY0EyNjhaZ0RFZzNGXzAxWVd0Ukc3SFBNa2RzdlhqRFNfOFY5Nlp3ZVNGU1g3ZnQzcndkQkhBUFJUbkZGZzFuYzdEOHp3?oc=5",
+          "title": "The Panthers Got Hosed in NFC Pro Bowl Voting",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDVpb19LZy1QaW85VWgtSmxIQzJvVFN5V3c1bWswYnQ1dnVFa19QQ2xEY3FrTW4tSFk3Z1B2Y1lBSEFSdmJYbEpuMFV4NE1uVXBUSl8tUFdaZDc0ZldiNVlnbGs2d2MyVkFsZm5YY29HUmtyMzk1bFNFRndheU1VUzdXNGZPdw?oc=5",
           "source": "Yahoo Sports",
-          "when": "Thu 12:22 AM",
-          "ts": 1798694520.0
+          "when": "Wed 10:17 PM",
+          "ts": 1798687020.0
+        },
+        {
+          "title": "Panthers vs Steelers game review: A different way to win",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdy1PQ3dUY1NSNzJJQXdHR1FWQnpCLXVhS3o0cG11RmZNZmZSTllKUS1fMDZSdGZNRVNSWXJWZ0xReDFVdFktSlJTaXJmY29JdDVEVjFZN240S0o1M2xXcXlVN3hUVnR0aW5qbXBRMEI2M2FXRnRFTVJjUlN0NG5kNWQxOWhCYVRxZmttY3JrN0NKTlVXaU04X2EwOGNBR0ZUcTY5TkdnZnFJQXFEZHFRNUItZHc4MFJ2MjFHNEZn?oc=5",
+          "source": "Cat Scratch Reader",
+          "when": "Tue 8:00 AM",
+          "ts": 1798549200.0
+        },
+        {
+          "title": "5 takeaways from the Steelers\u2019 16-6 loss to the Carolina Panthers",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2NrWFdBREVwa1R1MWNCeU5zQ3R3ajdjeFAzeGNNVkdFeE9PbzdpTFZFbFU1X0UzNmNoV0o0VWFmQlkyQ1FVckZfTGpZcTlKMWlSY0gxalo1Y0VjNVBlamVhRHVOSW5paFNfS0wtbWJaQlA2QlBoeUdrUHhLWGt0NDNwV0dDRnotbGQwMm1HZ1ZCbkVwZU1sQWFLZ25wS3NoQWVyRkJBZWRFUTN1b2VPZEt4QU5mSzJ2WVlRdWtxS29fWUhQei1wajR6Y3lwSXM4LWRCM2dfOXBTSzlYQ3ZaNkhpdkF0YmwyUWliTHhCbXAxaXVaSUFCZU1mQ3VReGloaW8zZm5yVzdwM1dKNmZLNw?oc=5",
+          "source": "Behind the Steel Curtain",
+          "when": "Mon 6:00 AM",
+          "ts": 1798455600.0
         }
       ]
     },
@@ -260,18 +260,11 @@
           "ts": 1798643047.0
         },
         {
-          "title": "Charlotte Hornets 96 - Washington Wizards 90: Final score, results, recap, box score, stats",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQWNxd0hfejN4U25VWFl5amk0TW9oRC1rN0Q2WnBqczdzTlhsN29MeW5yTGVLOUtqYUNnNnRpWWY4aVItdjdqLXhIM0xJNGNrNlN4aEdwUWNGTW5ndGZ6TkRDOTJ5RUlDR2dUQXlDdTNRS1NweFNhQjJSbTJPT3d5R0Fibw?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Sat 3:00 AM",
-          "ts": 1797062400.0
-        },
-        {
-          "title": "Raptors 117-111 Hornets (Dec 7, 2026) Final Score",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yOUhicUE4ZkMyNmh1dHFUYmdydFphd3FZb1BkVjlHNnhrU1JjZmpZb3E0Mjh3VUZWU3dlQVZHX0Y3MU5QUmJzQkpZajdZSXFLRmxaOFA0UmtjR1JqSWVMVTVDcHhXdER1RWl5Ym1wUTRTdw?oc=5",
-          "source": "ESPN",
-          "when": "Sat 2:36 AM",
-          "ts": 1795851402.0
+          "title": "2 Things the Box Score Won't Tell You After Magic Loss vs. Hornets",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmM0enhQQkpZSVFXN1A0NWxQWTBVeUpjNFJZZXFWeGtHcV9qQUItUkxJZkVscEJQVVpKajdFSFBtMldHMkZ5Rm1YdnpvZHVNUlZ1dlBWU25yRTBvdnNDS3VLOG5IcEFlX1dQbWl6c2tKUUl6RFZUc29KTlM3ZWRQZUw1RGdRZDJCN0lhRGxoMEFqc25OVXNTZU1La1FPSkk?oc=5",
+          "source": "Sports Illustrated",
+          "when": "Tue 9:29 PM",
+          "ts": 1798597744.0
         },
         {
           "title": "San Antonio Spurs vs Charlotte Hornets Prediction, Picks & Odds | NBA Thursday",
@@ -286,6 +279,13 @@
           "source": "Field Level Media",
           "when": "Tue 10:12 PM",
           "ts": 1798600326.0
+        },
+        {
+          "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1M2eDVxQnIxVHhveHF0V2JGSGlRaGNIV3dWUWdPX2FiUUk1Z1l2a19SZm9CMkI1WWM5RVAtRndoN043U2NRTThjTXBteUFCQmlrLS1aamg1TEdIOUJnejQ2QVBaMTdyTVlBczlORktQOTVjamtpSWZ5ZDJfNlh4LXlyNWNtOHVTVFhObGdsRXFhRmZMNGFSbFdyRHNuVEp2TUtnTQ?oc=5",
+          "source": "ESPN",
+          "when": "Wed 7:00 AM",
+          "ts": 1798632000.0
         }
       ]
     },
@@ -295,64 +295,64 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "BB",
-          "title": "BlackBerry Ltd",
-          "watchlist_count": 153078
-        },
-        {
-          "symbol": "USAR",
-          "title": "USA Rare Earth Inc",
-          "watchlist_count": 23317
-        },
-        {
-          "symbol": "SLV",
-          "title": "iShares Silver Trust",
-          "watchlist_count": 62437
-        },
-        {
           "symbol": "PLTR",
           "title": "Palantir Technologies Inc",
-          "watchlist_count": 326619
-        },
-        {
-          "symbol": "USO",
-          "title": "United States Oil Fund",
-          "watchlist_count": 75843
-        },
-        {
-          "symbol": "RBRK",
-          "title": "Rubrik Inc. - Class A",
-          "watchlist_count": 7182
-        },
-        {
-          "symbol": "XLE",
-          "title": "Energy Select Sector SPDR Fund",
-          "watchlist_count": 24954
-        },
-        {
-          "symbol": "HBAR.X",
-          "title": "Hedera",
-          "watchlist_count": 36390
+          "watchlist_count": 326626
         },
         {
           "symbol": "BIDU",
           "title": "Baidu Inc - ADR",
-          "watchlist_count": 66581
+          "watchlist_count": 66587
         },
         {
-          "symbol": "WULF",
-          "title": "TeraWulf Inc",
-          "watchlist_count": 32885
+          "symbol": "SLV",
+          "title": "iShares Silver Trust",
+          "watchlist_count": 62442
         },
         {
-          "symbol": "FCEL",
-          "title": "Fuelcell Energy Inc",
-          "watchlist_count": 144080
+          "symbol": "RBRK",
+          "title": "Rubrik Inc. - Class A",
+          "watchlist_count": 7191
         },
         {
-          "symbol": "FTNT",
-          "title": "Fortinet Inc",
-          "watchlist_count": 14125
+          "symbol": "CMG",
+          "title": "Chipotle Mexican Grill",
+          "watchlist_count": 62365
+        },
+        {
+          "symbol": "MCD",
+          "title": "McDonald's Corp",
+          "watchlist_count": 42956
+        },
+        {
+          "symbol": "USAR",
+          "title": "USA Rare Earth Inc",
+          "watchlist_count": 23326
+        },
+        {
+          "symbol": "ZEC.X",
+          "title": "Zcash",
+          "watchlist_count": 13601
+        },
+        {
+          "symbol": "GOOG",
+          "title": "Alphabet Inc - Ordinary Shares - Class C",
+          "watchlist_count": 316391
+        },
+        {
+          "symbol": "NVAX",
+          "title": "Novavax Inc",
+          "watchlist_count": 108240
+        },
+        {
+          "symbol": "GLD",
+          "title": "SPDR Gold Shares ETF",
+          "watchlist_count": 97949
+        },
+        {
+          "symbol": "NVTS",
+          "title": "Navitas Semiconductor Corp",
+          "watchlist_count": 27610
         }
       ]
     },
@@ -368,32 +368,32 @@
           "ts": 1798690441.0
         },
         {
-          "title": "The Smartest Dividend Stocks to Buy With $2,000 Right Now",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmRyMDJfWVNEeGNIQnF4U0MyWEV1djBqenBDcDJjUGVkemtSdEptNnJQdGFlUm51by1Sb014YzQ5MmxUQ2xTQjhNSUlLQUxGU3hjOThCMXE1SVdIVzZzLVVPRXFrRWk5bkpaQU5RUW05cUltaWk0cnBJT3psb2NORkZBeWxhTHVXLUpNUUk3Z2VIY0NDLUJ6ckhJYw?oc=5",
-          "source": "Yahoo Finance",
-          "when": "Thu 12:37 AM",
-          "ts": 1798695450.0
+          "title": "(1) FTSE 100 heads for 10% gain in 2026 after positive year for global markets \u2013 business live",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa2dTem1EeENRT0JwSzdaelU5THUzUFRjTHVnbmtUNnplVnFuX2kzWmtXRndlQk5qNHFZZnNPU0M5TVhMNHN1di0xSHg0OGJFUl9JVndRSVNtRUNQcWdNU2E0bnhXemRRRDk2djhNLTg1MURxeVVQRUZyNXBrcFREd3dOZ0NoMXFwWHRNR0VYQ3RIdW00SlVJYk0zTHljbnEyOHZOTS13RjRxakhyc1FGRTlRV2tCRWJua2lpS3pfRUhUbFN0azFtM3dUOFBfc0o1UlIw?oc=5",
+          "source": "The Guardian",
+          "when": "Thu 2:41 AM",
+          "ts": 1798702878.0
         },
         {
-          "title": "Kazakhstan Stock Exchange : As of December 31, bonds KZ2P00021173 (MFSLb20) of Safe-Lombard LLP are transferred to trading mode in \"clean\" prices",
-          "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOX3BZWXFwTDBfb3J0Wk1CZTY4WVMwY3FnbElDUEJKMUFOOUJvUFhHT3RXd0hOTjhHdGwtcl9lMDFvUVA4WVMwTWZTSW51aktIR0hPV2NMQ2pnS1EtYkF4Z05KeG0zeDZNRC1WWVNzYkZSRW9PbXpWRXZBZWpsX3FENWVGWDhULWtkWTJ6RG01eGdaMU9OallGYWVUSGlRU1lQemVsSHVCOUVnZnMxblFpTWNnanlYcnFZU3huQmo3aXN0aER2REcxaU5fUXRveWZZLVg3Qno0OUw4MUh4UjlkMlRCYVFNSUNxbE91bDc5ZVV2aVF1R1dMMmFOZ0RBcEMtbmRtZWkzNmN6Sm5pdHZZOFJFcFREbERxU05xSkJuTEZXcXptUTE1T24wQkE1WDUtSnJxWVBIMno1R1dHRWFCMFRqSnZNaW5UaVpmZVVkWlNidG9BaG9ZUjFubVlycWtmRWFv?oc=5",
-          "source": "www.marketscreener.com",
-          "when": "Thu 12:36 AM",
-          "ts": 1798695388.0
+          "title": "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUl9qbGotZTNKcFdHVnFXLTZON01lYkQ2RnBmVG1kZFJRYzYybXU0TFBQeThOcXV5S3B2R1VUd00yZ3hmUEpUYURmdks2VDZDX3YwaW5hbENCMXlvbURvNU4tUFNCOU40cGdIaGJFem9vV25Pa0tFVUY0TzRfcDJpNmR6RUlDMmRXaUdaT0NYdWpfYkdLME1yRm9JSFpzRGRJVTBrYzNDSW1VdW5rdmc2bEhfTzZOTzd3V3FoVUlLUW14d3c?oc=5",
+          "source": "The Motley Fool",
+          "when": "Thu 2:00 AM",
+          "ts": 1798700402.0
         },
         {
-          "title": "Devon Energy (DVN) Stock Looks About Right At Today\u2019s Price",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMUtEUFh2d1pjbEpoY3hFZ3M1YXB4SnBFRTNBYjBqOHhWeXNJcTB4LXd4Y1Z2ODZ0dW1qdWE2bnphb2VCRmNwSGxUZ0h6OEVZejh5ck9yX2ZpSkFETU50a3BCT2lqR09zcmNDS2V1cnd0QUNsREdiVXZLSkFmTVQ4VlRDTXhZVnRsMDR6d3RvQlRRVVM0MGg5Rw?oc=5",
-          "source": "Yahoo Finance",
-          "when": "Thu 12:31 AM",
-          "ts": 1798695072.0
+          "title": "No Australia and New Zealand stock market report on Friday, January 1",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHFhemJ3R056dkdGa2hGUWdWV2JRRVN6eDhyRkFUcmZnUzBpeGRRVlkxbnVWSUZRWGlVbVdYV1NGSlRjUXVha0o4X1lCV2RCY0NOc2JYUlpCYVB4a0JfMVVYTVlaN0M2QlFPcWd6VERPQ0V3aF9MM3hIUlpJRW5HZjZoUzhlTW5aTWY3amtzM1k4UW44MjVkV0k3b1BQNThjSXdEek1DWHhOSnR5aE1xX21yVHJBUjhpVFFFcnZn?oc=5",
+          "source": "marketscreener.com",
+          "when": "Thu 1:51 AM",
+          "ts": 1798699868.0
         },
         {
           "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
           "source": "Bloomberg.com",
-          "when": "Thu 12:57 AM",
-          "ts": 1798696631.0
+          "when": "Thu 2:05 AM",
+          "ts": 1798700700.0
         }
       ]
     },
@@ -402,11 +402,19 @@
       "type": "merged",
       "items": [
         {
+          "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption\u2014with a policy catch",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMjN1WjZJbkxpUmcwRWtKa3gyOG9FWURCUUJ4cTFveVQ3NkxpWHgzZnlFWXFtdWxKZ3JMa1pjMzlfbEtyWmx0N3lTWWJkaUo4SGhTSGVOSUUyVGw4NEx1ZkZtVFpuS3R6NUs1TllPZ09RenVnUm95dTg5akRoNGtyTzJNakpwbVd3VVpLdW8ycmk3M1I3U21PS3hR?oc=5",
+          "source": "Yahoo Tech",
+          "when": "Thu 1:53 AM",
+          "ts": 1798699980.0,
+          "label": "OpenAI"
+        },
+        {
           "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnJfenAzdXFSdnNScHNMS09OaUMyTXFsSDNyc2hXaVoyZldKMHlUclp1THpkU1p4dDlMbWdVVzRWTmRpRm5OYms2alJHV3BUaTE5THQ3bERmWWRjbnY1RVBWMG1kUEdaSndmbmF4Sm1ZSS1CU18wS2NCNV9BRFBOOUhhNVlFczdHNVdwbjRMb2hKbmFrWFVMQ21PVUl1X2ZaRFpxU2xteU8xckdiaUVsRi1wOXRTbDhwUEJQUDBtTnZqNmp1UHJQcnBoblFsZTduMjFVNXU4S0FJR0xJenRweDN4TlV1QQ?oc=5",
-          "source": "The Detroit News",
-          "when": "Thu 1:12 AM",
-          "ts": 1798697529.0,
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTm9KWC1fQ003clRLaEJfaWh2dWRKUDR0QzY4dUdtU3dMSDFuMzd0d0E5OHNJNUpuaUloMEszRnR2T2hFS1FSdF9DVWU0cjh4dHRnLV95bHhremE2ZnNFS2VCTFotaWk4LVFsODBWQzhFS2g5QnJOM1c1dE9SZE52X2RWcWNJdHdrVmtsdzM0ZzJocDlKSmJJNkhYNkxrYnZ4eTUxZU95SHN0eGw5cmZMMmdXUzNsOUE5UTlUVElLRlBYem05UHYtRzBpYUVfN1VTOGVzamlteXJEZ1BENmc?oc=5",
+          "source": "Detroit Free Press",
+          "when": "Thu 1:18 AM",
+          "ts": 1798697884.0,
           "label": "DeepSeek Flash"
         },
         {
@@ -418,92 +426,84 @@
           "label": "Grok"
         },
         {
+          "title": "US Says China\u2019s Military Sought DeepSeek, Alibaba AI Models in 2025",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5",
+          "source": "The Defense Post",
+          "when": "Wed 5:03 PM",
+          "ts": 1798668182.0,
+          "label": "DeepSeek Flash"
+        },
+        {
           "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
           "source": "Reuters",
           "when": "Wed 2:48 PM",
           "ts": 1798660116.0,
           "label": "Grok"
-        },
-        {
-          "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
-          "source": "Engadget",
-          "when": "Wed 1:56 PM",
-          "ts": 1798657015.0,
-          "label": "Grok"
-        },
-        {
-          "title": "Meta\u2019s Muse AI Agent Faces Lawsuit Over Signal Message Access",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNERXX2JaYzdCM3BzcTVTanBFQ1lLY3BONGw0OTNOWmtCYmZSZTdZMXduUFBLXzZNQ2tZaTFtSzlYeWJXLXpubFVleUlZaWgtazJLUzNCRXBxQ3dCcTRCbFhwY3BjcmpCQlJjWHFtNldKcE1lNjR3NVRoY1M4ZnVhYXViWHVQU0FfM2EwM2c5MFJ5YTQ?oc=5",
-          "source": "Gadget Review",
-          "when": "Wed 1:52 PM",
-          "ts": 1798656752.0,
-          "label": "Meta Muse"
         }
       ]
     }
   ],
   "trending": [
     {
-      "symbol": "BB",
-      "title": "BlackBerry Ltd",
-      "watchlist_count": 153078
-    },
-    {
-      "symbol": "USAR",
-      "title": "USA Rare Earth Inc",
-      "watchlist_count": 23317
-    },
-    {
-      "symbol": "SLV",
-      "title": "iShares Silver Trust",
-      "watchlist_count": 62437
-    },
-    {
       "symbol": "PLTR",
       "title": "Palantir Technologies Inc",
-      "watchlist_count": 326619
-    },
-    {
-      "symbol": "USO",
-      "title": "United States Oil Fund",
-      "watchlist_count": 75843
-    },
-    {
-      "symbol": "RBRK",
-      "title": "Rubrik Inc. - Class A",
-      "watchlist_count": 7182
-    },
-    {
-      "symbol": "XLE",
-      "title": "Energy Select Sector SPDR Fund",
-      "watchlist_count": 24954
-    },
-    {
-      "symbol": "HBAR.X",
-      "title": "Hedera",
-      "watchlist_count": 36390
+      "watchlist_count": 326626
     },
     {
       "symbol": "BIDU",
       "title": "Baidu Inc - ADR",
-      "watchlist_count": 66581
+      "watchlist_count": 66587
     },
     {
-      "symbol": "WULF",
-      "title": "TeraWulf Inc",
-      "watchlist_count": 32885
+      "symbol": "SLV",
+      "title": "iShares Silver Trust",
+      "watchlist_count": 62442
     },
     {
-      "symbol": "FCEL",
-      "title": "Fuelcell Energy Inc",
-      "watchlist_count": 144080
+      "symbol": "RBRK",
+      "title": "Rubrik Inc. - Class A",
+      "watchlist_count": 7191
     },
     {
-      "symbol": "FTNT",
-      "title": "Fortinet Inc",
-      "watchlist_count": 14125
+      "symbol": "CMG",
+      "title": "Chipotle Mexican Grill",
+      "watchlist_count": 62365
+    },
+    {
+      "symbol": "MCD",
+      "title": "McDonald's Corp",
+      "watchlist_count": 42956
+    },
+    {
+      "symbol": "USAR",
+      "title": "USA Rare Earth Inc",
+      "watchlist_count": 23326
+    },
+    {
+      "symbol": "ZEC.X",
+      "title": "Zcash",
+      "watchlist_count": 13601
+    },
+    {
+      "symbol": "GOOG",
+      "title": "Alphabet Inc - Ordinary Shares - Class C",
+      "watchlist_count": 316391
+    },
+    {
+      "symbol": "NVAX",
+      "title": "Novavax Inc",
+      "watchlist_count": 108240
+    },
+    {
+      "symbol": "GLD",
+      "title": "SPDR Gold Shares ETF",
+      "watchlist_count": 97949
+    },
+    {
+      "symbol": "NVTS",
+      "title": "Navitas Semiconductor Corp",
+      "watchlist_count": 27610
     }
   ],
   "stocktwits_status": "ok",
