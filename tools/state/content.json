@@ -1,6 +1,6 @@
 {
-  "generated": "Friday, January 1, 2027 \u00b7 5:43 AM ET",
-  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: New Sephora location coming to northeast Tallahassee. Here's where  \u2022  FSU FOOTBALL: Sam McGrath is leaving Ohio State to join Florida State's staff  \u2022  FSU MEN'S BASKETBALL: Florida State 67-53 Syracuse (Dec 29, 2026) Game Recap  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $FUBO $SMMT $BYDDY $QNT $BA $AGLT $DELL $LLY  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
+  "generated": "Friday, January 1, 2027 \u00b7 6:29 AM ET",
+  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: New Sephora location coming to northeast Tallahassee. Here's where  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Florida State 67-53 Syracuse (Dec 29, 2026) Game Recap  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $BA $AMP.X $XRP.X $SMMT $XLE $RVMD $CVNA $ETH.X  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
   "desks": [
     {
       "name": "US Headlines",
@@ -89,11 +89,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "Sam McGrath is leaving Ohio State to join Florida State's staff",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2RhTTQxRlI3YnJiY0lXRUMzRWpRNG5CNjJucU9CQWF3RXZ5Z2thOE1SZkRYWjFXQk5aUjRBRENRU2NpTi14Si1lSjlsanlxUXpKdU84dWlrR3VWT25VdXdUc2xpbFhkbkJUOWJnQ1RGY0R1Tmk0RWd0T3BXOWF4RGFEbWZiWEVHM1RIVnFKay1aZWJ2cUxodnAySlQ5QUQ1M1A5dlpKQVVkZXJGRzBWaVlfa1h0WTRoODFNZXV0Z3pBR0JWem5RcU1LYm15TElyVEc5Q2o4VQ?oc=5",
-          "source": "247Sports",
-          "when": "Thu 3:05 PM",
-          "ts": 1798747510.0
+          "title": "Noles News: FSU gaining momentum with multiple elite 2028 recruits",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnhBWEJGTjAyTG9KWXpkb1ZwTTVMRXZtbV9JbFR0dTFtV1pabzNrZUpJS3JJNUVyOFlFYi1CT3FPbWNzZ3paaTc3UlZvcGhKSHVHaUJ5VkZ6SE5XZXNjNTFNZUt6U3o4aHJER0hScXFMQTlyTnRVbE92amhjbldWMjF4cTZ4VFhrYWdYNUxIWS13S3ozT0hrSnh1d1ZTZw?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Fri 6:00 AM",
+          "ts": 1798801200.0
         },
         {
           "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score",
@@ -101,6 +101,13 @@
           "source": "ESPN",
           "when": "Wed 2:07 PM",
           "ts": 1769022445.0
+        },
+        {
+          "title": "Sam McGrath is leaving Ohio State to join Florida State's staff",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2RhTTQxRlI3YnJiY0lXRUMzRWpRNG5CNjJucU9CQWF3RXZ5Z2thOE1SZkRYWjFXQk5aUjRBRENRU2NpTi14Si1lSjlsanlxUXpKdU84dWlrR3VWT25VdXdUc2xpbFhkbkJUOWJnQ1RGY0R1Tmk0RWd0T3BXOWF4RGFEbWZiWEVHM1RIVnFKay1aZWJ2cUxodnAySlQ5QUQ1M1A5dlpKQVVkZXJGRzBWaVlfa1h0WTRoODFNZXV0Z3pBR0JWem5RcU1LYm15TElyVEc5Q2o4VQ?oc=5",
+          "source": "247Sports",
+          "when": "Thu 3:05 PM",
+          "ts": 1798747510.0
         },
         {
           "title": "Roundtable: Analyzing, grading Glenn Schumann\u2019s inaugural FSU coaching staff",
@@ -115,13 +122,6 @@
           "source": "FSU Wire",
           "when": "Fri 3:00 AM",
           "ts": 1796371200.0
-        },
-        {
-          "title": "All-ACC linebacker Chris Jones re-signing with Florida State",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VabU1Qa1F5UU5oMlJtalR5ZlBBQVluNzJkMk9WT2NLLWNnek50SXp4Z19nQi1jZXVEa1U2MmNXVW1WQlRESUJ6aUxFbV9TVmZtMzZhUGxNbUdfMHQ1aVhqUXlTQ2xDVnRmbVJoNzkxRUJRSGNtTDh1YzBFdnp4czRwY3Z3SFB0WS1YNWxVakVKWmNJcG5WY0ZoRm9xVFJpN25ZNzRJNDM3OVlsR01qUmRuRHpobWs?oc=5",
-          "source": "On3",
-          "when": "Wed 1:06 PM",
-          "ts": 1798654006.0
         }
       ]
     },
@@ -199,11 +199,11 @@
           "ts": 1780470000.0
         },
         {
-          "title": "Florida State expected to hire Rob Sale as assistant OL coach",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZEhMd3cwdy1FUGhEaWFrMEtlUUZGajV2cDFzckhqbGx2Z0tHbHh2aXR0M2JXZlp0TkxkamFqdFNySi1SVzVMUWtTS3RzYUNTdGVRM3cyYlBYNHo3dDc4S01tdHJ2X1oyX2RHbEtVTjA1RFBReVpZZ1dOQ3ViV1piaTBSa05yU0xxbExZU3VNcks2WlVaNDhobFBJSzJjY1hXakl0b3hxT1hNU1ZBYThtcGhBT1ZMeW1l?oc=5",
-          "source": "On3",
-          "when": "Wed 7:29 AM",
-          "ts": 1798633787.0
+          "title": "Florida State baseball leaves Tampa with 10-1 win over USF",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFgwS0dmcWs3VjUzektJUzgtcm0tVXhjVTJFRGhnWTdCbVZQQjkzdkdidnBqYVZMVTVZckJGcVJPV2ZiNldTS2VDOXVIMTBEd2FnbWpwYjVjN3M4N3A2MEY0b2NjZko2NkJSQ25KRzdMZmkxY2ZOY0tQOXZIRktkcFljS2piR0pNdWZfXw?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Sun 3:00 AM",
+          "ts": 1792911600.0
         }
       ]
     },
@@ -219,11 +219,11 @@
           "ts": 1798736813.0
         },
         {
-          "title": "What to know for Seahawks\u2019 game vs Panthers",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1hBa0oxT2dtQ3hBYlRKYUxNWDZ3cjFzcjZDTVhfSmM1ekhrbDFoazVkZWppUjU1a0FkYlQ1SC1WSnhLeERSbnIyZF9sY1pGblI5aTVUN0lMeUQxVXBYRVZWYXMyOU1GNFZvZDVONGd5UUZSMXdPZDlhT3JVXzVSWXJLUTVpcHo3dzVuUkRxcU5DWjh4WjAtc0RqQUg1UC1RNi03aUtGaFluMlhCODdOeQ?oc=5",
-          "source": "Seattle Sports",
-          "when": "Tue 1:48 PM",
-          "ts": 1798570132.0
+          "title": "Three takeaways from coordinators on Thursday, including Jaelan Phillips affecting a lot of passes",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHNzT2hsSmFWRjdSdWN4bGZEQWszdkRrZlI3TGJLVW9EWnJOa3Z1NzJmV1hGbjRicU5SQ2hVcHcybUVIV2E4ekZIaTdBWWFCX2ctNUVNS3VLVHVPSXZLUlF4b0tNZkhkVEI2alVoNWVaNEhtV2l4V3AxOXIxRXloQzNGZGlEdm9lSlEzT3RlTXJDbUpXMmJmTmJ5cG5VZzY2aURjM3V4VzZ4UXA2WEowNFJfc2lBME9FYldUUFFQclpaeUFiZEE?oc=5",
+          "source": "Carolina Panthers",
+          "when": "Thu 12:32 PM",
+          "ts": 1798738353.0
         },
         {
           "title": "NFL Week 17 DEEP dives: Lions & Bears battle for the North, can JSN break the record vs. Panthers?",
@@ -240,11 +240,11 @@
           "ts": 1798718400.0
         },
         {
-          "title": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGRIbWNaMDhPQTBYSmZmNlZFcmpvMElvZDFQR0Fic0M5RlNiUktJVGNMdlMwUHIwcmhlb1hWVVFISl9rTVVJd0x1dHdkZTJvYjFEbkRyYllyY0NXQlVoM0d5SU1BVUt1emVvZE14UThlS3dyc2FXeVlSa2k4SXNDYTZDM3piblJCVEF3aE8tdWR1NW9lS3lIejJ5OA?oc=5",
-          "source": "Carolina Panthers",
-          "when": "Thu 6:47 PM",
-          "ts": 1798760853.0
+          "title": "Ikem Ekwonu's return could solve a problem the Panthers didn't plan for",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVlLSEFVYVhZNnVHZ0hUbW1NU2J3ZGNGNnd5OWlwZ0pTdDM2ZWpPVDdfeUwwNW1xNHNoUW1zMlpjUF9xWEhCQzZkckpCQ2RkbElrWVdOeGNwSk9Wb1pNb3BaZFE5N2dIR2R0V3VJdW9LSUFHMVVoQjRmUHFVeHRQa0huOA?oc=5",
+          "source": "Cat Crave",
+          "when": "Wed 12:00 PM",
+          "ts": 1798650000.0
         }
       ]
     },
@@ -274,11 +274,11 @@
           "ts": 1798721302.0
         },
         {
-          "title": "Spurs vs Hornets Prediction 12/31/2026 NBA Picks Today",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV183c3dsaUFkZFYyUUZWazdqTUMzb0lLRDRldHEyM1Q0THkzS2J6RVZ6VG42YnozMTVDTmZWemdRQlgyWEpnQk0xNXZ0MmJyVVk5TzNqOU4ybkQycklvdWpsNndsbThoVmxXb3dLWnZEdVZIQWhLMzZLZVZleElWUU5vb0gwNldPd0oweE52eHLSAZYBQVVfeXFMTzZMWFRsR2tuc3VNbGpQU3AyQWJBaXVXdWpIbkxyenVIUDBKMFNPeHdmb0hDQlBELTM2Rm0zcGdsZWxKeDJiVHNsbHpBTG9QY3lEM0EwQm4wNEJZaUZVak9SWUxUM2FHYVdNLUlPQ1pLLWdQOHU3OGN5dHVhRDVuZ2dnZHZxSnhrX2JQNHNZbXhaRkFPUldn?oc=5",
-          "source": "PickDawgz",
-          "when": "Wed 11:18 PM",
-          "ts": 1798690718.0
+          "title": "How to Watch Spurs vs. Hornets for Free: TV Channels, Live Stream Options",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWY2OGttc0pxS3RhUTQ1MVRab2tabXZWLTlSbEp5cnd3SlhVMFlJczRDZFRBcXRNcHVaQnNudmczSWFhRi1Dc2ZRMHJ1YUM0MlNmbWNKdWMtMHd2NWNfazROY0UxSEdDbExtNjdCVmRYSEJid3cycmZLc3lOQWlMSjFFYjdBeUV5S2dCY1hkYnNNajcwTVo3cFNXbUdGdW4taUloWVVaT2o4TUlyU0dIazhNT2NtNnR1?oc=5",
+          "source": "Athlon Sports",
+          "when": "Thu 1:00 PM",
+          "ts": 1798740000.0
         },
         {
           "title": "San Antonio Spurs vs. Charlotte Hornets",
@@ -295,9 +295,19 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "FUBO",
-          "title": "fuboTV Inc",
-          "watchlist_count": 67412
+          "symbol": "BA",
+          "title": "Boeing Co",
+          "watchlist_count": 198312
+        },
+        {
+          "symbol": "AMP.X",
+          "title": "Amp",
+          "watchlist_count": 22163
+        },
+        {
+          "symbol": "XRP.X",
+          "title": "XRP",
+          "watchlist_count": 245357
         },
         {
           "symbol": "SMMT",
@@ -305,54 +315,44 @@
           "watchlist_count": 11798
         },
         {
-          "symbol": "BYDDY",
-          "title": "BYD Co Ltd/ADR",
-          "watchlist_count": 7038
+          "symbol": "XLE",
+          "title": "Energy Select Sector SPDR Fund",
+          "watchlist_count": 24959
         },
         {
-          "symbol": "QNT",
-          "title": "Quantinuum Inc.",
-          "watchlist_count": 4931
+          "symbol": "RVMD",
+          "title": "Revolution Medicines Inc",
+          "watchlist_count": 3609
         },
         {
-          "symbol": "BA",
-          "title": "Boeing Co",
-          "watchlist_count": 198312
+          "symbol": "CVNA",
+          "title": "Carvana Co.",
+          "watchlist_count": 41285
         },
         {
-          "symbol": "AGLT",
-          "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
-          "watchlist_count": 16039
+          "symbol": "ETH.X",
+          "title": "Ethereum",
+          "watchlist_count": 345872
         },
         {
-          "symbol": "DELL",
-          "title": "Dell Technologies Inc",
-          "watchlist_count": 33650
+          "symbol": "GILD",
+          "title": "Gilead Sciences, Inc.",
+          "watchlist_count": 77735
         },
         {
-          "symbol": "LLY",
-          "title": "Lilly(Eli) & Co",
-          "watchlist_count": 36210
+          "symbol": "XAUUSD",
+          "title": "Gold U.S. Dollar",
+          "watchlist_count": 18347
         },
         {
-          "symbol": "RGTI",
-          "title": "Rigetti Computing Inc",
-          "watchlist_count": 52770
+          "symbol": "MRNA",
+          "title": "Moderna Inc",
+          "watchlist_count": 118481
         },
         {
-          "symbol": "LULU",
-          "title": "Lululemon Athletica Inc",
-          "watchlist_count": 50854
-        },
-        {
-          "symbol": "F",
-          "title": "Ford Motor Co",
-          "watchlist_count": 186165
-        },
-        {
-          "symbol": "XRP.X",
-          "title": "XRP",
-          "watchlist_count": 245357
+          "symbol": "IOVA",
+          "title": "Iovance Biotherapeutics Inc",
+          "watchlist_count": 21605
         }
       ]
     },
@@ -368,32 +368,32 @@
           "ts": 1798752299.0
         },
         {
-          "title": "Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenFqN3gwWmxhandNcWhIMFdMWG1heDR6T2pGVlRuckY3U0tNdGVJcmdKMjRZdHR3QlpuYkllQXBEcjBHNVFMYW5DSG95LVIxdGFhcF9Dd05ubG4tRF9LX19oRHA1enp6bW5nbWpUbUt5N09ZS3J6RDcycUJrSUpsdDVVc3JocUx3di14bUN3aFh6Mi1qeGg1Tm1xbmlIMFl3emdCNTRtQjFBX2xK?oc=5",
+          "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjVvaGtxNzNWb3FfRzRmTzlkc203VGt5cXBzUi1TdEYtREVQbWw4dWJDTzhmN2VFTmItcEFYRGVROHdON01UWEhLUTlJV2I4ZElHWEtEVlNtYmhNSlpVTHJVNE5FU09oRUxJbjk4RjZSdVRnNzI5QTlNeWpXYnZaMnhLdkVMWXlMTnFoNnVKSnQ2dDVoZV96aVdtX0VuNmdoMUE?oc=5",
           "source": "The Motley Fool",
-          "when": "Fri 5:26 AM",
-          "ts": 1798799161.0
+          "when": "Fri 4:57 AM",
+          "ts": 1798797422.0
         },
         {
-          "title": "Real Estate Stocks Beat the Market in 2026. Why They Could Outperform Again.",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1RTRnJLVUM5dUVGSVlxcFVLb0dRUTBIdzlBWm9KeTlNVHl0akNoLXhOeVhUWXVjYWlDeGZBdEl6TUgwLWFTNXZGbzMwYnN4TExMVDJxZDRaTXZPajU1NFNFMkEtV2xvU3hTQmdaOW00UVJMZTdXM1g3X0k4eE9PUlVXSVY3Q1lrUEhxQ3VRLVN2QQ?oc=5",
-          "source": "Barron's",
-          "when": "Fri 5:30 AM",
-          "ts": 1798799400.0
-        },
-        {
-          "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2FmVkVnaXQ3YldjeE9MNDVVektCNG8wQVpYX3VFazVCeUZXdFJKODJJWHlDdnZZalU2Vl9IR3NaenZZSkVpaWNqRUFLNWJYNmRMMkJMemtYSUxaVktZRnhEZV9kWEoxYkJrcFQ2Ml9Cank0Q1laN1lxU200eUM1cGxLMHp5VWZ0X3pBRWxvcFB2WHB5S0hr?oc=5",
+          "title": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3FrSGtFVUlZeVZxV0NxT2tMWlZqVWtmMWpwUEZYT0ZXSUE3TmpXYkxfMDRKSUliOEhTNkxmZmEwTjNqWWw3dHIxZzJTeVhjTnlKYTdhckRfejdtYkZ4cnMtMmxtREtrR0M0cFVKUHp3MWdOZFhkMUJPUG14RGt2YnExcGxSRW1QeDNIQ1dXZV9kOThXNTdoazhwT1hlNzRu?oc=5",
           "source": "Yahoo Finance",
-          "when": "Fri 3:35 AM",
-          "ts": 1798792501.0
+          "when": "Fri 6:17 AM",
+          "ts": 1798802253.0
         },
         {
-          "title": "Can Europe's stock markets beat Wall Street again in 2027?",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZub3doNUItVzRjV2xmNGhGdFQ4QjNUYUlieHhuSmRwTE14WFk5eGh6N2tPdHFpRmJtOWtqWEwzV214REhWUEJaeG9lRkNFR0R1Zkxya2Y0SHFyWGVBVFpBSUtRbnhmSzhob01ZbGRHcW9aREN2ZnRmaTByX2RsemNJVWdjZWRibkR5TXIweUg5azE5VXJhemVjQmNfRmJ0Q09Qbg?oc=5",
-          "source": "Euronews.com",
-          "when": "Thu 8:18 AM",
-          "ts": 1798723131.0
+          "title": "Is the stock market open New Year's Day 2027? See NYSE trading hours",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTVmZHVleGZxWktTYUU3WGpUMlpfNWhYaFlkdVp2czVRUFByWWgycE8xSmlSLV90WC1vcVFiMlF1ZHlOWjR1S2JkV2FvQkprZEZMYzhSZjNIUHNVbzB1MkNMRHVlQ1duYXVBbEhvMjgtRXlxdEo1ZjFPUEZtRGpFUkV2WUdKRWpaNHBLdUdUQmhwYkZUS2x4TFdqbWlnZXduTlpUU1NHQURmRWlrdTl3aHhPb2txTzlocmc?oc=5",
+          "source": "Cincinnati Enquirer",
+          "when": "Fri 6:02 AM",
+          "ts": 1798801320.0
+        },
+        {
+          "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5QRTcwRTZJVEZwZkRkcmJHWWVzWHRVS1VLRUhtR1FjYTJ4S0g5cjU5SU4xRXJib3BzSXg2YWJpWGV6QkhkTXdXVUdpZG9pR2ZyUWxaX1R0MDNBSm1mNzVmSXpiWXA2dWprYjczbkh2cHp2SnJrS3hXdlBFaGl1TW1Kdm5feE5UNE5PajJsT1VCRzFzYVA3d1d4YjlYeFRKNVFsTTY2dlVzZXN5a2o1YnQwNnJUakdnRndEQ2N0d0hDUQ?oc=5",
+          "source": "The Guardian",
+          "when": "Fri 12:00 AM",
+          "ts": 1798779600.0
         }
       ]
     },
@@ -401,6 +401,22 @@
       "name": "AI Model Headlines",
       "type": "merged",
       "items": [
+        {
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+          "source": "CNBC",
+          "when": "Fri 6:00 AM",
+          "ts": 1798801201.0,
+          "label": "OpenAI"
+        },
+        {
+          "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVVHLTBGQzd0enphekswdzNINS1EdDh2UTZ2V0I0SFRVM0hCRHFhNG01bG1wc2dveUVSc1ZfYk9ZbW92TE1WLUFqal9XQ1lFeGZmd0dodk9QbEdEOW1WV2dRbFQ1M3c0by1GQlZOenJwTjkybTRYWWk4aEpNSWJ1YmpXWjc4SVVqRW9mLTZIS1phTlozSWtRYVI5TQ?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Fri 5:34 AM",
+          "ts": 1798799641.0,
+          "label": "OpenAI"
+        },
         {
           "title": "Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
@@ -410,35 +426,19 @@
           "label": "Meta Muse"
         },
         {
-          "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZYUmF5M0ZYR0sxWGdjZnBWSERibmpvbE5YS0dhVklpZFRSVkcxMzZOX3NCemdBRmJkcnNIbUFaNWk2RmlURG4tbzRNUWNFcDZKT3ZnSmg2ekJvQVRCZ3JuS2U5aTlkcm1GOG9sLVhZcW5Hb3dCUGd1S1lqMm5fTzl1Yy1GTFZFWnB2RVBYdXhCY2w4amNUbXZUUGR1ZDBEZndjN1JZcmtpc0RiblhpOHR4MjAxempTQ0ZETE5qUDVEODVtSlBEZ0VqSTFBWUZ4aVU0eF9NS21XX3ROa3VF?oc=5",
-          "source": "The Motley Fool",
-          "when": "Fri 5:14 AM",
-          "ts": 1798798441.0,
-          "label": "OpenAI"
-        },
-        {
-          "title": "OpenAI\u2019s Codex app sent users\u2019 unfinished code even with analytics off",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBid0d6UGloaG5DR0JEbFZwTWtkUlJiY2E4YzJuVDFOUUFUZ3ZPVWY5V3VKN2t4NjhrZDNuRmJHODNXdl9MeHFPLTFlME03My1meDFWQ0JTWThCX0czMC1ydjMwVEhxbjkybTJWUmZsNkIxQUVsZ1paWVVjYw?oc=5",
-          "source": "The Next Web",
-          "when": "Fri 5:11 AM",
-          "ts": 1798798282.0,
-          "label": "OpenAI"
-        },
-        {
-          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkhjWUtDN1Iyd3JhUjB4LXRVTVMzVWZFQU5rT3BLMkpzR1BUb1pLRjZROElRWVVhVU5NNllfUWhhMnRqdFF3aTJFTk1EbUhMcUdkV21UZFVoS2xEcDAyX2pmQ2szSDdyNmtfMjVsNmZBMkFmcTZpbFdJa1FMR3dDb0ttQjlxWHd4Ylp0NkpwNkpJOHNid3pldVBFNVg1ZzBsVVRzSTJrc3BzSVRE?oc=5",
-          "source": "The Decoder",
-          "when": "Fri 3:01 AM",
-          "ts": 1798790471.0,
-          "label": "Claude"
-        },
-        {
-          "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5",
+          "title": "Can you buy xAI stock? Not separately: Grok's maker is part of SpaceX, which trades as SPCX",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEV0czJtWS1hZzBOeGtMYlRycVNzcVFkY0RsM0FaUVNLbV9Ib1czNG9MeEt4dVA5cG9iVWFmS2ExaVh4dk9FV3NkbHFhbXlRX2RoYkRMTVk1bDVYQlpxSnAxZVp2c3FPcEtXRzdGYm5Kc01EMHVseU9TNl9hLUFPbTVMOVVtX18yS2tFRnFaRzRtb29LMGRB?oc=5",
           "source": "Nacionale",
-          "when": "Thu 9:30 PM",
-          "ts": 1798770600.0,
+          "when": "Thu 10:31 PM",
+          "ts": 1798774260.0,
+          "label": "Grok"
+        },
+        {
+          "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
+          "source": "spacexsi.com",
+          "when": "Thu 3:45 PM",
+          "ts": 1798749940.0,
           "label": "Grok"
         }
       ]
@@ -446,9 +446,19 @@
   ],
   "trending": [
     {
-      "symbol": "FUBO",
-      "title": "fuboTV Inc",
-      "watchlist_count": 67412
+      "symbol": "BA",
+      "title": "Boeing Co",
+      "watchlist_count": 198312
+    },
+    {
+      "symbol": "AMP.X",
+      "title": "Amp",
+      "watchlist_count": 22163
+    },
+    {
+      "symbol": "XRP.X",
+      "title": "XRP",
+      "watchlist_count": 245357
     },
     {
       "symbol": "SMMT",
@@ -456,54 +466,44 @@
       "watchlist_count": 11798
     },
     {
-      "symbol": "BYDDY",
-      "title": "BYD Co Ltd/ADR",
-      "watchlist_count": 7038
+      "symbol": "XLE",
+      "title": "Energy Select Sector SPDR Fund",
+      "watchlist_count": 24959
     },
     {
-      "symbol": "QNT",
-      "title": "Quantinuum Inc.",
-      "watchlist_count": 4931
+      "symbol": "RVMD",
+      "title": "Revolution Medicines Inc",
+      "watchlist_count": 3609
     },
     {
-      "symbol": "BA",
-      "title": "Boeing Co",
-      "watchlist_count": 198312
+      "symbol": "CVNA",
+      "title": "Carvana Co.",
+      "watchlist_count": 41285
     },
     {
-      "symbol": "AGLT",
-      "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
-      "watchlist_count": 16039
+      "symbol": "ETH.X",
+      "title": "Ethereum",
+      "watchlist_count": 345872
     },
     {
-      "symbol": "DELL",
-      "title": "Dell Technologies Inc",
-      "watchlist_count": 33650
+      "symbol": "GILD",
+      "title": "Gilead Sciences, Inc.",
+      "watchlist_count": 77735
     },
     {
-      "symbol": "LLY",
-      "title": "Lilly(Eli) & Co",
-      "watchlist_count": 36210
+      "symbol": "XAUUSD",
+      "title": "Gold U.S. Dollar",
+      "watchlist_count": 18347
     },
     {
-      "symbol": "RGTI",
-      "title": "Rigetti Computing Inc",
-      "watchlist_count": 52770
+      "symbol": "MRNA",
+      "title": "Moderna Inc",
+      "watchlist_count": 118481
     },
     {
-      "symbol": "LULU",
-      "title": "Lululemon Athletica Inc",
-      "watchlist_count": 50854
-    },
-    {
-      "symbol": "F",
-      "title": "Ford Motor Co",
-      "watchlist_count": 186165
-    },
-    {
-      "symbol": "XRP.X",
-      "title": "XRP",
-      "watchlist_count": 245357
+      "symbol": "IOVA",
+      "title": "Iovance Biotherapeutics Inc",
+      "watchlist_count": 21605
     }
   ],
   "stocktwits_status": "ok",
