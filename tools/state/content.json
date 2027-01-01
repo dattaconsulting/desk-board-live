@@ -1,6 +1,6 @@
 {
-  "generated": "Friday, January 1, 2027 \u00b7 1:00 PM ET",
-  "ticker": "US HEADLINES: Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News  \u2022  TALLAHASSEE LOCAL NEWS: Another longtime exec exiting as Tallahassee City Hall shake-up continues  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: takeaways from the Orange\u2019s disappointing loss to FSU  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Thursday Injury Report: Darren Waller held out on Thursday  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $STX $AMP.X $BYDDY $HD $PG $TXN $JEPQ $QNT.X  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: Grok 5 tops an AI research test, but its rules ban building rivals",
+  "generated": "Friday, January 1, 2027 \u00b7 1:47 PM ET",
+  "ticker": "US HEADLINES: Captured Presidents and Peeling Paint: The Top Political Moments of 2026 | National News | U.S. News  \u2022  TALLAHASSEE LOCAL NEWS: Another longtime exec exiting as Tallahassee City Hall shake-up continues  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: takeaways from the Orange\u2019s disappointing loss to FSU  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Thursday Injury Report: Darren Waller held out on Thursday  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $HD $BYDDY $HYPE.X $BB.TSX $WFC $GS $BAC $CVX  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: Grok 5 tops an AI research test, but its rules ban building rivals",
   "desks": [
     {
       "name": "US Headlines",
@@ -295,64 +295,64 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "STX",
-          "title": "Seagate Technology Holdings Plc",
-          "watchlist_count": 15409
-        },
-        {
-          "symbol": "AMP.X",
-          "title": "Amp",
-          "watchlist_count": 22172
+          "symbol": "HD",
+          "title": "Home Depot, Inc.",
+          "watchlist_count": 46439
         },
         {
           "symbol": "BYDDY",
           "title": "BYD Co Ltd/ADR",
-          "watchlist_count": 7050
+          "watchlist_count": 7055
         },
         {
-          "symbol": "HD",
-          "title": "Home Depot, Inc.",
-          "watchlist_count": 46433
+          "symbol": "HYPE.X",
+          "title": "Hyperliquid",
+          "watchlist_count": 5128
         },
         {
-          "symbol": "PG",
-          "title": "Procter & Gamble Co.",
-          "watchlist_count": 23824
-        },
-        {
-          "symbol": "TXN",
-          "title": "Texas Instruments Inc.",
-          "watchlist_count": 13401
-        },
-        {
-          "symbol": "JEPQ",
-          "title": "JPMorgan Nasdaq Equity Premium Income ETF",
-          "watchlist_count": 9918
-        },
-        {
-          "symbol": "QNT.X",
-          "title": "Quant",
-          "watchlist_count": 12386
-        },
-        {
-          "symbol": "OSCR",
-          "title": "Oscar Health Inc - Ordinary Shares - Class A",
-          "watchlist_count": 15973
-        },
-        {
-          "symbol": "CRO.X",
-          "title": "Cronos",
-          "watchlist_count": 37132
+          "symbol": "BB.TSX",
+          "title": "BlackBerry Ltd",
+          "watchlist_count": 1202
         },
         {
           "symbol": "WFC",
           "title": "Wells Fargo & Co.",
-          "watchlist_count": 54829
+          "watchlist_count": 54830
+        },
+        {
+          "symbol": "GS",
+          "title": "Goldman Sachs Group, Inc.",
+          "watchlist_count": 34814
+        },
+        {
+          "symbol": "BAC",
+          "title": "Bank of America Corp",
+          "watchlist_count": 147542
+        },
+        {
+          "symbol": "CVX",
+          "title": "Chevron Corp.",
+          "watchlist_count": 37498
+        },
+        {
+          "symbol": "UUUU",
+          "title": "Energy Fuels Inc",
+          "watchlist_count": 24064
+        },
+        {
+          "symbol": "QNT.X",
+          "title": "Quant",
+          "watchlist_count": 12391
+        },
+        {
+          "symbol": "CRO.X",
+          "title": "Cronos",
+          "watchlist_count": 37133
         },
         {
           "symbol": "MELI",
           "title": "MercadoLibre Inc",
-          "watchlist_count": 23080
+          "watchlist_count": 23081
         }
       ]
     },
@@ -446,114 +446,107 @@
   ],
   "trending": [
     {
-      "symbol": "STX",
-      "title": "Seagate Technology Holdings Plc",
-      "watchlist_count": 15409
-    },
-    {
-      "symbol": "AMP.X",
-      "title": "Amp",
-      "watchlist_count": 22172
+      "symbol": "HD",
+      "title": "Home Depot, Inc.",
+      "watchlist_count": 46439
     },
     {
       "symbol": "BYDDY",
       "title": "BYD Co Ltd/ADR",
-      "watchlist_count": 7050
+      "watchlist_count": 7055
     },
     {
-      "symbol": "HD",
-      "title": "Home Depot, Inc.",
-      "watchlist_count": 46433
+      "symbol": "HYPE.X",
+      "title": "Hyperliquid",
+      "watchlist_count": 5128
     },
     {
-      "symbol": "PG",
-      "title": "Procter & Gamble Co.",
-      "watchlist_count": 23824
-    },
-    {
-      "symbol": "TXN",
-      "title": "Texas Instruments Inc.",
-      "watchlist_count": 13401
-    },
-    {
-      "symbol": "JEPQ",
-      "title": "JPMorgan Nasdaq Equity Premium Income ETF",
-      "watchlist_count": 9918
-    },
-    {
-      "symbol": "QNT.X",
-      "title": "Quant",
-      "watchlist_count": 12386
-    },
-    {
-      "symbol": "OSCR",
-      "title": "Oscar Health Inc - Ordinary Shares - Class A",
-      "watchlist_count": 15973
-    },
-    {
-      "symbol": "CRO.X",
-      "title": "Cronos",
-      "watchlist_count": 37132
+      "symbol": "BB.TSX",
+      "title": "BlackBerry Ltd",
+      "watchlist_count": 1202
     },
     {
       "symbol": "WFC",
       "title": "Wells Fargo & Co.",
-      "watchlist_count": 54829
+      "watchlist_count": 54830
+    },
+    {
+      "symbol": "GS",
+      "title": "Goldman Sachs Group, Inc.",
+      "watchlist_count": 34814
+    },
+    {
+      "symbol": "BAC",
+      "title": "Bank of America Corp",
+      "watchlist_count": 147542
+    },
+    {
+      "symbol": "CVX",
+      "title": "Chevron Corp.",
+      "watchlist_count": 37498
+    },
+    {
+      "symbol": "UUUU",
+      "title": "Energy Fuels Inc",
+      "watchlist_count": 24064
+    },
+    {
+      "symbol": "QNT.X",
+      "title": "Quant",
+      "watchlist_count": 12391
+    },
+    {
+      "symbol": "CRO.X",
+      "title": "Cronos",
+      "watchlist_count": 37133
     },
     {
       "symbol": "MELI",
       "title": "MercadoLibre Inc",
-      "watchlist_count": 23080
+      "watchlist_count": 23081
     }
   ],
   "stocktwits_status": "ok",
   "feed_report": {
     "US Headlines": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=top%20US%20news&hl=en-US&gl=US&ceid=US:en"
     },
     "Tallahassee Local News": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Tallahassee&hl=en-US&gl=US&ceid=US:en"
     },
     "FSU Football": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Florida%20State%20football&hl=en-US&gl=US&ceid=US:en"
     },
     "FSU Men's Basketball": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Florida%20State%20men%27s%20basketball&hl=en-US&gl=US&ceid=US:en"
     },
     "FSU Baseball": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Florida%20State%20baseball&hl=en-US&gl=US&ceid=US:en"
     },
     "Carolina Panthers": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Carolina%20Panthers&hl=en-US&gl=US&ceid=US:en"
     },
     "Charlotte Hornets": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Charlotte%20Hornets&hl=en-US&gl=US&ceid=US:en"
     },
     "Trending StockTwits Stocks": {
       "count": 12,
       "status": "ok"
     },
     "Stock Market Headlines": {
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stock%20market%20news&hl=en-US&gl=US&ceid=US:en"
     },
     "AI Model Headlines": {
-      "queries": {
-        "OpenAI": 4,
-        "Claude": 4,
-        "Meta Muse": 4,
-        "DeepSeek Flash": 4,
-        "Grok": 4
-      },
-      "count": 5,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI&hl=en-US&gl=US&ceid=US:en"
     }
   }
 }
