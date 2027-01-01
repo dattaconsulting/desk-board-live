@@ -1,6 +1,6 @@
 {
-  "generated": "Thursday, December 31, 2026 \u00b7 6:28 PM ET",
-  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: Family, friends ring in the New Year with \u2018Countdown to Cascades\u2019 event in Tallahassee  \u2022  FSU FOOTBALL: Ohio State Losing National Title-Winning Coach to FSU  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: Orange fall at Florida State  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: San Antonio Spurs vs Charlotte Hornets Dec 31, 2026 Box Scores  \u2022  TRENDING: $WEN $FCX $TLT $USO $SES $NTLA $UPST $IBM  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic",
+  "generated": "Thursday, December 31, 2026 \u00b7 7:02 PM ET",
+  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: Family, friends ring in the New Year with \u2018Countdown to Cascades\u2019 event in Tallahassee  \u2022  FSU FOOTBALL: Ohio State assistant linebackers coach Sam McGrath leaving for Florida State  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: Orange fall at Florida State  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: San Antonio Spurs vs Charlotte Hornets Dec 31, 2026 Box Scores  \u2022  TRENDING: $FCX $NNE $TLT $WEN $FIG $PLTR $LUNR $HL  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic",
   "desks": [
     {
       "name": "US Headlines",
@@ -89,20 +89,6 @@
       "type": "rss",
       "items": [
         {
-          "title": "Ohio State Losing National Title-Winning Coach to FSU",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnFYOUNPU0ZmaXJtMkNwZ2VQTnpoM3g5aVoyMXpPbkFfeHFVRk1lXzhGc0plUjFER0UzUDBwdmhGVXlLcnhrTXo4U1NJYUYzLTdQUEVPSVNOQkw4M2NNVjBwOG0yYWpyTzBYUWw2ZDM1eXlPOUVwVlNfYi1FdEMtMDRpMDcycGhFZXdnUlhUZUdiYlFGUTVKOVozWGs5ZDg?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Thu 5:44 PM",
-          "ts": 1798757046.0
-        },
-        {
-          "title": "FSU Football Offers Trending JUCO Recruit With College-Ready Size",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTdxeUZtMHpkRndTWGg5XzRiVTh4MFdfM1RLYlBCZlRpRmk4c2FteDFHNU1NT0tyeEExal9HVmhnaUVMZ2RpZVdhSkpSZTB1QU4wQ2Fhel9mRkoyZEJOUzd0TF9SVF9tUFAwY1hUN3pWLW1DamU3Xy1IU3FHM1JKSTh1bTZvY0NrVzR3aGFPaUlfSllFcjk1S3o5X2ZkV0QxenljR2JIcXRkYU9nV0JIMXQ4VGttaFB3Nm1IRzZCQzh3eUdaYnl5c2hRLVZKMmpOYUxHc2RR?oc=5",
-          "source": "Sports Illustrated",
-          "when": "Thu 6:00 PM",
-          "ts": 1798758000.0
-        },
-        {
           "title": "Ohio State assistant linebackers coach Sam McGrath leaving for Florida State",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnBMVDFBSzlaLXFodlh1LTlEWEQ1UFA2WUM1N2J2aU9Db3NRZFdYdE5TT3hQSW5MZkFFaWVBa3gxZklDdUg1ZHFPLVlIeUxnV1Z4c1ZDYlR1RklCU2FNX01FaGp4cTFUUmticy1JZE5YY2tPdWFna3UtVVRHXzBBNnN2NXZvRDFXYzZnYjBZUkp0WmFhd0c3c0FjTUgwa1dLXzRacVNPenRYOUJOdkZmQ0JqVHdWclRBbnc4bVYxZzdobmN5TjFr?oc=5",
           "source": "On3",
@@ -122,6 +108,20 @@
           "source": "Sports Illustrated",
           "when": "Thu 4:28 PM",
           "ts": 1798752510.0
+        },
+        {
+          "title": "Former Florida State Offensive Lineman Back In Transfer Portal",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFhmLUd1cThaTUozNnI3WVgwYkJHWGJ6a2ZyWkdDN2RNbTlma3RVSHNhV2pKa3FYT01VWUloYUF6QndiNDdYQ1RDVGVvN3pudGExTlJ2Mm0wSmVOTkhSM1FIZWpHclZweEd4ZnE0bzlmR0FqLU9wRTlYUHFCejBSV0N2VnFmS0ZOWGhDLUJOQ3lzbk5VWjFLNkN0TGtxQ21lbnFmVFhfUTNFZ2NfMGJjNS1wNXFvRGJzamtBSjdvaVZPc0l0VFR2QW52RGFLZ3U2QWpzcmV5TVNmN3d2SHdfZktqbw?oc=5",
+          "source": "Sports Illustrated",
+          "when": "Thu 5:31 PM",
+          "ts": 1798756271.0
+        },
+        {
+          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY202dUNYLUdLbUd0QmJ5NlY2VzFuTnExaXFPaEdVQ1FVUmQzZWFQT3ktQ2M5aHBXTm0xSXhCV0xQODRBX1lveFhtZk1aX1BHQ3JvSWNsQXJkTk0yN0lWVWliMzF2Z2swRUhKdVZ3bGNrM3RCejBmSFdNUlVZS1kxRTB5MXRRdnc?oc=5",
+          "source": "ESPN",
+          "when": "Wed 2:07 PM",
+          "ts": 1769022445.0
         }
       ]
     },
@@ -219,18 +219,18 @@
           "ts": 1798736813.0
         },
         {
-          "title": "5 Burning Questions Ahead of Seahawks vs. Panthers in Week 17",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2VDa1N2aTB4Z0liUng3dUhiR2x4bVRKRXNKWGl4V1pYdmFYbkFzNlNubDluaU1wYWZ6cTJCMXQtNGhlY1dtS0Y3TjhUenJibzZvRXNkN00wSFNYR0QwOUdPLUNReG04LVBxVEt5MVUtamtYb2lneGMxLU1qcjNqVXhiYkVVdnhGVnV2ZmlITFVGTGVPRkhVNGNkMnlwUQ?oc=5",
-          "source": "Sports Illustrated",
-          "when": "Thu 5:51 PM",
-          "ts": 1798757469.0
+          "title": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGRIbWNaMDhPQTBYSmZmNlZFcmpvMElvZDFQR0Fic0M5RlNiUktJVGNMdlMwUHIwcmhlb1hWVVFISl9rTVVJd0x1dHdkZTJvYjFEbkRyYllyY0NXQlVoM0d5SU1BVUt1emVvZE14UThlS3dyc2FXeVlSa2k4SXNDYTZDM3piblJCVEF3aE8tdWR1NW9lS3lIejJ5OA?oc=5",
+          "source": "Carolina Panthers",
+          "when": "Thu 6:47 PM",
+          "ts": 1798760853.0
         },
         {
-          "title": "Jaycee Horn on his return: \u201cIt\u2019s time to hoop\u201d",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OTnl4ZnhKd1R4U0Rrbng0bXJ2U1ljTHpHZnUtanRHS051cGVkQTUzSWQzdXo1cTNVblhfSDRGUXpHN0RocG43aVNFRldsN3dtY0FUNldVSHBlSmFhUFJ1TzhzajJDZjN2LXhKa0JrZmtjbzYyS0JZMTNUeE9Xdw?oc=5",
-          "source": "Carolina Panthers",
-          "when": "Thu 5:37 PM",
-          "ts": 1798756653.0
+          "title": "Panthers, Seahawks Showdown Tabbed a Game of the Week",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWM3SzNtS2xCR3ZWMEUtX2dsMXdDMmY5ZzIzWTl6UTk4MDF3S3FmNGdPRUVZQXVjTFItVjU0MTNzdVVJbllDeUZCNzE0YWlaNnZmZmw3UjVUMUVFOHoxQ2ZkQ2xkb2UzTVdHRllFYUhmVUpOM3E4dmdoaXZROWVKWnMtRTMyVGU2cmJYcklkcEpFaEl2ZUE?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Thu 4:09 PM",
+          "ts": 1798751348.0
         },
         {
           "title": "4 New Year's Resolutions for the Carolina Panthers Heading Into 2027",
@@ -240,11 +240,11 @@
           "ts": 1798750800.0
         },
         {
-          "title": "Week 17 Injury Report: Seahawks at Panthers",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanBHSVByaW5OaXpib0ltQURKb3BaTmE0b2pldnF1clB6dkJNRGczd0ozMWJndlFmeXNfOUh4ZHRDb2dtLVpNM2NCczB3alIzdHU3YW94SWlTVGl1bHp3a25wclpFUkFWeGdHMDh4UUdUWkNRSzRRRkloT0xVV29KY3ZfUVo?oc=5",
-          "source": "Seattle Seahawks",
-          "when": "Wed 7:24 PM",
-          "ts": 1798676663.0
+          "title": "Ikem Ekwonu on move to guard: \"I'll do whatever I can to help the team\"",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0YtX3Y5VklEcnczWjlINk4yd3lxYU9uS18tX1U1azB5WUZiNE5aTS1uWloxaFBSVDEzdUJJSTFNYXMza0lfNnB6ZWNYV1VBNWkySld4cmltZm5aTVJfdlpHSmZvZ05zOUJOSEhaTzVRajU4Wkw2cU9US1pOVWxIOUh1QTl0SzViZUc3ZmdnN3ZlVm9rVWpKdzZVVzhSOEVwVjNlQUpvQ3JoNm0wRlIySjVXMlBGV28?oc=5",
+          "source": "Carolina Panthers",
+          "when": "Wed 4:47 PM",
+          "ts": 1798667249.0
         }
       ]
     },
@@ -295,54 +295,29 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "WEN",
-          "title": "Wendy's Co",
-          "watchlist_count": 15920
-        },
-        {
           "symbol": "FCX",
           "title": "Freeport-McMoRan Inc",
-          "watchlist_count": 28699
-        },
-        {
-          "symbol": "TLT",
-          "title": "iShares 20+ Year Treasury Bond ETF",
-          "watchlist_count": 31898
-        },
-        {
-          "symbol": "USO",
-          "title": "United States Oil Fund",
-          "watchlist_count": 75857
-        },
-        {
-          "symbol": "SES",
-          "title": "SES AI Corporation - Ordinary Shares - Class A",
-          "watchlist_count": 10026
-        },
-        {
-          "symbol": "NTLA",
-          "title": "Intellia Therapeutics Inc",
-          "watchlist_count": 15386
-        },
-        {
-          "symbol": "UPST",
-          "title": "Upstart Holdings Inc",
-          "watchlist_count": 47396
-        },
-        {
-          "symbol": "IBM",
-          "title": "International Business Machines Corp.",
-          "watchlist_count": 69890
+          "watchlist_count": 28704
         },
         {
           "symbol": "NNE",
           "title": "Nano Nuclear Energy Inc.",
-          "watchlist_count": 12921
+          "watchlist_count": 12925
         },
         {
-          "symbol": "TQQQ",
-          "title": "ProShares UltraPro QQQ",
-          "watchlist_count": 45608
+          "symbol": "TLT",
+          "title": "iShares 20+ Year Treasury Bond ETF",
+          "watchlist_count": 31901
+        },
+        {
+          "symbol": "WEN",
+          "title": "Wendy's Co",
+          "watchlist_count": 15924
+        },
+        {
+          "symbol": "FIG",
+          "title": "Figma",
+          "watchlist_count": 16658
         },
         {
           "symbol": "PLTR",
@@ -350,9 +325,34 @@
           "watchlist_count": 326671
         },
         {
-          "symbol": "PGY",
-          "title": "Pagaya Technologies Ltd",
-          "watchlist_count": 8798
+          "symbol": "LUNR",
+          "title": "Intuitive Machines Inc",
+          "watchlist_count": 39369
+        },
+        {
+          "symbol": "HL",
+          "title": "Hecla Mining Co",
+          "watchlist_count": 9925
+        },
+        {
+          "symbol": "FUBO",
+          "title": "fuboTV Inc",
+          "watchlist_count": 67411
+        },
+        {
+          "symbol": "AMP.X",
+          "title": "Amp",
+          "watchlist_count": 22159
+        },
+        {
+          "symbol": "USO",
+          "title": "United States Oil Fund",
+          "watchlist_count": 75858
+        },
+        {
+          "symbol": "AXP",
+          "title": "American Express Co.",
+          "watchlist_count": 21309
         }
       ]
     },
@@ -364,22 +364,8 @@
           "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5",
           "source": "Yahoo Finance",
-          "when": "Thu 4:11 PM",
-          "ts": 1798751487.0
-        },
-        {
-          "title": "Watch How the Stock Market Crash in \u201987 Led to a Marriage Proposal",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZmWlNvTm05TU9pcUNaSURHcktnLWV0bTA2Mi1pekNUVHNwTENIa2F2LVFEckxjS2lDenZ3WndxUVROSkp6ZHBqNUhZd1NTdVBpRGF4Tkc4dnZTMkR5WExQSk82d0g2MFFXLUlwZ2g2Q0tFdGVvclFCdDhObTVZcUtSM2h4cklzbW82NzE3S1drUDZLRHNEQ29NV0tGWGtIR1dfb3EwMjB4MVp6?oc=5",
-          "source": "Bloomberg",
-          "when": "Thu 6:02 PM",
-          "ts": 1798758142.0
-        },
-        {
-          "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
-          "source": "CNN",
-          "when": "Thu 5:30 PM",
-          "ts": 1798756200.0
+          "when": "Thu 4:24 PM",
+          "ts": 1798752299.0
         },
         {
           "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
@@ -389,11 +375,25 @@
           "ts": 1798758233.0
         },
         {
-          "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-          "source": "AP News",
-          "when": "Thu 2:22 PM",
-          "ts": 1798744920.0
+          "title": "Moderna, CareDx Lead The 100 Best Stocks Of 2026. View The Full List Here.",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnFNeE9RYS1PZnZhdDdhdEZ0ZHZIWFhLbkVveFV4Nmk0b2hRVndhTTZ6Y2RHMTJicU5heG1FQlM2VzBqelR4WmV1NEZvVWpEUGpKdXoyYmhKMVpBZ216N0F5SjJlajc0RFJZMFN4OERoUkNHLWU3OTBHWEJ5cmJFcHhmU0xWUGVMMWdFRVh5Mk1ldVNZcmRQLV9n?oc=5",
+          "source": "Investor's Business Daily",
+          "when": "Thu 6:50 PM",
+          "ts": 1798761000.0
+        },
+        {
+          "title": "Why Freeport-McMoRan Stock Crushed it on Thursday",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXpsMDBnN1VLbFFhRFhCZEtjQTV1YkhKN3FsTWJGWmR2UnM2YkNXVUo0YU8tWHZ5aG90SElaRFVva3daVlRXUzlSRU9FQ1Vwd1lNMGt5QWQ1bnpobVBHUmFFNlNrY0lQRXJtXzdSQmo4cjdLZ1RGemhvUlRvQkY4cXdhdTE5RTZOMGlMXzlmY1VBUnJhT0s0?oc=5",
+          "source": "The Motley Fool",
+          "when": "Thu 6:32 PM",
+          "ts": 1798759961.0
+        },
+        {
+          "title": "Watch How the Stock Market Crash in \u201987 Led to a Marriage Proposal",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZmWlNvTm05TU9pcUNaSURHcktnLWV0bTA2Mi1pekNUVHNwTENIa2F2LVFEckxjS2lDenZ3WndxUVROSkp6ZHBqNUhZd1NTdVBpRGF4Tkc4dnZTMkR5WExQSk82d0g2MFFXLUlwZ2g2Q0tFdGVvclFCdDhObTVZcUtSM2h4cklzbW82NzE3S1drUDZLRHNEQ29NV0tGWGtIR1dfb3EwMjB4MVp6?oc=5",
+          "source": "Bloomberg",
+          "when": "Thu 6:02 PM",
+          "ts": 1798758176.0
         }
       ]
     },
@@ -418,7 +418,7 @@
           "label": "Meta Muse"
         },
         {
-          "title": "Introducing Grok 5",
+          "title": "Introducing Grok 5 | SpaceX Super Intelligence",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
           "source": "spacexsi.com",
           "when": "Thu 3:45 PM",
@@ -446,54 +446,29 @@
   ],
   "trending": [
     {
-      "symbol": "WEN",
-      "title": "Wendy's Co",
-      "watchlist_count": 15920
-    },
-    {
       "symbol": "FCX",
       "title": "Freeport-McMoRan Inc",
-      "watchlist_count": 28699
-    },
-    {
-      "symbol": "TLT",
-      "title": "iShares 20+ Year Treasury Bond ETF",
-      "watchlist_count": 31898
-    },
-    {
-      "symbol": "USO",
-      "title": "United States Oil Fund",
-      "watchlist_count": 75857
-    },
-    {
-      "symbol": "SES",
-      "title": "SES AI Corporation - Ordinary Shares - Class A",
-      "watchlist_count": 10026
-    },
-    {
-      "symbol": "NTLA",
-      "title": "Intellia Therapeutics Inc",
-      "watchlist_count": 15386
-    },
-    {
-      "symbol": "UPST",
-      "title": "Upstart Holdings Inc",
-      "watchlist_count": 47396
-    },
-    {
-      "symbol": "IBM",
-      "title": "International Business Machines Corp.",
-      "watchlist_count": 69890
+      "watchlist_count": 28704
     },
     {
       "symbol": "NNE",
       "title": "Nano Nuclear Energy Inc.",
-      "watchlist_count": 12921
+      "watchlist_count": 12925
     },
     {
-      "symbol": "TQQQ",
-      "title": "ProShares UltraPro QQQ",
-      "watchlist_count": 45608
+      "symbol": "TLT",
+      "title": "iShares 20+ Year Treasury Bond ETF",
+      "watchlist_count": 31901
+    },
+    {
+      "symbol": "WEN",
+      "title": "Wendy's Co",
+      "watchlist_count": 15924
+    },
+    {
+      "symbol": "FIG",
+      "title": "Figma",
+      "watchlist_count": 16658
     },
     {
       "symbol": "PLTR",
@@ -501,9 +476,34 @@
       "watchlist_count": 326671
     },
     {
-      "symbol": "PGY",
-      "title": "Pagaya Technologies Ltd",
-      "watchlist_count": 8798
+      "symbol": "LUNR",
+      "title": "Intuitive Machines Inc",
+      "watchlist_count": 39369
+    },
+    {
+      "symbol": "HL",
+      "title": "Hecla Mining Co",
+      "watchlist_count": 9925
+    },
+    {
+      "symbol": "FUBO",
+      "title": "fuboTV Inc",
+      "watchlist_count": 67411
+    },
+    {
+      "symbol": "AMP.X",
+      "title": "Amp",
+      "watchlist_count": 22159
+    },
+    {
+      "symbol": "USO",
+      "title": "United States Oil Fund",
+      "watchlist_count": 75858
+    },
+    {
+      "symbol": "AXP",
+      "title": "American Express Co.",
+      "watchlist_count": 21309
     }
   ],
   "stocktwits_status": "ok",
