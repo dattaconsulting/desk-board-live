@@ -1,6 +1,6 @@
 {
-  "generated": "Friday, January 1, 2027 \u00b7 4:55 AM ET",
-  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: Tallahassee city attorney Amy Toman floats 'voluntary resignation' deal  \u2022  FSU FOOTBALL: Sam McGrath is leaving Ohio State to join Florida State's staff  \u2022  FSU MEN'S BASKETBALL: Syracuse drops ACC opener to FSU 67-53, snaps 9-game win streak  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $FCX $QNT $WFC $GM $XERS $RBLX $SES $RGTI  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
+  "generated": "Friday, January 1, 2027 \u00b7 5:43 AM ET",
+  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: New Sephora location coming to northeast Tallahassee. Here's where  \u2022  FSU FOOTBALL: Sam McGrath is leaving Ohio State to join Florida State's staff  \u2022  FSU MEN'S BASKETBALL: Florida State 67-53 Syracuse (Dec 29, 2026) Game Recap  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $FUBO $SMMT $BYDDY $QNT $BA $AGLT $DELL $LLY  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
   "desks": [
     {
       "name": "US Headlines",
@@ -48,6 +48,20 @@
       "type": "rss",
       "items": [
         {
+          "title": "New Sephora location coming to northeast Tallahassee. Here's where",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU5YRmNPV0FSRUg4TC1saEppUmRxMUhBTHk5czU0YnBydGxNUnhZYzhHVkQwcjhTY1pIeWlHRlFXNEFrVWJaR3RaYmpacGxGUkNEcUxSaFBoWl9OY2k3R1lCWUVIbWVOaHhtblp3TllXQVhUcnMzSld1LUs2NFVsQkF4T1dPemY5WTdGWG51MXBXeXB6a2tkdWx2R3prMkFZZWhkdEhRN1pYZWdMQmlsRDR5ejc0YmMxS0x3dmZIRkEzUktw?oc=5",
+          "source": "Tallahassee Democrat",
+          "when": "Fri 5:05 AM",
+          "ts": 1798797900.0
+        },
+        {
+          "title": "Sky Guy: What to see in the night sky in Tallahassee this January",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY215dGpJM2RBTU4yN2RjV1JNU2pHOV92b2RiVGlRd3gwUmU1LThYSFc3dC12V2QxT0l4bGNLZC1oZEZycjJwYWFzWGF6UWpwOFNmZ2cyNjRHSDAxWnV1Qi1hWi12ZjRzN1NjUVhQOXFQQlZMOEVqNmc5RlhidUViMW8xTjYtSUoySmpCUEQxcEg2Sm1YVkhOUTFqTGNIOUYtQ2ZXaVBZR214aWV5LVM0Vl82MTBrdw?oc=5",
+          "source": "Tallahassee Democrat",
+          "when": "Fri 5:01 AM",
+          "ts": 1798797660.0
+        },
+        {
           "title": "Tallahassee city attorney Amy Toman floats 'voluntary resignation' deal",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZThUZG9RbjBtbjZZOVROUEMzZXJwM2RlQlBnUnBnaGs3RHdQNTBHOVd1djhUTnNFUmlfUm5HdGpieXNQSjg1V3dNS2RFa0ZMQURlUjZOYTVaUkZNelBVWlBtX2dNTE8xTHRFak5EQkJBNF9XSGlJRm5mTktYSzBsNlREOUFYcU43MUJsX2tIX3NtVHNXVDQyODE4Z3FqM2tLSG9XQTR2QTZBc2d2VVpkV2IxME1RbWVDU2lEWlJkYjhGekVxOUE?oc=5",
           "source": "Tallahassee Democrat",
@@ -67,20 +81,6 @@
           "source": "Tallahassee Reports",
           "when": "Tue 9:14 AM",
           "ts": 1798553647.0
-        },
-        {
-          "title": "'Impact and greatness': FAMU icon George 'Godfather' Thompson dies",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONXZHRDR1MzRsWUxFRUZwRU9mbWV2V0c5UDlLRHhnQ0pZVWRENEZHaVhFMk5UZUdOTk5ZMGYzb25HTE9zdFRUUjQ1UF9WRjlmZnJYbi1MemFhMnJXc0hWUHhRSlJfMDUzOTQySmpZV05uS1BiczlPUTNJdGhGWjhRUkp1UG9kVHd0cHkwTUNRZE1TeGdQYnZTUXd6U2VacjJRYVJCNVJHeWU5ZW1pVlBhSzhabnFobnpkUXFGYTFoUmtySUFleGdTWFZMN3Z6RGhmNld1V1MwUUlnbEN3dDNZ?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Wed 2:30 PM",
-          "ts": 1798659000.0
-        },
-        {
-          "title": "State Agrees to Delay Volleyball Decision; Chamber Criticizes Leon County\u2019s Approach",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXlvSWRYNGhUZVNtSEk1Umo5eUVqVlVQYWpXazZFTnFZc0JDeXY1UUdhZTZCM0plTV9ZWTJoQld4aTdOTnZwMGpadGowOTNfZzNMQkVabXFuZjhZN1Y0SE04TGZKclBSQ2ZXU2NZdVdRQ3NIdEtwaDU0TjZjWEgtWHBlQndNRUJPdmNQYVNnWjUtaGhlTDRGWkRXd3ZhalFSTDcyMTVob2ZOaG9fd0ZyY1E3NE5GY01QYlpJZ2V4RERIdU0?oc=5",
-          "source": "Tallahassee Reports",
-          "when": "Thu 5:10 AM",
-          "ts": 1798711853.0
         }
       ]
     },
@@ -130,11 +130,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "Syracuse drops ACC opener to FSU 67-53, snaps 9-game win streak",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUi1TVjY4cWRkT0Z6WUNNR3NGcElVUTRDLWxXSHdUVm1LdHNHSFZPNklzTXFzN0ozU2FyaUtPNTdTVC1CTzB5ZzB1ZlpxeVlBb083SjJDRExkenRnZkVYZVA1cVN5bVdzQ3VESDBkSzNDd2NzVUJ3YldleEZIUzNqVQ?oc=5",
-          "source": "The Daily Orange",
-          "when": "Tue 8:22 PM",
-          "ts": 1798593733.0
+          "title": "Florida State 67-53 Syracuse (Dec 29, 2026) Game Recap",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMV8tLXhReTZaLVQ4LU0xRlpWVUxURFlNNXpCdS1vNktXeVlrWDY3UWx1SWdXamwwVnItM2ZlT0Z0ejBsUjViUWJWTUVybWpTd0ZPMmZHRk5iM2lPNmRBeHA1d1NyX0xOeDI0c1UwNkk3bFJpWG5seg?oc=5",
+          "source": "ESPN",
+          "when": "Tue 9:15 PM",
+          "ts": 1798596900.0
         },
         {
           "title": "What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse",
@@ -226,18 +226,18 @@
           "ts": 1798570132.0
         },
         {
-          "title": "Four takeaways from Wednesday, including Jaycee Horn being back in \"some way, shape, or form\"",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2MydWJsOWIxNTh2ZklxTjdZbFVheVpSakE1dS1CaHMwaDhLOEV2YVBEWlZDUmlJSTU4dHlUTENGVXlFeURfUUlqRkpUSF9qT2FzZl9MR3l0WFM4TDdpMmtiM3hXYThqODVCUkdiZ1dBLVZNUmcyNDRaQm1sdnVnYk0xamVhRWlXSm5XM2tZZ1FUazRkczZ2emRJbVBKalYxb1dtcnM5d3V0OE1qcjZSVkRDX0JfV1ZWMWc?oc=5",
-          "source": "Carolina Panthers",
-          "when": "Wed 5:39 PM",
-          "ts": 1798670361.0
-        },
-        {
           "title": "NFL Week 17 DEEP dives: Lions & Bears battle for the North, can JSN break the record vs. Panthers?",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSkI4Q3h5VUczekdvZlhiTm5ZUDhLVGlyT0xuZWpncGU5bFpLY25ISXlIVGpVTU1uZmFiRFlHSVlFQ3UtTXFGQjJxTmI4M0xtTmRMRXJjcnVqVGxFNUV4UEs1Y1lmOFBLa0lnTzlnRUc2a2pMbnRxbWpWbFRwRmlNOG5RRG0wTGJGcWpaRV9NcHlsVmJLMGVnWlc5cXZpQlk0Y2daaElJOGdZUkdxYUxVUWxZMU1QdjJYd3NOcTcwT2RXVTNaQVhCWkhyaXk3OTFXTjVMNTZnXzdNNDYxQmc?oc=5",
           "source": "Yahoo Sports",
           "when": "Thu 3:53 PM",
           "ts": 1798750380.0
+        },
+        {
+          "title": "It doesn\u2019t take Sherlock to deduce that the Panthers should be interested in Holmes",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVThjRW1UNTgzd2tCaDk2NHdyLTZHWFI4dzdMd3pkTVJTZ1pFMk40dkZyNGtIVXRsREp6SkRRQ3ZjdTlrdmVVT2lTQXZrak16Q245b3hUNEdTNF8wOHJGbFRnQTZ4R0xlZC1lN3Z0eWg4Q2JoU3BvZDhUWDd1QTNaNWlkdDBKb3ZzbE9XNGJMVjlvbXNvakg5T1RxZldjNUhTeGtTOFQ4SVNyNmxJMTdSVFdiZnR6V2lEVmVUdkhvRDlhdVk?oc=5",
+          "source": "Cat Scratch Reader",
+          "when": "Thu 7:00 AM",
+          "ts": 1798718400.0
         },
         {
           "title": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
@@ -295,39 +295,44 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "FCX",
-          "title": "Freeport-McMoRan Inc",
-          "watchlist_count": 28723
+          "symbol": "FUBO",
+          "title": "fuboTV Inc",
+          "watchlist_count": 67412
+        },
+        {
+          "symbol": "SMMT",
+          "title": "Summit Therapeutics Inc",
+          "watchlist_count": 11798
+        },
+        {
+          "symbol": "BYDDY",
+          "title": "BYD Co Ltd/ADR",
+          "watchlist_count": 7038
         },
         {
           "symbol": "QNT",
           "title": "Quantinuum Inc.",
-          "watchlist_count": 4930
+          "watchlist_count": 4931
         },
         {
-          "symbol": "WFC",
-          "title": "Wells Fargo & Co.",
-          "watchlist_count": 54827
+          "symbol": "BA",
+          "title": "Boeing Co",
+          "watchlist_count": 198312
         },
         {
-          "symbol": "GM",
-          "title": "General Motors Company",
-          "watchlist_count": 50721
+          "symbol": "AGLT",
+          "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
+          "watchlist_count": 16039
         },
         {
-          "symbol": "XERS",
-          "title": "Xeris Biopharma Holdings Inc",
-          "watchlist_count": 11049
+          "symbol": "DELL",
+          "title": "Dell Technologies Inc",
+          "watchlist_count": 33650
         },
         {
-          "symbol": "RBLX",
-          "title": "Roblox Corp.",
-          "watchlist_count": 66274
-        },
-        {
-          "symbol": "SES",
-          "title": "SES AI Corporation - Ordinary Shares - Class A",
-          "watchlist_count": 10026
+          "symbol": "LLY",
+          "title": "Lilly(Eli) & Co",
+          "watchlist_count": 36210
         },
         {
           "symbol": "RGTI",
@@ -335,9 +340,9 @@
           "watchlist_count": 52770
         },
         {
-          "symbol": "RDDT",
-          "title": "Reddit Inc",
-          "watchlist_count": 37882
+          "symbol": "LULU",
+          "title": "Lululemon Athletica Inc",
+          "watchlist_count": 50854
         },
         {
           "symbol": "F",
@@ -348,11 +353,6 @@
           "symbol": "XRP.X",
           "title": "XRP",
           "watchlist_count": 245357
-        },
-        {
-          "symbol": "GDX",
-          "title": "VanEck Gold Miners ETF",
-          "watchlist_count": 30757
         }
       ]
     },
@@ -368,32 +368,32 @@
           "ts": 1798752299.0
         },
         {
+          "title": "Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenFqN3gwWmxhandNcWhIMFdMWG1heDR6T2pGVlRuckY3U0tNdGVJcmdKMjRZdHR3QlpuYkllQXBEcjBHNVFMYW5DSG95LVIxdGFhcF9Dd05ubG4tRF9LX19oRHA1enp6bW5nbWpUbUt5N09ZS3J6RDcycUJrSUpsdDVVc3JocUx3di14bUN3aFh6Mi1qeGg1Tm1xbmlIMFl3emdCNTRtQjFBX2xK?oc=5",
+          "source": "The Motley Fool",
+          "when": "Fri 5:26 AM",
+          "ts": 1798799161.0
+        },
+        {
+          "title": "Real Estate Stocks Beat the Market in 2026. Why They Could Outperform Again.",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1RTRnJLVUM5dUVGSVlxcFVLb0dRUTBIdzlBWm9KeTlNVHl0akNoLXhOeVhUWXVjYWlDeGZBdEl6TUgwLWFTNXZGbzMwYnN4TExMVDJxZDRaTXZPajU1NFNFMkEtV2xvU3hTQmdaOW00UVJMZTdXM1g3X0k4eE9PUlVXSVY3Q1lrUEhxQ3VRLVN2QQ?oc=5",
+          "source": "Barron's",
+          "when": "Fri 5:30 AM",
+          "ts": 1798799400.0
+        },
+        {
           "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzA1WjcwNkZnVmFaNUZPV05tSnRoSndpdmRSc0JLSUVxX0NHQnJpOFRuX1lyMV9IZkVGanRwc3lyZ3Q2ZjZ1T2F4VXpVUUJiUXJpQXE2LW14SmxUZ2VtMFZQZWQ1LWZHUEZuOFdXYVBhbENLRTV1NUx0aUxYTWpLdjNBOUVOM0VrdjdSbUpqQ3drbDdMUkZocFhTckxrekpzUFAwdk02ZTBWRW9QdEk1aFBiNGNGTDFsRVd3Q2lxYTVnTlE?oc=5",
-          "source": "The Motley Fool",
-          "when": "Fri 3:15 AM",
-          "ts": 1798791301.0
-        },
-        {
-          "title": "Bristol Myers Squibb (BMY), What Is Behind The Split View Ahead Of Its Latest Update?",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGFnRWNOeXo1cmpySjFFRF82a2RpYnhLNEVISGU4bDllZG5TTFE0MFZfMXBzUmZ5eU5OaFY1eVRXR2VILWRudHlIMDc0Nmg0c0J2TU14YXlITEVwN2RDMUhmZ3ZIVjZ3aXhQQ2dlSjBpNG5DVTNNMEEzamJTLVpfdDYyZmRQbXd6SHY3eEVjRDVuLVlJTWswdXpHUVQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2FmVkVnaXQ3YldjeE9MNDVVektCNG8wQVpYX3VFazVCeUZXdFJKODJJWHlDdnZZalU2Vl9IR3NaenZZSkVpaWNqRUFLNWJYNmRMMkJMemtYSUxaVktZRnhEZV9kWEoxYkJrcFQ2Ml9Cank0Q1laN1lxU200eUM1cGxLMHp5VWZ0X3pBRWxvcFB2WHB5S0hr?oc=5",
           "source": "Yahoo Finance",
-          "when": "Fri 4:10 AM",
-          "ts": 1798794606.0
+          "when": "Fri 3:35 AM",
+          "ts": 1798792501.0
         },
         {
-          "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcDlpcVgwdTV6T0c3X2J2MkdNLTV6YnBUUEcxZVdrZi1BRHRYaWZlUkdKQmJNV096S0MwdmVobEFEbUdjWGgtaFgxZEF4VGtUMjBIWVB3aVdEVi1wdDNWenpDcXBIQ2hpNEl3dzJRbUNnbUE5TWV1TUFfOXpJT1BXdDk2cnlMSUluc0xsRFlLU1I4akx0Rnl4cmVKZXhGb2NmdTFfSHh1TDFBTk10aGlXbFQ4cDdaNjdUUmd5LU4zekl4SkZvdVNSb0NYUUlIUlRlQmdDOFI2SWlmNENrcVg3MGs2d01aZ2JKWWM4amxVRQ?oc=5",
-          "source": "The Motley Fool",
-          "when": "Fri 3:07 AM",
-          "ts": 1798790822.0
-        },
-        {
-          "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation \u2014 And Of Course, The Fed",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
-          "source": "Investor's Business Daily",
-          "when": "Thu 4:22 PM",
-          "ts": 1798752120.0
+          "title": "Can Europe's stock markets beat Wall Street again in 2027?",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZub3doNUItVzRjV2xmNGhGdFQ4QjNUYUlieHhuSmRwTE14WFk5eGh6N2tPdHFpRmJtOWtqWEwzV214REhWUEJaeG9lRkNFR0R1Zkxya2Y0SHFyWGVBVFpBSUtRbnhmSzhob01ZbGRHcW9aREN2ZnRmaTByX2RsemNJVWdjZWRibkR5TXIweUg5azE5VXJhemVjQmNfRmJ0Q09Qbg?oc=5",
+          "source": "Euronews.com",
+          "when": "Thu 8:18 AM",
+          "ts": 1798723131.0
         }
       ]
     },
@@ -405,17 +405,33 @@
           "title": "Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
           "source": "Bloomberg",
-          "when": "Fri 4:03 AM",
-          "ts": 1798794197.0,
+          "when": "Fri 5:33 AM",
+          "ts": 1798799597.0,
           "label": "Meta Muse"
         },
         {
-          "title": "Anthropic and OpenAI sketch plans to share their wealth ahead of IPOs",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdjF6SkNRR05jTWxkcnpiVDZGV2dmRFAwcTVLTEcxaU9rY3ZidG9ibVMtYnFBMnJLcE9Yc2xYYlc2LXpGWTJHd2dtTElfbndMM00wOTFpMVdQTlNFbW5HQVVvU2M3NE9JMmdLeXY4UXUyOWJwZ1BLdUVlSVI5YW1yMlhFdVpDWHBBQTFOLXlEdkRGOTdWY0VTVk94VWowMTcxVHdVa29IWHJyQWk4ckpOVkRvdXpyTkxHblBHaFZ0VUgyLTdqZk5FR2g2emswelR0cFhVS0UwM1lmWEg5Qno5UlhCalFFLWhBRXJOVkluTENyNmRQd3ZtZ2FUS0dMSm01RXBXamZYb0s?oc=5",
-          "source": "Fast Company",
-          "when": "Fri 2:33 AM",
-          "ts": 1798788836.0,
+          "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZYUmF5M0ZYR0sxWGdjZnBWSERibmpvbE5YS0dhVklpZFRSVkcxMzZOX3NCemdBRmJkcnNIbUFaNWk2RmlURG4tbzRNUWNFcDZKT3ZnSmg2ekJvQVRCZ3JuS2U5aTlkcm1GOG9sLVhZcW5Hb3dCUGd1S1lqMm5fTzl1Yy1GTFZFWnB2RVBYdXhCY2w4amNUbXZUUGR1ZDBEZndjN1JZcmtpc0RiblhpOHR4MjAxempTQ0ZETE5qUDVEODVtSlBEZ0VqSTFBWUZ4aVU0eF9NS21XX3ROa3VF?oc=5",
+          "source": "The Motley Fool",
+          "when": "Fri 5:14 AM",
+          "ts": 1798798441.0,
           "label": "OpenAI"
+        },
+        {
+          "title": "OpenAI\u2019s Codex app sent users\u2019 unfinished code even with analytics off",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBid0d6UGloaG5DR0JEbFZwTWtkUlJiY2E4YzJuVDFOUUFUZ3ZPVWY5V3VKN2t4NjhrZDNuRmJHODNXdl9MeHFPLTFlME03My1meDFWQ0JTWThCX0czMC1ydjMwVEhxbjkybTJWUmZsNkIxQUVsZ1paWVVjYw?oc=5",
+          "source": "The Next Web",
+          "when": "Fri 5:11 AM",
+          "ts": 1798798282.0,
+          "label": "OpenAI"
+        },
+        {
+          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkhjWUtDN1Iyd3JhUjB4LXRVTVMzVWZFQU5rT3BLMkpzR1BUb1pLRjZROElRWVVhVU5NNllfUWhhMnRqdFF3aTJFTk1EbUhMcUdkV21UZFVoS2xEcDAyX2pmQ2szSDdyNmtfMjVsNmZBMkFmcTZpbFdJa1FMR3dDb0ttQjlxWHd4Ylp0NkpwNkpJOHNid3pldVBFNVg1ZzBsVVRzSTJrc3BzSVRE?oc=5",
+          "source": "The Decoder",
+          "when": "Fri 3:01 AM",
+          "ts": 1798790471.0,
+          "label": "Claude"
         },
         {
           "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
@@ -424,61 +440,50 @@
           "when": "Thu 9:30 PM",
           "ts": 1798770600.0,
           "label": "Grok"
-        },
-        {
-          "title": "Introducing Grok 5 | SpaceX Super Intelligence",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
-          "source": "spacexsi.com",
-          "when": "Thu 3:45 PM",
-          "ts": 1798749940.0,
-          "label": "Grok"
-        },
-        {
-          "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5",
-          "source": "Business Insider",
-          "when": "Thu 1:19 PM",
-          "ts": 1798741140.0,
-          "label": "OpenAI"
         }
       ]
     }
   ],
   "trending": [
     {
-      "symbol": "FCX",
-      "title": "Freeport-McMoRan Inc",
-      "watchlist_count": 28723
+      "symbol": "FUBO",
+      "title": "fuboTV Inc",
+      "watchlist_count": 67412
+    },
+    {
+      "symbol": "SMMT",
+      "title": "Summit Therapeutics Inc",
+      "watchlist_count": 11798
+    },
+    {
+      "symbol": "BYDDY",
+      "title": "BYD Co Ltd/ADR",
+      "watchlist_count": 7038
     },
     {
       "symbol": "QNT",
       "title": "Quantinuum Inc.",
-      "watchlist_count": 4930
+      "watchlist_count": 4931
     },
     {
-      "symbol": "WFC",
-      "title": "Wells Fargo & Co.",
-      "watchlist_count": 54827
+      "symbol": "BA",
+      "title": "Boeing Co",
+      "watchlist_count": 198312
     },
     {
-      "symbol": "GM",
-      "title": "General Motors Company",
-      "watchlist_count": 50721
+      "symbol": "AGLT",
+      "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
+      "watchlist_count": 16039
     },
     {
-      "symbol": "XERS",
-      "title": "Xeris Biopharma Holdings Inc",
-      "watchlist_count": 11049
+      "symbol": "DELL",
+      "title": "Dell Technologies Inc",
+      "watchlist_count": 33650
     },
     {
-      "symbol": "RBLX",
-      "title": "Roblox Corp.",
-      "watchlist_count": 66274
-    },
-    {
-      "symbol": "SES",
-      "title": "SES AI Corporation - Ordinary Shares - Class A",
-      "watchlist_count": 10026
+      "symbol": "LLY",
+      "title": "Lilly(Eli) & Co",
+      "watchlist_count": 36210
     },
     {
       "symbol": "RGTI",
@@ -486,9 +491,9 @@
       "watchlist_count": 52770
     },
     {
-      "symbol": "RDDT",
-      "title": "Reddit Inc",
-      "watchlist_count": 37882
+      "symbol": "LULU",
+      "title": "Lululemon Athletica Inc",
+      "watchlist_count": 50854
     },
     {
       "symbol": "F",
@@ -499,11 +504,6 @@
       "symbol": "XRP.X",
       "title": "XRP",
       "watchlist_count": 245357
-    },
-    {
-      "symbol": "GDX",
-      "title": "VanEck Gold Miners ETF",
-      "watchlist_count": 30757
     }
   ],
   "stocktwits_status": "ok",
