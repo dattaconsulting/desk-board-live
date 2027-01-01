@@ -1,6 +1,6 @@
 {
-  "generated": "Thursday, December 31, 2026 \u00b7 9:14 PM ET",
-  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: Family, friends ring in the New Year with \u2018Countdown to Cascades\u2019 event in Tallahassee  \u2022  FSU FOOTBALL: Ohio State assistant linebackers coach Sam McGrath leaving for Florida State  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: Orange fall at Florida State  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $FCX $AEHR $WEN $GFS $IOVA $BUG $HUBS  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
+  "generated": "Thursday, December 31, 2026 \u00b7 10:08 PM ET",
+  "ticker": "US HEADLINES: Iran War is One \u2018TACO\u2019 Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events  \u2022  TALLAHASSEE LOCAL NEWS: See Tallahassee ring in 2027 early at Cascades with fireworks, fun  \u2022  FSU FOOTBALL: Sam McGrath is leaving Ohio State to join Florida State's staff  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: Orange fall at Florida State  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $WEN $FCX $FPS $BYDDY $UPS $SN $RSP $AOMC  \u2022  STOCK MARKET HEADLINES: Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump  \u2022  AI MODEL HEADLINES: Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
   "desks": [
     {
       "name": "US Headlines",
@@ -21,18 +21,18 @@
           "ts": 1798659660.0
         },
         {
-          "title": "Corvallis' Good Samaritan Regional makes U.S. News top three in Oregon maternity care",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFSd3Fzb2xBVF9pYWRPbDZHalhmdWU1WnZVSjc1b0lxTHlmbjJJbHJHMHZZZlo1b1NzMmZ1bkVfaEZudlpra2QzcEplS0E3RVh4NExRejZ4cVlTS3YwR25vYktDUml4cVI3eDJwUnYwMFAzUTd4UEhiUl9pYWhVa1hKYmI2Y2l2c01oMTBSU3ByXzFRV1J6eGQ5SlM2X1VPYjdzalZEcTZvYnFCTjdR?oc=5",
-          "source": "KVAL",
-          "when": "Thu 3:51 PM",
-          "ts": 1798750290.0
-        },
-        {
           "title": "US News said these are Nevada's best colleges for 2027",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXQ2QW1sM3hXRm5pYklGYmlTbXBPVDA4Y2s4ZWl4RHlxbkRBUEd3ZTlWelNZTTFDRWZKdUUybEh6QU5Vcjd5bHJyZzFaUzVRVkdiV0tWWW5xU1h1SFVsWUphSnpIbGFiNlVTczRXRFNkLVJ6RFRKSUQ0ZlNDcTBsenlfWi1PcEdJelFYOER3b29zX0d5aHBBWnp4SzMtbU9YdGJZQnZCeUxsWFlIdVdNY3ZHSFFpRjA?oc=5",
           "source": "Reno Gazette Journal",
           "when": "Wed 1:11 PM",
           "ts": 1798654260.0
+        },
+        {
+          "title": "Corvallis' Good Samaritan Regional makes U.S. News top three in Oregon maternity care",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHFSd3Fzb2xBVF9pYWRPbDZHalhmdWU1WnZVSjc1b0lxTHlmbjJJbHJHMHZZZlo1b1NzMmZ1bkVfaEZudlpra2QzcEplS0E3RVh4NExRejZ4cVlTS3YwR25vYktDUml4cVI3eDJwUnYwMFAzUTd4UEhiUl9pYWhVa1hKYmI2Y2l2c01oMTBSU3ByXzFRV1J6eGQ5SlM2X1VPYjdzalZEcTZvYnFCTjdR?oc=5",
+          "source": "KVAL",
+          "when": "Thu 3:52 PM",
+          "ts": 1798750362.0
         },
         {
           "title": "FAU's College of Business Ranks Among Top Graduate Programs in Latest U.S. News Rankings",
@@ -48,25 +48,25 @@
       "type": "rss",
       "items": [
         {
-          "title": "Family, friends ring in the New Year with \u2018Countdown to Cascades\u2019 event in Tallahassee",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUdXQzVtdHNqbmplRnFQUFU1ZThqR3JtdTBxSGZlWHlGY3JvS3NKQjFRcTAyeVdBamlRNTU3UlRHOGJRZmV2WG9rSExqTEdXLWxCZnVUZklOWWlobzRickhCZVA5d0txUjhyLTJCMXpRZTV2MjlkeUNYYUZXbzlJNEJGWGFNMm12aV9maTVKMnRpWU9NUjFLUDlHaDBQbXN1bXR6bdIBuAFBVV95cUxQWlpqWWNuWDczQ1E5WU9ZZXM3ek1YZjIyRHFaTmRGU1FhTXA0T0VrWThQZzdtSFVOeHh3Q2ZjcjFrcHR0Q2xvYTdCMEVhWFZZSzgyVGVROE0tU0U2cDhkNTFuTk1mVkU5SlY3T2NEeDR1aHVGTTk2LXJhYjE3UVFBMEFmS2plR0ozRU80U1BXTlVwOFp5U1hpbUpQSlFXVmZzX3BtRng5WEkxYVFSOGFDQmY5SXFGMDd3?oc=5",
-          "source": "WCTV",
-          "when": "Thu 6:09 PM",
-          "ts": 1798758540.0
+          "title": "See Tallahassee ring in 2027 early at Cascades with fireworks, fun",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ3VrV1BTLU9UV0dTNVZLcG5mc01XOENxMG1LbzNhV0VZbUFnYkFxSmxDSmtxSHJrSjIwR0Q3NTNMT0tINXdVWmMyVlhINDlJZi1DMnloU2txYjZjZmluN01DYTNleGpPenBKZUZhV1dMOXFmUXRicWdUZTlTeW1zWm9QT1BxVGd2eW5Tal9tWlJZRGVpRm1JdTA2b0NKcGc?oc=5",
+          "source": "Yahoo",
+          "when": "Thu 9:26 PM",
+          "ts": 1798770360.0
         },
         {
-          "title": "City Commissioners call special meeting to discuss city attorney",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamtpeTBNSHZ2elRHOGhEU0R0RW5OcHNRWHc3aWVBQTdnS0ZFektnRXlOckJYa1N6UVEzWGtFT2FCN0ZOb0lzVUpST1ZtbzlVbi1Xa1NSMFdoNFlPQkp6ek9iWDZXVFl3VXR1LUdadXA1N29wY0ZnOE1kWGNYSkUyRHpmajJ4TkRybVIwcHM0XzJPc1ZONXJDT3M3VF9nb01a?oc=5",
-          "source": "WCTV",
-          "when": "Thu 6:18 PM",
-          "ts": 1798759080.0
+          "title": "Fireworks, food and family: What keeps one family coming back to Cascades Park",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVnNJM1lVbzIzVG43ci1MdXpzNFdQMG02d3l2ZkhHV1A3R2hoMkJ5MUdJNVZmNzV1cUduT3hTNlpTN1VQbjdUdk90Ymp4WWtnRXZMSk1ROWtyYkVGSGdKWUJYU3RlZFBEZzRCdTNuSTYyQ3VXVDVIQ3ZEVDgxbE1YUng3UjlIcTZ5djlzNFY4YXhjQVdSZjhPR3U2Rm94VkdzYzNKaTRYU1p4cnh5ZGFoTUU3Z1dYX0V1SVE?oc=5",
+          "source": "WTXL ABC 27 Tallahassee News",
+          "when": "Thu 9:52 PM",
+          "ts": 1798771949.0
         },
         {
-          "title": "Another longtime exec exiting as Tallahassee City Hall shake-up continues",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVc0M2dGU3pDUVZveVBrME5tY2dVaXZSWW1kMXF0clVrUGtzOWE2UlNraUtPVy1ydmxjcDU2c2Z3akd0VHdSNGIyUzlKYjQ0eWdfemItRGdrYjhSWGxjOGJQZ1lqVzVVdTZMbW9JcHVlY0NjQ0VHTXpHZE9GVF9ZUmNqWl82a3NucHV2azc0cFVOODFxT0tLRHdSejZkZVdVSGhqY0lJVGp2U09ieGlQMUo5N1gxM3ctQy03ckY2QzdkbmJs?oc=5",
+          "title": "Tallahassee city attorney Amy Toman floats 'voluntary resignation' deal",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZThUZG9RbjBtbjZZOVROUEMzZXJwM2RlQlBnUnBnaGs3RHdQNTBHOVd1djhUTnNFUmlfUm5HdGpieXNQSjg1V3dNS2RFa0ZMQURlUjZOYTVaUkZNelBVWlBtX2dNTE8xTHRFak5EQkJBNF9XSGlJRm5mTktYSzBsNlREOUFYcU43MUJsX2tIX3NtVHNXVDQyODE4Z3FqM2tLSG9XQTR2QTZBc2d2VVpkV2IxME1RbWVDU2lEWlJkYjhGekVxOUE?oc=5",
           "source": "Tallahassee Democrat",
-          "when": "Wed 8:12 PM",
-          "ts": 1798679520.0
+          "when": "Tue 5:28 PM",
+          "ts": 1798583280.0
         },
         {
           "title": "Tallahassee City Attorney Amy Toman files agreement to step down",
@@ -89,18 +89,18 @@
       "type": "rss",
       "items": [
         {
-          "title": "Ohio State assistant linebackers coach Sam McGrath leaving for Florida State",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZnBMVDFBSzlaLXFodlh1LTlEWEQ1UFA2WUM1N2J2aU9Db3NRZFdYdE5TT3hQSW5MZkFFaWVBa3gxZklDdUg1ZHFPLVlIeUxnV1Z4c1ZDYlR1RklCU2FNX01FaGp4cTFUUmticy1JZE5YY2tPdWFna3UtVVRHXzBBNnN2NXZvRDFXYzZnYjBZUkp0WmFhd0c3c0FjTUgwa1dLXzRacVNPenRYOUJOdkZmQ0JqVHdWclRBbnc4bVYxZzdobmN5TjFr?oc=5",
-          "source": "On3",
-          "when": "Thu 2:17 PM",
-          "ts": 1798744623.0
-        },
-        {
           "title": "Sam McGrath is leaving Ohio State to join Florida State's staff",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2RhTTQxRlI3YnJiY0lXRUMzRWpRNG5CNjJucU9CQWF3RXZ5Z2thOE1SZkRYWjFXQk5aUjRBRENRU2NpTi14Si1lSjlsanlxUXpKdU84dWlrR3VWT25VdXdUc2xpbFhkbkJUOWJnQ1RGY0R1Tmk0RWd0T3BXOWF4RGFEbWZiWEVHM1RIVnFKay1aZWJ2cUxodnAySlQ5QUQ1M1A5dlpKQVVkZXJGRzBWaVlfa1h0WTRoODFNZXV0Z3pBR0JWem5RcU1LYm15TElyVEc5Q2o4VQ?oc=5",
           "source": "247Sports",
           "when": "Thu 3:05 PM",
           "ts": 1798747510.0
+        },
+        {
+          "title": "Ohio State assistant linebackers coach Sam McGrath leaving for Florida State",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3hHazBseTNHTVdZMW8xUUZPTEZtX0VNeDZ2Z3ZlOVY0OEhJMHdfSFFWbXZaRWtqZXdjcnl6T2F3OU4wakdwVnJoa0VON1h3OXZQTGlkZDRtaXk1d2xtUnBsTVhyNDJNWFE0a0tKRXpldHh4UUVDSkpfZnRGVEF0NFBJZHlIeV9vcnVqZnMyZXZBMDIxbS1SY3BJZHgtcWJUU1RSVkJvRTVmUHVyTWd3aHltZEFzLVBZb19SRlRVdFFQd1dEN1NxREZpTjA?oc=5",
+          "source": "On3",
+          "when": "Thu 2:17 PM",
+          "ts": 1798744679.0
         },
         {
           "title": "Ohio State Losing National Title-Winning Coach to FSU",
@@ -110,11 +110,11 @@
           "ts": 1798757046.0
         },
         {
-          "title": "Former Florida State Offensive Lineman Back In Transfer Portal",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFhmLUd1cThaTUozNnI3WVgwYkJHWGJ6a2ZyWkdDN2RNbTlma3RVSHNhV2pKa3FYT01VWUloYUF6QndiNDdYQ1RDVGVvN3pudGExTlJ2Mm0wSmVOTkhSM1FIZWpHclZweEd4ZnE0bzlmR0FqLU9wRTlYUHFCejBSV0N2VnFmS0ZOWGhDLUJOQ3lzbk5VWjFLNkN0TGtxQ21lbnFmVFhfUTNFZ2NfMGJjNS1wNXFvRGJzamtBSjdvaVZPc0l0VFR2QW52RGFLZ3U2QWpzcmV5TVNmN3d2SHdfZktqbw?oc=5",
+          "title": "FSU Football Offers Trending JUCO Recruit With College-Ready Size",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTdxeUZtMHpkRndTWGg5XzRiVTh4MFdfM1RLYlBCZlRpRmk4c2FteDFHNU1NT0tyeEExal9HVmhnaUVMZ2RpZVdhSkpSZTB1QU4wQ2Fhel9mRkoyZEJOUzd0TF9SVF9tUFAwY1hUN3pWLW1DamU3Xy1IU3FHM1JKSTh1bTZvY0NrVzR3aGFPaUlfSllFcjk1S3o5X2ZkV0QxenljR2JIcXRkYU9nV0JIMXQ4VGttaFB3Nm1IRzZCQzh3eUdaYnl5c2hRLVZKMmpOYUxHc2RR?oc=5",
           "source": "Sports Illustrated",
-          "when": "Thu 5:31 PM",
-          "ts": 1798756271.0
+          "when": "Thu 6:00 PM",
+          "ts": 1798758000.0
         },
         {
           "title": "Former FSU beat writer, longtime journalist Bill Vilona dies",
@@ -219,13 +219,6 @@
           "ts": 1798736813.0
         },
         {
-          "title": "Panthers\u2019 Week 10 win over Saints ranks among NFL's most important moments of 2026",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY3F2R2F5d09sOWk3TW5EN0loRVpWZ09DNm4zc3dXS194WmwtRkJnekhHd1VPb2ZEY0FVbVRFUy1xS2x1UzNORkZ2UUJ5Q1VrTENRY3RweXJWNmo3SzlWS2t2YUxSRzIwNmlpaUlyb2hma25zVk9RUmFxY1lxNGtla0I5VUU?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Thu 8:00 PM",
-          "ts": 1798765200.0
-        },
-        {
           "title": "Jaycee Horn on his return: \u201cIt\u2019s time to hoop\u201d",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OTnl4ZnhKd1R4U0Rrbng0bXJ2U1ljTHpHZnUtanRHS051cGVkQTUzSWQzdXo1cTNVblhfSDRGUXpHN0RocG43aVNFRldsN3dtY0FUNldVSHBlSmFhUFJ1TzhzajJDZjN2LXhKa0JrZmtjbzYyS0JZMTNUeE9Xdw?oc=5",
           "source": "Carolina Panthers",
@@ -238,6 +231,13 @@
           "source": "Seattle Sports",
           "when": "Tue 1:48 PM",
           "ts": 1798570132.0
+        },
+        {
+          "title": "Panthers\u2019 Week 10 win over Saints ranks among NFL's most important moments of 2026",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY3F2R2F5d09sOWk3TW5EN0loRVpWZ09DNm4zc3dXS194WmwtRkJnekhHd1VPb2ZEY0FVbVRFUy1xS2x1UzNORkZ2UUJ5Q1VrTENRY3RweXJWNmo3SzlWS2t2YUxSRzIwNmlpaUlyb2hma25zVk9RUmFxY1lxNGtla0I5VUU?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Thu 8:00 PM",
+          "ts": 1798765200.0
         },
         {
           "title": "Steve Smith shreds Mike McCarthy\u2019s coaching performance against Panthers",
@@ -267,6 +267,13 @@
           "ts": 1798643047.0
         },
         {
+          "title": "The Hornets' Top 10 Moments of 2026",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwUWpYRVp2TklTMHR4NlpVZWZJRnRPTTZLTF9XWHFPekxRT3pPTkoxbTJkSXZkejFtSHIyVDR3WW9JbTdKYXJ3YVhpOFBkakxEM3BIcmVnTThJZnJudnNzMkVlT0ZXM3pnNHRnQmduTWFhYlRzZGw5eFFn?oc=5",
+          "source": "Sports Illustrated",
+          "when": "Thu 8:41 PM",
+          "ts": 1798767708.0
+        },
+        {
           "title": "Victor Wembanyama breaks Spurs franchise record in dominant win vs. Hornets",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkc1VElaRHhGTGFrZS11Z0FtWXNJUWx6WkZaTVhhcVgyMnVoblBac0NIZjlGeDVac210V3g0S2dFS044RGVYT2lRejlRZ2VES2ZjSzJGdkEwNElqVTczdGRyVE90bmdDc2xqdmJhMmtfT19QWE9DQ1FBSnpIM0EwRWtuam9FOTNqUjJCcUluRlpiVUZuMmtyU2paOThtckV6ZUdrMzhxWmV6NjRya1lUMDl1YmVKM3FzQXl2VE1FNHUxQWNxSTQzS1ZlbmNvdnhfNEpERGR2NA?oc=5",
           "source": "Yahoo Sports",
@@ -279,13 +286,6 @@
           "source": "At The Hive",
           "when": "Tue 10:34 PM",
           "ts": 1798601642.0
-        },
-        {
-          "title": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 Box Scores",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fbjY0YmhRelA5a2h6ZlRBaF9qY1lyQ1RoeVhJbTdlckNnWVloRlZVbHlQSTVXbDE1Y0tnWjMwTmtGNVNXOWQyQWM1VUFhWUk0RjltSm9HMHlwM3RycDEzcldTa25JWjg?oc=5",
-          "source": "NBA.com",
-          "when": "Tue 7:15 PM",
-          "ts": 1798589730.0
         }
       ]
     },
@@ -295,64 +295,64 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "USO",
-          "title": "United States Oil Fund",
-          "watchlist_count": 75859
+          "symbol": "WEN",
+          "title": "Wendy's Co",
+          "watchlist_count": 15935
         },
         {
           "symbol": "FCX",
           "title": "Freeport-McMoRan Inc",
-          "watchlist_count": 28715
+          "watchlist_count": 28720
         },
         {
-          "symbol": "AEHR",
-          "title": "Aehr Test Systems",
-          "watchlist_count": 15546
-        },
-        {
-          "symbol": "WEN",
-          "title": "Wendy's Co",
-          "watchlist_count": 15933
-        },
-        {
-          "symbol": "GFS",
-          "title": "GlobalFoundries Inc",
-          "watchlist_count": 5582
-        },
-        {
-          "symbol": "IOVA",
-          "title": "Iovance Biotherapeutics Inc",
-          "watchlist_count": 21606
-        },
-        {
-          "symbol": "BUG",
-          "title": "Global X Funds - Global X Cybersecurity ETF",
-          "watchlist_count": 2442
-        },
-        {
-          "symbol": "HUBS",
-          "title": "HubSpot Inc",
-          "watchlist_count": 6965
+          "symbol": "FPS",
+          "title": "Forgent Power Solutions Inc.",
+          "watchlist_count": 3841
         },
         {
           "symbol": "BYDDY",
           "title": "BYD Co Ltd/ADR",
-          "watchlist_count": 7032
+          "watchlist_count": 7035
         },
         {
-          "symbol": "KTOS",
-          "title": "Kratos Defense & Security Solutions Inc",
-          "watchlist_count": 22159
+          "symbol": "UPS",
+          "title": "United Parcel Service, Inc.",
+          "watchlist_count": 29566
         },
         {
-          "symbol": "UVXY",
-          "title": "ProShares Ultra VIX Short-Term Futures ETF",
-          "watchlist_count": 85175
+          "symbol": "SN",
+          "title": "SharkNinja Inc.",
+          "watchlist_count": 4421
         },
         {
-          "symbol": "RYCEY",
-          "title": "Rolls-Royce Holdings Plc - ADR",
-          "watchlist_count": 23399
+          "symbol": "RSP",
+          "title": "Invesco S&P 500 Equal Weight ETF",
+          "watchlist_count": 2782
+        },
+        {
+          "symbol": "AOMC",
+          "title": "American Ocean Minerals Corp.",
+          "watchlist_count": 5974
+        },
+        {
+          "symbol": "TRUMP.X",
+          "title": "OFFICIAL TRUMP",
+          "watchlist_count": 12855
+        },
+        {
+          "symbol": "DAL",
+          "title": "Delta Air Lines, Inc.",
+          "watchlist_count": 84007
+        },
+        {
+          "symbol": "WYFI",
+          "title": "WhiteFiber, Inc.",
+          "watchlist_count": 7161
+        },
+        {
+          "symbol": "GM",
+          "title": "General Motors Company",
+          "watchlist_count": 50718
         }
       ]
     },
@@ -368,18 +368,25 @@
           "ts": 1798752299.0
         },
         {
-          "title": "Why JetBlue Stock Dived by Almost 14% Today",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3o2ZW1uLWRFbldpVnBzWkJVUHVOaGlKVnppNWdMakg3bFl0NW1FU0s2T2dfNk5uY1cyV0p3NDlMd1IzSFZBYWlwM2RhRzAydFptZm82cTBWM2N1TnhUdERuWHc4OTh4bTZpSERiTXQ5dWQxcV9ZYjNoNVB0WnlraDlJV1B0VmczYlB0SGZB?oc=5",
+          "title": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbFN6b193ZHNMWWg1d2ZKZmhLb2VhQXZmM0RQLVRsRTNXTjV6eXZ4NUt2OFhIMzRIaU9IdGJPTjVXMHRGZmhCOHZqLThaTXluVjZrR3pIWWFTRGFMUFlSRmdscnJuSmFKaE1DUUQyV0xsN1E1SzBOUXFSOF9jTjFlLU9fMDVGMG5yb0tVUlNxSU05aVJvb3A0dzY5TWZOR0hKUk0xWHNxajFZZENYM2xOWndCa2RabV9qdTB4Ynk1c0FYRVZXaXNTckI4c19lZkxCLXZhVkFXRW5HeU1taVdVZUFidWZQcGFFMjFmckd5dl9xWUNvWUpKQlhmMFQ0aDdMMGVJ?oc=5",
           "source": "The Motley Fool",
-          "when": "Thu 8:10 PM",
-          "ts": 1798765800.0
+          "when": "Thu 9:37 PM",
+          "ts": 1798771020.0
         },
         {
-          "title": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdG5fakJ5X0ROYjZMdmNPeVQ2WUlRTW9YTjVoQXlNYUpjbDFtNUZMV1c4UWoySm9TWmdYYUltWlFXa1FIRDhIbFRyQzRzd2Z6S1dfN09NRDY3YmhqVE43cW1iWEcxbTNlN3JxR3FfalduWndQQzZ3OThLVWRKSDdNQW5WeVZDYkFfRkZPeU1NZ1hzelpIcVhpN2xmZWU4T1RJR055V1V5OTdnUXNCNEFaOW9MWjU1TjBkYXdHbzJjNVo?oc=5",
+          "title": "3 Key Takeaways Investors Should Know About Motorola Solutions Stock",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1VNb3V5WldsdUU4a2h0a1d0ZF8zazB5S1N2a1VZdExlV0dFX1kyQlk1VnV5Vy0wUmdIQy12OUJmVFhqVU9BeTFfdVVjODJWa21uc2ZfSmctXzBQUm1SYmZYTXZBQnVNZFZIR3JMNWV1U1ZfUWU1NV9INXVPbGhIamx4dnc2WHN6SjlEMVF5SUgxWElJZ0I4a0xpS0p6eVd0N1hudVhUSXV0b0xlSVhJbWxUUG04QWVBcmJkNg?oc=5",
           "source": "The Motley Fool",
-          "when": "Thu 8:00 PM",
-          "ts": 1798765200.0
+          "when": "Thu 9:28 PM",
+          "ts": 1798770480.0
+        },
+        {
+          "title": "3 Key Takeaways Investors Should Know About Iron Mountain Stock",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUxCaV85NWZnc1phQkpqTGJpd1F4bUdDUU1RcFpjUTMybU5TSkNjRnJvS1g4d05CS2RmSDJUS1pPVE4yZ0tTaEtLVUpCMUVZSGlCRVRRSE9wR21PR0RMZi1WbVoyQnkwUE94M3kyMFNsVVZ3S25qNklTNHNvZU16THVUQU1pVzJIbV9Cb2tacFpxdkdCYTZiUkNjX1ZjejhpYTVOb09SSzJqUmtiV0MyN1JRMFlyUQ?oc=5",
+          "source": "The Motley Fool",
+          "when": "Thu 9:01 PM",
+          "ts": 1798768860.0
         },
         {
           "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
@@ -387,13 +394,6 @@
           "source": "Bloomberg.com",
           "when": "Thu 4:44 PM",
           "ts": 1798753444.0
-        },
-        {
-          "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation \u2014 And Of Course, The Fed",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
-          "source": "Investor's Business Daily",
-          "when": "Thu 4:22 PM",
-          "ts": 1798752120.0
         }
       ]
     },
@@ -404,17 +404,17 @@
         {
           "title": "Meta Pushes Muse Out Front as Promise of AI\u2019s Next Big Thing",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
-          "source": "Bloomberg",
-          "when": "Thu 8:33 PM",
-          "ts": 1798767197.0,
+          "source": "Bloomberg.com",
+          "when": "Thu 10:03 PM",
+          "ts": 1798772597.0,
           "label": "Meta Muse"
         },
         {
-          "title": "xAI opens closed beta of 1.8 trillion-parameter Grok 5, doubling prior benchmark score",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1dPRnIxR1FkdVlmQkstb0wwWVFLeGE5TzdxUW9TNkVOSUxNQms4TGVFRWdsNmlHaGpZX1VIbUZQX2sxaHlYZjI5VGttWWMzVW1mWjJGeEFEVEZkdDUxcmhEdXIxTEhQblJEclh5c1hNR2Z4alNhZzBWUE5SRE9namZwUGpLdkdCRGh3RmxwX0RTMGpYdW9CRzNUbzRkMDhYQ0E?oc=5",
-          "source": "CEO Economy",
-          "when": "Thu 7:54 PM",
-          "ts": 1798764844.0,
+          "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5",
+          "source": "Nacionale",
+          "when": "Thu 9:30 PM",
+          "ts": 1798770603.0,
           "label": "Grok"
         },
         {
@@ -446,64 +446,64 @@
   ],
   "trending": [
     {
-      "symbol": "USO",
-      "title": "United States Oil Fund",
-      "watchlist_count": 75859
+      "symbol": "WEN",
+      "title": "Wendy's Co",
+      "watchlist_count": 15935
     },
     {
       "symbol": "FCX",
       "title": "Freeport-McMoRan Inc",
-      "watchlist_count": 28715
+      "watchlist_count": 28720
     },
     {
-      "symbol": "AEHR",
-      "title": "Aehr Test Systems",
-      "watchlist_count": 15546
-    },
-    {
-      "symbol": "WEN",
-      "title": "Wendy's Co",
-      "watchlist_count": 15933
-    },
-    {
-      "symbol": "GFS",
-      "title": "GlobalFoundries Inc",
-      "watchlist_count": 5582
-    },
-    {
-      "symbol": "IOVA",
-      "title": "Iovance Biotherapeutics Inc",
-      "watchlist_count": 21606
-    },
-    {
-      "symbol": "BUG",
-      "title": "Global X Funds - Global X Cybersecurity ETF",
-      "watchlist_count": 2442
-    },
-    {
-      "symbol": "HUBS",
-      "title": "HubSpot Inc",
-      "watchlist_count": 6965
+      "symbol": "FPS",
+      "title": "Forgent Power Solutions Inc.",
+      "watchlist_count": 3841
     },
     {
       "symbol": "BYDDY",
       "title": "BYD Co Ltd/ADR",
-      "watchlist_count": 7032
+      "watchlist_count": 7035
     },
     {
-      "symbol": "KTOS",
-      "title": "Kratos Defense & Security Solutions Inc",
-      "watchlist_count": 22159
+      "symbol": "UPS",
+      "title": "United Parcel Service, Inc.",
+      "watchlist_count": 29566
     },
     {
-      "symbol": "UVXY",
-      "title": "ProShares Ultra VIX Short-Term Futures ETF",
-      "watchlist_count": 85175
+      "symbol": "SN",
+      "title": "SharkNinja Inc.",
+      "watchlist_count": 4421
     },
     {
-      "symbol": "RYCEY",
-      "title": "Rolls-Royce Holdings Plc - ADR",
-      "watchlist_count": 23399
+      "symbol": "RSP",
+      "title": "Invesco S&P 500 Equal Weight ETF",
+      "watchlist_count": 2782
+    },
+    {
+      "symbol": "AOMC",
+      "title": "American Ocean Minerals Corp.",
+      "watchlist_count": 5974
+    },
+    {
+      "symbol": "TRUMP.X",
+      "title": "OFFICIAL TRUMP",
+      "watchlist_count": 12855
+    },
+    {
+      "symbol": "DAL",
+      "title": "Delta Air Lines, Inc.",
+      "watchlist_count": 84007
+    },
+    {
+      "symbol": "WYFI",
+      "title": "WhiteFiber, Inc.",
+      "watchlist_count": 7161
+    },
+    {
+      "symbol": "GM",
+      "title": "General Motors Company",
+      "watchlist_count": 50718
     }
   ],
   "stocktwits_status": "ok",
