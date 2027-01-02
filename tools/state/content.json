@@ -1,6 +1,6 @@
 {
-  "generated": "Saturday, January 2, 2027 \u00b7 12:14 AM ET",
-  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: Road closures across Tallahassee for Byron Donalds\u2019 inauguration: Here\u2019s what to expect  \u2022  FSU FOOTBALL: Florida State freshman offensive lineman Nikau Hepi shares plans to enter the NCAA Transfer Portal  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $MELANIA.X $ZEC.X $GLW $SPY $XLE $PLTR $KWEB  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: China's AI and robotics boom faces profitability and adoption challenges",
+  "generated": "Saturday, January 2, 2027 \u00b7 12:58 AM ET",
+  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: A puppy with a purpose: How a Tallahassee hospital program is comforting young patients  \u2022  FSU FOOTBALL: Florida State freshman offensive lineman Nikau Hepi shares plans to enter the NCAA Transfer Portal  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $SPY $MELANIA.X $SPCX $QQQ $JEPQ $RDW $NNE  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data: 'We Thought About...'",
   "desks": [
     {
       "name": "US Headlines",
@@ -10,15 +10,15 @@
           "title": "Live updates: U.S. and Israel launch major new attack on Iran",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
           "source": "NBC News",
-          "when": "Fri 11:54 PM",
-          "ts": 1798865640.0
+          "when": "Sat 12:54 AM",
+          "ts": 1798869248.0
         },
         {
           "title": "New US-Israeli attacks target Iran\u2019s top leaders and suspected chemical weapons sites: Live updates",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
           "source": "CNN",
-          "when": "Sat 12:02 AM",
-          "ts": 1798866145.0
+          "when": "Sat 12:37 AM",
+          "ts": 1798868250.0
         },
         {
           "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
@@ -31,8 +31,8 @@
           "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
           "source": "CBS News",
-          "when": "Sat 12:11 AM",
-          "ts": 1798866660.0
+          "when": "Sat 12:41 AM",
+          "ts": 1798868460.0
         },
         {
           "title": "U.S. and Israel launch major new attacks on Iran",
@@ -48,6 +48,20 @@
       "type": "rss",
       "items": [
         {
+          "title": "A puppy with a purpose: How a Tallahassee hospital program is comforting young patients",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWllQeHU3Q3Q4MTFDRFdOdV9YU3dFVzJwR2p1ajhjN2ZmU0Z4SkNVSGtZbVItMTdTZDAyTzZUSXBZekwxaEJ0cmkzYWZFTHh2R0hXa1NKN09OckJPcWFqLVh0OTRRRjFWeENzY2RobXU3bmxYb0ZuQ2tTWjhodEd1TDNEeTJDZWRyV2tSeVNNcEFXZmhLUjRydFREWWJrU0ZIc3pMT2FTVkl0Umw5Z1FBdkFIU2FiUkRveHluZ3hPeG9QZ0VaRHJ1dA?oc=5",
+          "source": "WTXL ABC 27 Tallahassee News",
+          "when": "Fri 9:08 PM",
+          "ts": 1798855716.0
+        },
+        {
+          "title": "A puppy with a purpose: How a Tallahassee hospital program is comforting young patients",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlBoQV80SVJIX2tpV1MzSXp6cmFZZGNiQ29MSlUtV0F1OWh2RnF6RTYzQzM0dm8yc2V3V1VveFJoYkRhNkhCLVV4STAydXF1U0VUbllRMERrVWJjWjVQLUdtUnB5NWxiUE1RNWtBWUNTMmpIQ1FjUzE1amVHS3k4dHZMZjlmd01vMENrcGZOUk1BSmUzUlhvLUNQalpSaU5mOGhVLVlhclNnNkxDbWkwcGJuTVNGQ1VaeGFfbzdUbXNsX0ZoSEJoYWtDdGdUcXNMQ1E?oc=5",
+          "source": "WTXL ABC 27 Tallahassee News",
+          "when": "Fri 8:59 PM",
+          "ts": 1798855172.0
+        },
+        {
           "title": "Road closures across Tallahassee for Byron Donalds\u2019 inauguration: Here\u2019s what to expect",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUJyM3pRZU9hNVhZUk5HUnVkTEtjVGVfYnBGMUZuNUJmSnlRTUFuQ3ctcVVza29YUjQ1akdGMjdsYXM0dmdhVU9HRmdNMXppOUl6aFJwWGgzUWZNLUlNeXVIX0tlR1ZZS1FTNWpSakZVRmxsQ3ZndEowM3RVLUoybEt2UkpYcGY2dGhYZGZCTWNqSElzdmkxeE5OWXRheWtnTzNWbGIxenNUS3h3ZWfSAcIBQVVfeXFMTkd5SDA4aHR4Q0lNMDR5Wm5ZTlRBdF9iVUlLbWhqdzZwX3BQYUZ3QVVOYUppUXRTajMwQ2VXb3RYZ080cU9ZeEwzdjFkT29zRHhfZEgxUG5RX0FlR0x1VUkwN0kwTE4zMWNmN255RGJzSUNCcFBTMVNmVjA0cmpUSE1CZmJnSlFfdHhKU2RFXzVQd0ZIdU1nRlZYVmFwd0xSRXFxbmNFUEJfQkdWR0hiSjlhLUEzNDFOUjBxMGRMZGEwamc?oc=5",
           "source": "WCTV",
@@ -55,32 +69,18 @@
           "ts": 1798839660.0
         },
         {
-          "title": "Tallahassee neighbors push city to prioritize environment, tree protections as development grows",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNW5wcUVNa2pUZk42OGtNbzVmLXlONDVvQUZ2dUNEYlRJaU9meUdTSmZVUVZuMTFON3VKQUI2VWJZOWR1N0RPYXZWdktEYmJ0TU52M0NBMV96Rlllc1lwS0ZkZTlIMXV6V2lqN1BrWUZWTURZV2tfLXh1YTBuMzNoQmF0dkJrRG9hejNzZFFIU0FlaGdzdFkxNVYyYWlHM2QyY3JuVnhPQ2xJNjRoa1VydmllazFaZTJIYXZOaGV1ejJCX2RfQTZUY0tic2dnLWtRS3N5Zw?oc=5",
-          "source": "WTXL ABC 27 Tallahassee News",
-          "when": "Thu 5:20 PM",
-          "ts": 1798755604.0
-        },
-        {
-          "title": "New Sephora location coming to northeast Tallahassee. Here's where",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU5YRmNPV0FSRUg4TC1saEppUmRxMUhBTHk5czU0YnBydGxNUnhZYzhHVkQwcjhTY1pIeWlHRlFXNEFrVWJaR3RaYmpacGxGUkNEcUxSaFBoWl9OY2k3R1lCWUVIbWVOaHhtblp3TllXQVhUcnMzSld1LUs2NFVsQkF4T1dPemY5WTdGWG51MXBXeXB6a2tkdWx2R3prMkFZZWhkdEhRN1pYZWdMQmlsRDR5ejc0YmMxS0x3dmZIRkEzUktw?oc=5",
+          "title": "Tallahassee streets are closing for inauguration. Here's where",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnB0MTJGck1wN0pCekFkQ01ReTRhMzAwRVJqX0I3R3BEN0ZnVlgwdjlCWks4YThHdHlYYTBER1RQYkRqaWRpQ1AxUVZaOU5aeWVrNWVLUW9ZX0xZMGNkOFBPMnRSQkVkOUhDdTRoOHp2WUdIUXhIUzNVV3V4a0kwNFQ5d09fMGZkSlV2R3poSEMtWGFfRkd3OENYRnNvU0ZBcUNxQUUtSGlyRzNoZWlvQWFBZWVoU2FiYk12ZV9kSG1aQQ?oc=5",
           "source": "Tallahassee Democrat",
-          "when": "Fri 5:05 AM",
-          "ts": 1798797900.0
+          "when": "Fri 2:44 PM",
+          "ts": 1798832640.0
         },
         {
-          "title": "Tallahassee Commission to Consider New Committees, City Attorney Replacement at Special Meeting",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGhJSHhoVXB2Z1BZSFpxVXNSeEk2a2xGSFBsOWpkbS1EM2FvRExYLTBGTUNYWTV6RVFEaWRmVXNXQkxweVRHZG1hamtscnEwNWlSb3pFWE5qTDhlaDVBeEM3RGszU0NKMHA1bWdjOVNjckNVVVp4WGhEOVFPeFUxbk0xQTY3TlJlWGRzNEpmY1lELTJ4a0lwcDBxZXg2SzhvNjN6c3dVTnFZNVlLdVpmVlJMcXdiU3JHSWpNNm1DNHU4aGp3VnppbWhydmZfd3hXU2g0?oc=5",
-          "source": "Tallahassee Reports",
-          "when": "Fri 4:41 PM",
-          "ts": 1798839693.0
-        },
-        {
-          "title": "FAMU, FSU stakeholders make up Byron Donalds' transition picks",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1lfbVhVVDJCMWVtSjhNcXBITk4xZlhXOU5UWkhQNmFUX1hVY1JMVlF1b2FkbWJNelVVQUliUk1GYVB1TW1UNXB3YkkwZk1tZzN4SmxsY2t4YmFldjR4U3g1QkQyTVJmUHR3ZFYySjVNRDFCdzB6MDRETmJpQnM5dnV0dXVHTzNlZE02UlJtbnN3aERiYVBVWkJsS1RhWHY4cHhwZlk1bXpvRjV0WlNIcElibDdlMTRZYWYxN0RQYkhuRUQ3TW85QnB5VHpmUQ?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Fri 5:04 AM",
-          "ts": 1798797840.0
+          "title": "Immigrant rights advocates plan to protest Byron Donalds' inauguration after his warnings to Tallahassee",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSndueWlUbG9DY0pCckR3Z2piVXRXbWN6QmZ3Z0V0YmpSWi1RaEJMLXhrcFVFNnJMVUxiaC1RVjNDQ3pmN0hzY3pfWUFYanl2TElPQ3AzdGRteDJTcnAzY2doNnRzRUswcS1faUpMOVVESUhpdEhldFF1SUUzWEljbFVORWVyVjdRcERoYnV4WVFTZw?oc=5",
+          "source": "Yahoo",
+          "when": "Fri 5:48 PM",
+          "ts": 1798843703.0
         }
       ]
     },
@@ -219,32 +219,32 @@
           "ts": 1798837658.0
         },
         {
-          "title": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGRIbWNaMDhPQTBYSmZmNlZFcmpvMElvZDFQR0Fic0M5RlNiUktJVGNMdlMwUHIwcmhlb1hWVVFISl9rTVVJd0x1dHdkZTJvYjFEbkRyYllyY0NXQlVoM0d5SU1BVUt1emVvZE14UThlS3dyc2FXeVlSa2k4SXNDYTZDM3piblJCVEF3aE8tdWR1NW9lS3lIejJ5OA?oc=5",
-          "source": "Carolina Panthers",
-          "when": "Thu 6:47 PM",
-          "ts": 1798760853.0
-        },
-        {
-          "title": "Ikem Ekwonu Faces a Difficult Return at Left Guard",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0cwcE8xdS03cFZFWEJUSWI4RVgyME1SNDJ6MG03QmpsaU55dTVCTU5vSTUxOHpmWFZjdmZRd2N0bGdFTnE2MXFucEJuU1lwY3RfSHBMd0QydVBDWVl6SGh3YzVDUXAwcl9zLWdYQXI3c2RyQ3hRRW9UdmVENzF5RU5hZm16UExoUXQ5bVIyclhXZjg?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Fri 8:49 PM",
-          "ts": 1798854540.0
-        },
-        {
-          "title": "Behind Enemy Lines: Can the Seahawks lock up a playoff spot vs. Panthers?",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUm13NUZRN2s5TVVUQ3R4RTF4S2Zad3V0dGRWc1FaZDdTQ1N5SGJUZ3pTUlFJN21IZDJFZjVjM05KbFR5dlN4QzhadmVOY3Y1ZTNsanFkUTQ4ZTVsMjFITkNSNldYNDhka2FDTTQ2cDh1Ni1GOTkwTUZJa1dSdEdiMWRuOHNDT3pBMnBjRThrenBYR3dRWGYwdl9reGpsVzU0NzVZN2ZkY0RyTVZOMmQ4dy1pdWNDcGE2WVdBRjJ5WEdVdw?oc=5",
-          "source": "Field Gulls",
-          "when": "Fri 11:00 AM",
-          "ts": 1798819200.0
-        },
-        {
           "title": "Panthers 52-35 Saints (Dec 13, 2026) Final Score",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wRHNBRkFxb0RTeFN0TVZIbDdlRFh6SWhxYmphYktHanVQS181MlZSSjJQQmdDMkpfeFNRQ0NEOFNIcGNNbzJacDI4bTNMRFRtTHNqbzhWRG5wNXNITUVEMTBxV0syaDBQVEh5SVdseUNKZw?oc=5",
           "source": "ESPN",
           "when": "Thu 9:07 PM",
           "ts": 1778807261.0
+        },
+        {
+          "title": "Former Panther Brentson Buckner takes job as assistant coach at Clemson. What we know",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQdEJodnI2ZGRRUmZveXFJemNuOFhpOFpKYzZTZjB2dmRxY1pxbU10cW9EU3ZJZVNpbjZ1bC1xaDI5R3NuYzloaWpOSFM1MWhzZnlLUEVtcC1hdmNqYW5lbVJ5VU5TNkxUSjBfSnFxMVhMNm40TWc3RVl30gF6QVVfeXFMTlZaZGtLajVUamlmUTZTb215Q25PXzRyUWVsekVsYVhJaU1xaHk5TjZjZHNDY2JDMVNsbjNkd2pvdG5COTZQQ3lWTTIxd0p6VDlqNnR3QTNtTHc5U2R3OVZTODM2RHVCcnpMTTlNTWVfSzIxeUJvRWtlVGc?oc=5",
+          "source": "Charlotte Observer",
+          "when": "Fri 8:18 PM",
+          "ts": 1798852680.0
+        },
+        {
+          "title": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzhuMEhPdV9lVVkzVWxIZE10QUw5QXgxMmo3NFV3NVpNamhndG9jWjhJNkZweDBkRjNibnc5b296WThUZVVhbWFxYVV2Y1JzQ0plMmUyM0g4MV9CT1RLS0JVaUtZY1Q3alRlYXlTX1BPa2tMUERVV214ZkJWclZ5aWNpU2hLRk41ZzJvQzhJanJ0MzRHUzFrOGVSTkZoN3FIdWNGY1p4SHRJVUV1dVpXMW5MVXR3R3U4SVlqbWlsUTUtMTBsNXpUVzBUSldsd2UzZW9vTE1WLTk?oc=5",
+          "source": "Behind the Steel Curtain",
+          "when": "Fri 12:00 PM",
+          "ts": 1798822800.0
+        },
+        {
+          "title": "No Panthers named to NFL's Pro Bowl roster despite career years from Young, Hubbard",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa05DdFRlZ05LX3gxTUkycDRhUF9KaHczWi1WR0VrQ1NXSjRhOHAyWDdlakkzSkVWMlRNcEpKNGZjQnB4OFNFMVBrallnYkxFZzNRbTdwR2h3Vjc5VTZMZGJBNGlQOHhiWUtPQ1dZZGR0SWtZY1pUN3NvZDdCellvbkwzSmkxWU1MY1FFYmU1SEc3N3hNcm9ub3h4NVNQRDNV?oc=5",
+          "source": "WRAL",
+          "when": "Wed 11:10 PM",
+          "ts": 1798690228.0
         }
       ]
     },
@@ -274,18 +274,18 @@
           "ts": 1798855500.0
         },
         {
-          "title": "3 Matchups the Cavaliers Must Win to Get Revenge Against the Hornets",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGFIWFJ6S1I4Mm9zT1hSTE04Yl8yUG5wblNCZnZiZlJXeFlja0l0TXVjV3JXSTQ5cXdacnAxRUljSXZIc3g2QkNsc0owOVNzd1E4d0pmZ0FndFlMR0stMzdfZlM4YVJtN0dRS2NQTFhpYnZHbFBoMTB6RHgyZWJQUzgzY3pFSml3cHc?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Fri 4:48 PM",
-          "ts": 1798840100.0
-        },
-        {
           "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
           "source": "Al Jazeera",
           "when": "Fri 8:22 AM",
           "ts": 1798809734.0
+        },
+        {
+          "title": "San Antonio Spurs vs Charlotte Hornets Dec 31, 2026 Box Scores",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UYU9PeFZKRHNjSFE5RHVSWW5XdElhLVB6TE5IN1VlVWZOeXdwQi1Xd0pCRzdUdzZId2tkZE9fSU1SS2h4dEZSSnYyZjFDS0hJVkNUT3lhenl6amR1Yndva3l5OWUxTk0?oc=5",
+          "source": "NBA.com",
+          "when": "Thu 7:48 AM",
+          "ts": 1798721302.0
         }
       ]
     },
@@ -297,22 +297,7 @@
         {
           "symbol": "USO",
           "title": "United States Oil Fund",
-          "watchlist_count": 75894
-        },
-        {
-          "symbol": "MELANIA.X",
-          "title": "Official Melania Meme",
-          "watchlist_count": 3749
-        },
-        {
-          "symbol": "ZEC.X",
-          "title": "Zcash",
-          "watchlist_count": 13650
-        },
-        {
-          "symbol": "GLW",
-          "title": "Corning, Inc.",
-          "watchlist_count": 16643
+          "watchlist_count": 75897
         },
         {
           "symbol": "SPY",
@@ -320,19 +305,14 @@
           "watchlist_count": 642556
         },
         {
-          "symbol": "XLE",
-          "title": "Energy Select Sector SPDR Fund",
-          "watchlist_count": 24967
+          "symbol": "MELANIA.X",
+          "title": "Official Melania Meme",
+          "watchlist_count": 3751
         },
         {
-          "symbol": "PLTR",
-          "title": "Palantir Technologies Inc",
-          "watchlist_count": 326690
-        },
-        {
-          "symbol": "KWEB",
-          "title": "KraneShares CSI China Internet ETF",
-          "watchlist_count": 9017
+          "symbol": "SPCX",
+          "title": "SpaceX",
+          "watchlist_count": 118920
         },
         {
           "symbol": "QQQ",
@@ -340,19 +320,39 @@
           "watchlist_count": 285807
         },
         {
+          "symbol": "JEPQ",
+          "title": "JPMorgan Nasdaq Equity Premium Income ETF",
+          "watchlist_count": 9934
+        },
+        {
           "symbol": "RDW",
           "title": "Redwire Corp",
-          "watchlist_count": 24148
+          "watchlist_count": 24149
         },
         {
-          "symbol": "GDXU",
-          "title": "Bank of Montreal - MicroSectors Gold Miners 3X Leveraged ETN",
-          "watchlist_count": 2409
+          "symbol": "NNE",
+          "title": "Nano Nuclear Energy Inc.",
+          "watchlist_count": 12929
         },
         {
-          "symbol": "VG",
-          "title": "Venture Global Inc",
-          "watchlist_count": 4860
+          "symbol": "BIDU",
+          "title": "Baidu Inc - ADR",
+          "watchlist_count": 66598
+        },
+        {
+          "symbol": "PLTR",
+          "title": "Palantir Technologies Inc",
+          "watchlist_count": 326690
+        },
+        {
+          "symbol": "ETH",
+          "title": "Grayscale Ethereum Mini Trust",
+          "watchlist_count": 3050
+        },
+        {
+          "symbol": "SOXS",
+          "title": "Direxion Daily Semiconductor Bear 3X ETF",
+          "watchlist_count": 19994
         }
       ]
     },
@@ -389,11 +389,11 @@
           "ts": 1798866002.0
         },
         {
-          "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1N0NzFwNTR4WlN5MnctMTk3SnROM29EczJ2bWNhbWhaWWt0ZzhjcXh6MW52YTF4SVdpRDJUQUNuVWl1V0szUUluTzVFaHJYQlZWRFhUV19rTmRwNmxsd082eEE2blZIdkZ1Q2lFVkZhRFVkLTNLb2c1QXNFRFEwci1NdUZRLTh6cm12VW1TZ1BhazNfV2tKenhjR1BWZ0JO?oc=5",
+          "title": "BeOne Medicines (ONC) Stock Could Be Above Fair Value On Earnings",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0xQbExRTzJnWEYtV2gtcGlHYVZOR2E0bjV6Z25VRzVsbTM5R081OFE3R3ZKWUs5VWIzWGFVODh3VWRlTE9nVW1sYkRPYTloczFuLVNMajVWNk96bVJ5Zld6cWliY3N2TkdCbE5FeWVCcXdZd1lsVi1IV2Jrd2k1UENHNThabkNhem4xeXdTWXpYSWZGSC1kR2dLSWQ?oc=5",
           "source": "Yahoo Finance",
-          "when": "Fri 11:32 PM",
-          "ts": 1798864320.0
+          "when": "Fri 11:23 PM",
+          "ts": 1798863836.0
         }
       ]
     },
@@ -402,12 +402,12 @@
       "type": "merged",
       "items": [
         {
-          "title": "China's AI and robotics boom faces profitability and adoption challenges",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnppX2VuZ0tCcjNLY1cyNFlpQlVxWjNEaVplNlpueEt2U1czLVdrMTZCcFNiWV9RU0Jfck81R2hwQkxoTUxwYjd1ajRFVGF6WUJqdXZ5RHNQV29VTGpHbUE3bldFWGZkZGFadkFOQzhCOEhSOW5uak1aVFBmMVVrZGp5N3JfYXFu0gGcAUFVX3lxTE50cFVEUXI4UXN2RUdub3loQkVMWm9DSjU3TWJ3TnpiekVVU3ZiZHhhNU5VWUlTZm0yYXJIOGlHUTBRRDY0Z0Z2OF9PMHBHQWVYZUwxVEpITUxwT01ZZG84OWVrM0diNS1TTFhnQjhnYzJHSFFaV0MzTWFaT04zTHN5aGdMbWVoaTBZLU5nS0hQMzBJbnlGdzM4WnJReQ?oc=5",
-          "source": "Chosunbiz",
-          "when": "Fri 4:00 PM",
-          "ts": 1798837200.0,
-          "label": "DeepSeek Flash"
+          "title": "OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data: 'We Thought About...'",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFY4WGFwTExBSmRKaDZmZncxMTgycUp3VGV4WVJYNzZzNGFSYVhIWEN2aXFDQzdsNHpyOE9vcjJlQ2c5dWtaRk01dWtfVkxxeGxmUmZlZ3Z4TGlYMEQzYzlsS2x5cEF0Mm9wdGgtR0pyUjR3enZWU29oZDlpdWxtTjA1SFdFUGEtRWt1OFFfX1Vqdw?oc=5",
+          "source": "Yahoo Tech",
+          "when": "Fri 11:30 PM",
+          "ts": 1798864200.0,
+          "label": "OpenAI"
         },
         {
           "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
@@ -416,14 +416,6 @@
           "when": "Fri 1:07 PM",
           "ts": 1798826861.0,
           "label": "DeepSeek Flash"
-        },
-        {
-          "title": "Grok 5 tops an AI research test, but its rules ban building rivals",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc25NZ1hGSlpVSjJ3TXRzQ19maDdMYmRRbkZZcllFenkwOFNuQkp1SnVGRVhCZGl5VmQzRlFOSk9ZVUd6Q0c0YUd5LWFubzNubWJNczRhV0ZxcVY4Mk92Z1JVd2N5aTdsUTE0TkdSZnYxZDZRYTc0R1hFTkRDTmw3M1hsek0yUQ?oc=5",
-          "source": "The Next Web",
-          "when": "Fri 12:10 PM",
-          "ts": 1798823433.0,
-          "label": "Grok"
         },
         {
           "title": "Meta Muse Charm Is $299, but OpenAI, Apple Lack Prices",
@@ -440,6 +432,14 @@
           "when": "Fri 6:36 AM",
           "ts": 1798803405.0,
           "label": "Claude"
+        },
+        {
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+          "source": "CNBC",
+          "when": "Fri 6:00 AM",
+          "ts": 1798801201.0,
+          "label": "OpenAI"
         }
       ]
     }
@@ -448,22 +448,7 @@
     {
       "symbol": "USO",
       "title": "United States Oil Fund",
-      "watchlist_count": 75894
-    },
-    {
-      "symbol": "MELANIA.X",
-      "title": "Official Melania Meme",
-      "watchlist_count": 3749
-    },
-    {
-      "symbol": "ZEC.X",
-      "title": "Zcash",
-      "watchlist_count": 13650
-    },
-    {
-      "symbol": "GLW",
-      "title": "Corning, Inc.",
-      "watchlist_count": 16643
+      "watchlist_count": 75897
     },
     {
       "symbol": "SPY",
@@ -471,19 +456,14 @@
       "watchlist_count": 642556
     },
     {
-      "symbol": "XLE",
-      "title": "Energy Select Sector SPDR Fund",
-      "watchlist_count": 24967
+      "symbol": "MELANIA.X",
+      "title": "Official Melania Meme",
+      "watchlist_count": 3751
     },
     {
-      "symbol": "PLTR",
-      "title": "Palantir Technologies Inc",
-      "watchlist_count": 326690
-    },
-    {
-      "symbol": "KWEB",
-      "title": "KraneShares CSI China Internet ETF",
-      "watchlist_count": 9017
+      "symbol": "SPCX",
+      "title": "SpaceX",
+      "watchlist_count": 118920
     },
     {
       "symbol": "QQQ",
@@ -491,19 +471,39 @@
       "watchlist_count": 285807
     },
     {
+      "symbol": "JEPQ",
+      "title": "JPMorgan Nasdaq Equity Premium Income ETF",
+      "watchlist_count": 9934
+    },
+    {
       "symbol": "RDW",
       "title": "Redwire Corp",
-      "watchlist_count": 24148
+      "watchlist_count": 24149
     },
     {
-      "symbol": "GDXU",
-      "title": "Bank of Montreal - MicroSectors Gold Miners 3X Leveraged ETN",
-      "watchlist_count": 2409
+      "symbol": "NNE",
+      "title": "Nano Nuclear Energy Inc.",
+      "watchlist_count": 12929
     },
     {
-      "symbol": "VG",
-      "title": "Venture Global Inc",
-      "watchlist_count": 4860
+      "symbol": "BIDU",
+      "title": "Baidu Inc - ADR",
+      "watchlist_count": 66598
+    },
+    {
+      "symbol": "PLTR",
+      "title": "Palantir Technologies Inc",
+      "watchlist_count": 326690
+    },
+    {
+      "symbol": "ETH",
+      "title": "Grayscale Ethereum Mini Trust",
+      "watchlist_count": 3050
+    },
+    {
+      "symbol": "SOXS",
+      "title": "Direxion Daily Semiconductor Bear 3X ETF",
+      "watchlist_count": 19994
     }
   ],
   "stocktwits_status": "ok",
