@@ -1,6 +1,6 @@
 {
-  "generated": "Saturday, January 2, 2027 \u00b7 6:38 AM ET",
-  "ticker": "US HEADLINES: Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel  \u2022  TALLAHASSEE LOCAL NEWS: Tallahassee's first baby of 2027 born in same hospital room as her mother  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Biggest storylines for Panthers vs. Seahawks in Week 17  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $CVX $API3.X $CIBR $ADA.X $CRVS $FCX $COHR  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: AI Companies Face Backlash Over Mishandling of User Data",
+  "generated": "Saturday, January 2, 2027 \u00b7 7:12 AM ET",
+  "ticker": "US HEADLINES: Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel  \u2022  TALLAHASSEE LOCAL NEWS: Tallahassee's first baby of 2027 born in same hospital room as her mother  \u2022  FSU FOOTBALL: FSU\u2019s Glenn Schumann Helps Georgia Shut Down BYU in CFP Win  \u2022  FSU MEN'S BASKETBALL: Florida State men\u2019s basketball battered but surviving as calendar turns to 2027  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Biggest storylines for Panthers vs. Seahawks in Week 17  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $CVX $XLE $TTWO $XOM $ADA.X $CIBR $GBPUSD  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: AI Companies Face Backlash Over Mishandling of User Data",
   "desks": [
     {
       "name": "US Headlines",
@@ -14,11 +14,11 @@
           "ts": 1798887794.0
         },
         {
-          "title": "New US-Israeli attacks target Iran\u2019s top leaders and suspected chemical weapons sites: Live updates",
+          "title": "Iran retaliates across Middle East after US and Israel reignite war",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
           "source": "CNN",
-          "when": "Sat 5:31 AM",
-          "ts": 1798885870.0
+          "when": "Sat 7:00 AM",
+          "ts": 1798891200.0
         },
         {
           "title": "U.S. intelligence officials declassify details about Cuba drone program",
@@ -89,6 +89,13 @@
       "type": "rss",
       "items": [
         {
+          "title": "FSU\u2019s Glenn Schumann Helps Georgia Shut Down BYU in CFP Win",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUN3M1l3Tk4zQUdoWlgzd0h2ODU5UVhpaElUaDJzOEdscXlTY2hnZlF1Ylc5UUlmVFdFLThiLVZHaEhIUWxGb2ZoYUZnWVkteFp6aldYV1NqWEhKcnRRRFZBbk1razY0NjB0dDVyNzBZMUpwQnA2cEF5NWZmSnNJSUUwWlNVU3JpNFZyMlNuZl9HYVRMYkJtS3ZBcnRIdEgtaTFYTWJSRjk1eTJmbGY3WENpR1FWSHdZSk9Pa0RhME5jZ2dmZzNkaWh0dEt0b1M4OFE?oc=5",
+          "source": "Sports Illustrated",
+          "when": "Sat 7:00 AM",
+          "ts": 1798891203.0
+        },
+        {
           "title": "Noles News: FSU gaining momentum with multiple elite 2028 recruits",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOEp2ajhocnI4bUpaVHZEd2JEajZaM2x0U0NYcEFkZ21jYlBoeDlpTDc1QWlxa3Q5V3hXdTJSU1ZVWXhSeVFXYVJjV0ZKeHR4ZnpKNnZJWTNENGdmRmJBVWVDZWVuUDB3NTFpSGtuRGVVNnk2bVBaTHR5aGtqYVhUNTk3TThkN19mOS03TUVSb3dsTVh1Uy1zMVlGck1LSlY5UFhhWUxXMXgyX05oRFFNb3dCZFdJNHQwN1djeWhWU2VUZEhnSDJ5b0xTT09Ia1VyaVFscnRjNENyOXF5dWo4aTNIdVNvTGhHckRBOXc5NA?oc=5",
           "source": "Tomahawk Nation",
@@ -115,13 +122,6 @@
           "source": "On3",
           "when": "Fri 2:20 PM",
           "ts": 1798831233.0
-        },
-        {
-          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY202dUNYLUdLbUd0QmJ5NlY2VzFuTnExaXFPaEdVQ1FVUmQzZWFQT3ktQ2M5aHBXTm0xSXhCV0xQODRBX1lveFhtZk1aX1BHQ3JvSWNsQXJkTk0yN0lWVWliMzF2Z2swRUhKdVZ3bGNrM3RCejBmSFdNUlVZS1kxRTB5MXRRdnc?oc=5",
-          "source": "ESPN",
-          "when": "Wed 2:07 PM",
-          "ts": 1769022445.0
         }
       ]
     },
@@ -130,11 +130,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "Syracuse basketball got an early ACC reality check against Florida State | Axe",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnhadVpJUmxJSUdoTGFtbDVsWTBfN0FuOGx4bkJYUHR6WTl6WXFGdjc4N2NOcjFaR3pHeU0wZWwxNUg4TG1XU3pabDBmcDV0NFQ2aDJoTzFUMDI4dWFiWHktYnBJbHc1VTNubmxXU3lFck0zWlZ0bXJGdE56RE5aMko4WWJ2SV9WYjlCYzNIOHFCQnAwN21oTmd1Mk5LSHdiZ1VORWlGenMxMEIwUlJuT3kweWxKNjI4UnVaMW9BNTRxLVM1OW5CQlJ1Yw?oc=5",
-          "source": "Syracuse.com",
-          "when": "Wed 6:00 AM",
-          "ts": 1798628400.0
+          "title": "Florida State men\u2019s basketball battered but surviving as calendar turns to 2027",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalFyVEkzR0s0UER4NE5DU3FqUEhpbWdLVGNnYXNyblozV0NxX05wRWRMVjdWRGNIZzM1dmFoaUJfdjZKUGo5RVFzMnQzRzFlTFJ5ekdjRG92dXJDeFBLNGZiZDR6V3B1OHJxeVpIWWhyNmp6UFhxNTBYUDctNjE0SmhVZS1hVi1WNkhKbFlhTkFNajB6M1ktMmhFZDVNbVhlakdYcjZzN01RRkd3dE1j?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Sat 7:00 AM",
+          "ts": 1798891200.0
         },
         {
           "title": "Syracuse men\u2019s basketball: game thread vs Florida State",
@@ -151,18 +151,18 @@
           "ts": 1798570800.0
         },
         {
+          "title": "Syracuse basketball got an early ACC reality check against Florida State | Axe",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnhadVpJUmxJSUdoTGFtbDVsWTBfN0FuOGx4bkJYUHR6WTl6WXFGdjc4N2NOcjFaR3pHeU0wZWwxNUg4TG1XU3pabDBmcDV0NFQ2aDJoTzFUMDI4dWFiWHktYnBJbHc1VTNubmxXU3lFck0zWlZ0bXJGdE56RE5aMko4WWJ2SV9WYjlCYzNIOHFCQnAwN21oTmd1Mk5LSHdiZ1VORWlGenMxMEIwUlJuT3kweWxKNjI4UnVaMW9BNTRxLVM1OW5CQlJ1Yw?oc=5",
+          "source": "Syracuse.com",
+          "when": "Wed 6:00 AM",
+          "ts": 1798628400.0
+        },
+        {
           "title": "Kam Taylor scores 30 to lead short-handed Seminoles past Syracuse, 67-53",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNFNkMkRqUWhPYlRmNk9Sel82RkJ3dGpxSnN4WFM1eDd4ODdOeXBLcDNBUXdLdTlWNEN0Q2tPdVR6dUNFTEhaTnFLMVIySDhaZnBXbllnYjlXSGdEQVU4UDlfQ0gzOFpEMjI0cTlwUEZZa1pKUmJGcXB1ZGNhUUFEQm9uNmRjM0loNkllVVhHWlk2ODdyZEMzVGNxeHFxUUthUTA5UzVYNENfMlIxVVRPTFZZeXJVeURlZnlGeGNEdWs1NGowWVE?oc=5",
           "source": "On3",
           "when": "Tue 11:58 PM",
           "ts": 1798606716.0
-        },
-        {
-          "title": "Syracuse falls at Florida State in ACC opener",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazZoWklwMjZYRDktbjk5Wmk0OXVwVDNaeXNyV2pFZ0xxbm5MdnJUZVhscTM5clRrNVFUVTd2ZGV5VDhidDBYLXp2WlB1aVBDSXNxMkFZVDhjaXNUQUkzVFppdlVYTTFUUExkbkJwVVNhNTdHNHZITXptSko2d3hRWm9HZktMbVk4YWtvWUNFbUtMWDN6?oc=5",
-          "source": "247Sports",
-          "when": "Tue 8:01 PM",
-          "ts": 1798592460.0
         }
       ]
     },
@@ -219,6 +219,13 @@
           "ts": 1798887845.0
         },
         {
+          "title": "Fantasy Projections for Bryce Young, Jalen Coker, More in Championship Week",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUk2RFgya0tJYVpTRjFKbVFuT0x2QndydkxNRVp6VDl6WUswU0w1SFZOTFdWTkhjNTI1MFVCZDFhM205bUNSOHN1YkxTNWVncDY5ZktFbVNEdUN2aE9kYzlIU1loa1g2aFlqSWo3Q0xuLWxzcjhHUzZHVEpZTjh6YWlWNmtqTngtbUdvOTE0RWwwQVVHemYtTzA0RzRHeUkwVnAzNnNHcmxTN011TVJj?oc=5",
+          "source": "Sports Illustrated",
+          "when": "Sat 7:00 AM",
+          "ts": 1798891201.0
+        },
+        {
           "title": "Panthers Veteran Robert Hunt Is Heating Up at the Perfect Time for Carolina",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHNGRjktclQtU1Qtcy05SUtqei1vZTBlR21QQWlDUnpIUG95d0ZMckM0SVA4MkdFNXFzQWVKSGFRc2ZKY293RTczWERZV3NkMzNEbDJwRC1NQTZWV3VhWUdxaWNpX1owdjdUUlkxMHVDY3dqaWdQaVpsNTlrQTNkYTFYbzFTaXZ5UGVYcE5UWkdhaDdWSFNwdjFVUzRpM3c?oc=5",
           "source": "Sports Illustrated",
@@ -233,18 +240,11 @@
           "ts": 1778805287.0
         },
         {
-          "title": "Bryce Young has perfect response to Panthers being snubbed from 2027 Pro Bowl roster",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzVxRTFHMi1ZN1JtdXlZbEk5UnhXR0YwOGhCbWU0MnVKYXhKUDZtMmVkSTBRM04xN1VlLTduanNxdW5HRXdWRnNGV1Y1dWhUWXRja1Eyek5pcUp3dVd3RndIaE1NUVFYbGYxTk15Z2ZVUVRBRkhPcjdXX29IVGhVRF85ZkVQdmdOMzQ5cEc1ZVlCVDdZUmNYdm5NUjZUejlQTTlLbzJjUVpsRURqYUVVR0ltTjVoVVRkY1pGa0lxVGxLWU1GNW1SUnNlUTU?oc=5",
-          "source": "Panthers Wire",
-          "when": "Fri 7:03 AM",
-          "ts": 1798804980.0
-        },
-        {
-          "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjBBOTVHcHV6SWQxNV9xOWlkd1FUd2J1NWxpYmhDN0NCeWVJeFlwNXhiMkZRRUVUUHMtanIya1loS2FCR1diaHl6YkZLTV93MU5VZl9xT3ZMeHFadHI3UV9kNDd5aWF6ZDJyWHZlSldsaGF6eVFJMm8yRXduazdQY3lHWjBtS0dOZG1xZnc0dlFqSUE?oc=5",
-          "source": "ESPN",
-          "when": "Thu 5:26 PM",
-          "ts": 1798755960.0
+          "title": "Princely Umanmielen's draft-day declaration is aging beautifully for the Panthers",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON19KazBZLWVMM1FkNl9IR05OejRrMHFMTFJFM0F6YXRQQW45MXh2TW5JMnZEVnpXRzFLUWNyVUdFMHFjZi1XU3paSEVleFBiQVFjc0E5TmFRd3E0NDlEUHdiZlFXbU4xM3VTSEtEQjhxcUJMT2VBTm1nbG04Q2JqWkdOZGRJUXRCbzVKaTRsT0NZSzJ0ZDJzZEM4VVBwc2M?oc=5",
+          "source": "Cat Crave",
+          "when": "Fri 8:27 AM",
+          "ts": 1798810074.0
         }
       ]
     },
@@ -260,6 +260,13 @@
           "ts": 1798731854.0
         },
         {
+          "title": "Cleveland Cavaliers vs Charlotte Hornets Prediction, Pick, NBA Odds -- Saturday, January 2",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcmdhWkRob2NvVGc2UTFpYnFWUWs5QVgzUWZsMDQ2RWo4akFlTE1mTTg3dTFPaU5LeU9zLVVBMS05QTVwbHFQa0Q2VnRHSmd2NDNBNTVVZ0N5X29hbnItbGo5WXVjZlFValRXLXBUWFN0d3hmNG9ybEpLMkh3TGVrd3BUY2JWc2tVTmY2VW5Ma0hKZ1VHcFc5bGRzNU83WF85bDNiR0N3OVEtdmprS1hJQ1dtYVB3QWFFMHY3RmRsSQ?oc=5",
+          "source": "Action Network",
+          "when": "Sat 7:03 AM",
+          "ts": 1798891380.0
+        },
+        {
           "title": "What the Charlotte Hornets' Loss to the Spurs Revealed Beyond the Box Score",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUZxWFdVd1BhLWhoV2hiWDBCYWdOQ1RKcXhhYUlxUXo0MjRUN0ZrOFNFV2F0X3NERExaTVM0UVF6VzV1ZjgtU1QzcXdRdGh1cjZ4VkdDd0ktUWhMS3V3aGFCejU2WW1UUk5EU21xdWJodjJGNy1DTDkzSExGc1hUTW9LYm9KRkJUd3RudXF0aXdNTmJyZXlUNnB4ay1YdnNPbm5kQTJPbGphcUFRZ1hZ?oc=5",
           "source": "Sports Illustrated",
@@ -267,25 +274,18 @@
           "ts": 1798837544.0
         },
         {
+          "title": "Cavaliers vs Hornets Prediction 1/2/2027 NBA Picks Today",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGN1NFZvd0RuVDBnRE0zaVJ5YmJ3MVFBLUNKaEg3bUdJUnVBZ2d5SUFpdlVFbGlqOVNXRUI5S2VybXVFdnBuY08teGdfR29uS2d1cEZONm5Wei1YNnZIMWhjNXhnUGZ6ekRXWEdtNVZsZDR4aUx5aTNON09CZF9NVWNRWkdYTlFZaXlQci1aYUl3aWPSAZgBQVVfeXFMUHRsSVFMNHBjWmg1VjVKUTRzc1JpU1k2Nmp4RFJDNjkzTEgweUREdjJNZVhhNkFvaWlIcWNyREpkR3h0NnJ0OEI1bnhCeXVWQklOSEE2X2FhQVNvNW9UcEJ5TkhrZG8zd29DZnVZamJVMk5XOHo2WWNoajZvQzFZRVl2dFJPU0hjUjBfa0ZrYTlfenk1N0JycXk?oc=5",
+          "source": "PickDawgz",
+          "when": "Sat 2:25 AM",
+          "ts": 1798874730.0
+        },
+        {
           "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
           "source": "Al Jazeera",
           "when": "Fri 8:22 AM",
           "ts": 1798809734.0
-        },
-        {
-          "title": "San Antonio Spurs vs Charlotte Hornets Dec 31, 2026 Box Scores",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UYU9PeFZKRHNjSFE5RHVSWW5XdElhLVB6TE5IN1VlVWZOeXdwQi1Xd0pCRzdUdzZId2tkZE9fSU1SS2h4dEZSSnYyZjFDS0hJVkNUT3lhenl6amR1Yndva3l5OWUxTk0?oc=5",
-          "source": "NBA.com",
-          "when": "Thu 7:48 AM",
-          "ts": 1798721302.0
-        },
-        {
-          "title": "Wemby, Muggsy Bogues Pose for Photo Showcasing Wild Height Difference After Spurs-Hornets",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkpEenFRTWtRSEpuZ0ttYnlVeGZOVGZrQm9KT05aNmhHOHpDLXFVV0dtYzVZc2E3eDJjYWdJWWlFbXRSTzJkTFNJYjhpUnRpWTJ6WkJHTkpVcTQxVXU1dHVBODhZOVBnZTJLN20zdVVHOVdmYkpNVXNmNjVxVDhVMFlVSUdjS3c1V09uMDRianh6UWtmd2pjY3ZwQU54TmRKeVZmRWlnYWRHUk9Pb1RXTU01U201Y1ZuWDJEUWhSa0JYUS1nWVNfSw?oc=5",
-          "source": "Bleacher Report",
-          "when": "Thu 4:48 PM",
-          "ts": 1798753683.0
         }
       ]
     },
@@ -297,62 +297,62 @@
         {
           "symbol": "USO",
           "title": "United States Oil Fund",
-          "watchlist_count": 75917
+          "watchlist_count": 75921
         },
         {
           "symbol": "CVX",
           "title": "Chevron Corp.",
-          "watchlist_count": 37515
+          "watchlist_count": 37517
         },
         {
-          "symbol": "API3.X",
-          "title": "Api3",
-          "watchlist_count": 987
+          "symbol": "XLE",
+          "title": "Energy Select Sector SPDR Fund",
+          "watchlist_count": 24972
         },
         {
-          "symbol": "CIBR",
-          "title": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
-          "watchlist_count": 3333
-        },
-        {
-          "symbol": "ADA.X",
-          "title": "Cardano",
-          "watchlist_count": 135647
-        },
-        {
-          "symbol": "CRVS",
-          "title": "Corvus Pharmaceuticals Inc",
-          "watchlist_count": 6842
-        },
-        {
-          "symbol": "FCX",
-          "title": "Freeport-McMoRan Inc",
-          "watchlist_count": 28733
-        },
-        {
-          "symbol": "COHR",
-          "title": "Coherent Corp",
-          "watchlist_count": 12651
-        },
-        {
-          "symbol": "QNT.X",
-          "title": "Quant",
-          "watchlist_count": 12429
-        },
-        {
-          "symbol": "LMT",
-          "title": "Lockheed Martin Corp.",
-          "watchlist_count": 37769
+          "symbol": "TTWO",
+          "title": "Take-Two Interactive Software, Inc.",
+          "watchlist_count": 26624
         },
         {
           "symbol": "XOM",
           "title": "Exxon Mobil Corp",
-          "watchlist_count": 99907
+          "watchlist_count": 99908
         },
         {
-          "symbol": "RSP",
-          "title": "Invesco S&P 500 Equal Weight ETF",
-          "watchlist_count": 2790
+          "symbol": "ADA.X",
+          "title": "Cardano",
+          "watchlist_count": 135649
+        },
+        {
+          "symbol": "CIBR",
+          "title": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
+          "watchlist_count": 3334
+        },
+        {
+          "symbol": "GBPUSD",
+          "title": "British Pound / US Dollar",
+          "watchlist_count": 14681
+        },
+        {
+          "symbol": "LMT",
+          "title": "Lockheed Martin Corp.",
+          "watchlist_count": 37770
+        },
+        {
+          "symbol": "QNT.X",
+          "title": "Quant",
+          "watchlist_count": 12431
+        },
+        {
+          "symbol": "FUBO",
+          "title": "fuboTV Inc",
+          "watchlist_count": 67412
+        },
+        {
+          "symbol": "BNB.X",
+          "title": "BNB",
+          "watchlist_count": 24359
         }
       ]
     },
@@ -382,11 +382,11 @@
           "ts": 1798884662.0
         },
         {
-          "title": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy?",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzZfdlg3bE5OOEVzc3ZoMlJUb0JDVlhEZ0pSMGRfZ1lZSEl6WDUtZXRPQkpIYW9zU1o1QkRBTjkxZmRGekJwLVdEZ3FpYXlmQTBpckNlY2dsQVo3a0gyTG9HM2RCMTk3aWtnZlRKWjNNSDk0bXdCbWtDdkxoWXA3c0dSQ0NBSkRVMGh1d2l6UnB1QUdnWldOMWpfR0t6aU0xUVo1eEd2em96bFYwem4wNzVtVjBqdFFid2xocEl3?oc=5",
+          "title": "Retiring in 2027 With $500,000? Here's How I'd Start Building a Portfolio That Could Last 30 Years.",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd0JPaEowYk02WFZUZVdiMUVFTi1QRTNWWWZmU0tjSmp6SWxoYzg2a1NXWV9MbXNqY2I3YjFIdWhYYWRkSmRTYk9OMFF4RUxuMzNjQ1RIMnZJbWdLNlNjMkl4bnRqdVBzUnhZQmk3QUdlU3hqdV9uRkJXUTNieFg0Nm01ZHJZbHBQc053Wk1lWFB0alFrZmh2cDdBaUx6OXRLLVNyaDNLcndMMklsSWR1bDFSdjNzMzZ2b0pPV2ZBcGZ0Ni04REFMRktvRUROc3N0TEc3d0lQeHhrdw?oc=5",
           "source": "The Motley Fool",
-          "when": "Sat 6:04 AM",
-          "ts": 1798887841.0
+          "when": "Sat 7:06 AM",
+          "ts": 1798891562.0
         },
         {
           "title": "Is It Still Safe to Invest in the Stock Market in 2027? Here's My Honest Opinion.",
@@ -410,20 +410,20 @@
           "label": "OpenAI"
         },
         {
+          "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+          "source": "Engadget",
+          "when": "Fri 5:36 PM",
+          "ts": 1798842960.0,
+          "label": "Claude"
+        },
+        {
           "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5",
           "source": "Wccftech",
           "when": "Fri 1:07 PM",
           "ts": 1798826861.0,
           "label": "DeepSeek Flash"
-        },
-        {
-          "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
-          "source": "The Verge",
-          "when": "Fri 11:56 AM",
-          "ts": 1798822607.0,
-          "label": "Claude"
         },
         {
           "title": "Meta Muse Charm Is $299, but OpenAI, Apple Lack Prices",
@@ -448,62 +448,62 @@
     {
       "symbol": "USO",
       "title": "United States Oil Fund",
-      "watchlist_count": 75917
+      "watchlist_count": 75921
     },
     {
       "symbol": "CVX",
       "title": "Chevron Corp.",
-      "watchlist_count": 37515
+      "watchlist_count": 37517
     },
     {
-      "symbol": "API3.X",
-      "title": "Api3",
-      "watchlist_count": 987
+      "symbol": "XLE",
+      "title": "Energy Select Sector SPDR Fund",
+      "watchlist_count": 24972
     },
     {
-      "symbol": "CIBR",
-      "title": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
-      "watchlist_count": 3333
-    },
-    {
-      "symbol": "ADA.X",
-      "title": "Cardano",
-      "watchlist_count": 135647
-    },
-    {
-      "symbol": "CRVS",
-      "title": "Corvus Pharmaceuticals Inc",
-      "watchlist_count": 6842
-    },
-    {
-      "symbol": "FCX",
-      "title": "Freeport-McMoRan Inc",
-      "watchlist_count": 28733
-    },
-    {
-      "symbol": "COHR",
-      "title": "Coherent Corp",
-      "watchlist_count": 12651
-    },
-    {
-      "symbol": "QNT.X",
-      "title": "Quant",
-      "watchlist_count": 12429
-    },
-    {
-      "symbol": "LMT",
-      "title": "Lockheed Martin Corp.",
-      "watchlist_count": 37769
+      "symbol": "TTWO",
+      "title": "Take-Two Interactive Software, Inc.",
+      "watchlist_count": 26624
     },
     {
       "symbol": "XOM",
       "title": "Exxon Mobil Corp",
-      "watchlist_count": 99907
+      "watchlist_count": 99908
     },
     {
-      "symbol": "RSP",
-      "title": "Invesco S&P 500 Equal Weight ETF",
-      "watchlist_count": 2790
+      "symbol": "ADA.X",
+      "title": "Cardano",
+      "watchlist_count": 135649
+    },
+    {
+      "symbol": "CIBR",
+      "title": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
+      "watchlist_count": 3334
+    },
+    {
+      "symbol": "GBPUSD",
+      "title": "British Pound / US Dollar",
+      "watchlist_count": 14681
+    },
+    {
+      "symbol": "LMT",
+      "title": "Lockheed Martin Corp.",
+      "watchlist_count": 37770
+    },
+    {
+      "symbol": "QNT.X",
+      "title": "Quant",
+      "watchlist_count": 12431
+    },
+    {
+      "symbol": "FUBO",
+      "title": "fuboTV Inc",
+      "watchlist_count": 67412
+    },
+    {
+      "symbol": "BNB.X",
+      "title": "BNB",
+      "watchlist_count": 24359
     }
   ],
   "stocktwits_status": "ok",
