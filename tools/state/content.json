@@ -1,24 +1,31 @@
 {
-  "generated": "Saturday, January 2, 2027 \u00b7 6:04 AM ET",
-  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: \u2018Didn\u2019t anticipate it\u2019: Tallahassee\u2019s first baby of 2027 born in same hospital as her mother  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $CRWD $IWM $RSP $COHR $XLE $BNB.X $AVAX.X  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: AI Companies Face Backlash Over Mishandling of User Data",
+  "generated": "Saturday, January 2, 2027 \u00b7 6:38 AM ET",
+  "ticker": "US HEADLINES: Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel  \u2022  TALLAHASSEE LOCAL NEWS: Tallahassee's first baby of 2027 born in same hospital room as her mother  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Biggest storylines for Panthers vs. Seahawks in Week 17  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $CVX $API3.X $CIBR $ADA.X $CRVS $FCX $COHR  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: AI Companies Face Backlash Over Mishandling of User Data",
   "desks": [
     {
       "name": "US Headlines",
       "type": "rss",
       "items": [
         {
-          "title": "Live updates: U.S. and Israel launch major new attack on Iran",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
+          "title": "Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObmZYYnBidGtoYTZXbnZLWG01WENBdzRoSnRoS0g4TlprZXEzTWRBRmVZLVRZblJWMEo1LXd5NEtSTkJRQVhnMThveXF1d1A5ZUpqR3B4NE5LZEx0S0dOVlMyel9aWEVxRHg1UVJnenk2Y0h5c1Z0Z011TTdHRzA2eExGUFI4SEtvRTBzTmxaN0t1eDI1YXVFSF9NUlRDSGtHdDBaMWhDclR3WkJxN2xYM2xjZ1dMX2JGbkk0WUp3dw?oc=5",
           "source": "NBC News",
-          "when": "Sat 5:39 AM",
-          "ts": 1798886374.0
+          "when": "Sat 6:03 AM",
+          "ts": 1798887794.0
         },
         {
           "title": "New US-Israeli attacks target Iran\u2019s top leaders and suspected chemical weapons sites: Live updates",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
           "source": "CNN",
-          "when": "Sat 5:50 AM",
-          "ts": 1798887000.0
+          "when": "Sat 5:31 AM",
+          "ts": 1798885870.0
+        },
+        {
+          "title": "U.S. intelligence officials declassify details about Cuba drone program",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQam80Y3RkQ0gzRFNaMEtmSENxQ0g3UV9LODRyTEVZQWhPclVPalhWMG9jeC1ickVSelNfM282SFdHMld4UURIdTA2dUNzVThFVEtlcWs4NGtyZS1IclVKc2NLXzVSdFY2TWtfVWV5djk4MWJfaXRsU3hfQjFpWmVXbDE4dm9OU1JJbmR0dnRocEtxX0lLeUQ3YzdTRktnenlt?oc=5",
+          "source": "CBS News",
+          "when": "Fri 11:03 AM",
+          "ts": 1798819380.0
         },
         {
           "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
@@ -28,18 +35,11 @@
           "ts": 1798777973.0
         },
         {
-          "title": "U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
-          "source": "CBS News",
-          "when": "Sat 5:33 AM",
-          "ts": 1798885980.0
-        },
-        {
-          "title": "U.S. and Israel launch major new attacks on Iran",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzdPRXUycHZTUU5aR1RkaUx6bnItemNQNVVQNFRlZmVKdnM5WGUzWXZYSzVMdXJJTk14dmI1TTBFZ3hiNldVYmdLV01ENVQ3MkU1NWktM2ltVy04RnBpWnhDQlNDZV80dmNoZjN6Q3NVMElZeW9aQzFsN2hrOUdWUVc4X0YwM0cycG1wUHBReFVKYnkwNDMwT25rQUlIREl0ODltRDhn?oc=5",
+          "title": "U.S. and Israel launch major new attack on Iran",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
           "source": "NBC News",
-          "when": "Fri 7:20 PM",
-          "ts": 1798849228.0
+          "when": "Sat 5:39 AM",
+          "ts": 1798886374.0
         }
       ]
     },
@@ -48,13 +48,6 @@
       "type": "rss",
       "items": [
         {
-          "title": "\u2018Didn\u2019t anticipate it\u2019: Tallahassee\u2019s first baby of 2027 born in same hospital as her mother",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpDcDAwQlNseDVKU0FHZHdyYmNfRlpwSS15OUdyb0FnSHo0WXQwTHRTOVBCV0N2QWRLb3lvQk4zSVVjdXdwM1hrNzZQNDFLZkRtMWo1U1RkM0c3dmdOaTRMNVdBR1dKS0R2c2YxQnFZa2tVNndNbDVITmNWVWZ4b01lbmxxbVpXQm00eXZfVW93YmhxeG9IdjhCOVFmMlpjeDlYcTE3bHN4Z9IBvgFBVV95cUxOZXNhc1gxekxaNzd4aDNsanBVVTJNZWlhcHRDLTFvd21mdFVucjFiaXU4cE1PNkJ2NVBYM1pWcDk1T09BRDFaQmdqWHZ0bG80Y1FYcmNSaW9tOWxJN0ZSellMcGlkM1RKaVd0c0NKM3dBcUlCaXNsNzBhTHpBTFB3Wkg2b1NVUElZNXAwMmlsVEMzb0V1VGo1QTE5MlNvWEM0ei1pVUJNUHdOU0E3NklsTVlvOHJsOXZrN19ST1VR?oc=5",
-          "source": "WCTV",
-          "when": "Fri 2:48 PM",
-          "ts": 1798832880.0
-        },
-        {
           "title": "Tallahassee's first baby of 2027 born in same hospital room as her mother",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlRzMktJajNlLWFoSmxkU05RdXN0cVJndzkzdGczbG5PcDhPdEJBLTB6TmVOQzMtcVM4Z0MySkhfT3lJUFM1dWZVQ3R0RUE4M2Z4X2ZLakVQcGRIRDhYVThVQ2MweEwxMVQ1N3ZFUldFWkpPMDl3NjMtdkpldnZ4cl95RVl2NXBkeXlWN20yVUU3amRUX2g0LXpwbUpobDN5M2p4TmY1Wnp4WmgzT0E?oc=5",
           "source": "WTXL ABC 27 Tallahassee News",
@@ -62,25 +55,32 @@
           "ts": 1798825350.0
         },
         {
-          "title": "Tallahassee welcomes first baby of the new year",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXBKUW9GV0I3aDZKS0IxbVVWT091eko2ZFBsUENQdzJtam5PaEtkb3pURUw0T1FaTWFKYUxveXphV0l6NzJtd2s2RlVFSEtNdWkzbS05by1SRnRXalc0UWlzYTRmUzRTc0pQeGVOSGxFWFNhODF6QnFibnlTcjRLdEstVEZVWGpxU19GSHVoRkttdjItV0w2dUd3WjVadDExQ3JWYzVlMGYtdXMzZVpR?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Fri 2:10 PM",
-          "ts": 1798830600.0
-        },
-        {
-          "title": "FAMU, FSU stakeholders make up Byron Donalds' transition picks",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1lfbVhVVDJCMWVtSjhNcXBITk4xZlhXOU5UWkhQNmFUX1hVY1JMVlF1b2FkbWJNelVVQUliUk1GYVB1TW1UNXB3YkkwZk1tZzN4SmxsY2t4YmFldjR4U3g1QkQyTVJmUHR3ZFYySjVNRDFCdzB6MDRETmJpQnM5dnV0dXVHTzNlZE02UlJtbnN3aERiYVBVWkJsS1RhWHY4cHhwZlk1bXpvRjV0WlNIcElibDdlMTRZYWYxN0RQYkhuRUQ3TW85QnB5VHpmUQ?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Fri 5:04 AM",
-          "ts": 1798797840.0
-        },
-        {
-          "title": "Special meeting called to discuss city attorney",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFlFNEExUnRNMnZYOXNqUjNkdkg3Si12cl9vLXdtSXBvOTdEblV6U0xmazktVFJuUnBtNDB2cFlSZ3EyQ25VY2dBMk02Ym96OXZQcUszNkNxRGVCX0Npdlk1NEowdVhIUzY5d3pMbWJlVmV2OFF1dTEwT1hZMGZiWUdB0gGWAUFVX3lxTFBPcTl0bG05aE5vNllVT2pKZFpzb0lfaHdGVmJVQWVBU3RFZEJJQVhTcmd6TWRqSVZDbHQ2ek9JbTFjbTJ5ODFMVzRtTm4wdXdwU0ZaU2RRMjQ3VG52ZnVuOF9wOUhZcjFUenYxLXM5V0NWME9IWEJMcjRrT1hlY3JVd3dyMWVGbzNmNXNfU01WcXFvbnRKdw?oc=5",
+          "title": "Quiet start to the New Year, still watching river flooding for Tallahassee, the Big Bend and South Georgia",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa3pEdGZVcjF5ZWloVkpRLVBQcVItUzZJSlQ3Z1FTaWdDTlpVcmRHdk9HT1o1Sy1zS290emw4NWlUNlFIWkJfamFpZW5NUjB1RGNCbWl0TElYc0xBaGJmcklyd0c3MFVWaGJkbkFtcXJOODdBek1xamNkZkJzMkk2SEpvNEUwNnhidGc?oc=5",
           "source": "WCTV",
-          "when": "Thu 6:19 PM",
-          "ts": 1798759140.0
+          "when": "Sat 5:16 AM",
+          "ts": 1798884960.0
+        },
+        {
+          "title": "Tallahassee streets are closing for inauguration. Here's where",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnB0MTJGck1wN0pCekFkQ01ReTRhMzAwRVJqX0I3R3BEN0ZnVlgwdjlCWks4YThHdHlYYTBER1RQYkRqaWRpQ1AxUVZaOU5aeWVrNWVLUW9ZX0xZMGNkOFBPMnRSQkVkOUhDdTRoOHp2WUdIUXhIUzNVV3V4a0kwNFQ5d09fMGZkSlV2R3poSEMtWGFfRkd3OENYRnNvU0ZBcUNxQUUtSGlyRzNoZWlvQWFBZWVoU2FiYk12ZV9kSG1aQQ?oc=5",
+          "source": "Tallahassee Democrat",
+          "when": "Fri 2:44 PM",
+          "ts": 1798832640.0
+        },
+        {
+          "title": "Tallahassee Commission to Consider New Committees, City Attorney Replacement at Special Meeting",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGhJSHhoVXB2Z1BZSFpxVXNSeEk2a2xGSFBsOWpkbS1EM2FvRExYLTBGTUNYWTV6RVFEaWRmVXNXQkxweVRHZG1hamtscnEwNWlSb3pFWE5qTDhlaDVBeEM3RGszU0NKMHA1bWdjOVNjckNVVVp4WGhEOVFPeFUxbk0xQTY3TlJlWGRzNEpmY1lELTJ4a0lwcDBxZXg2SzhvNjN6c3dVTnFZNVlLdVpmVlJMcXdiU3JHSWpNNm1DNHU4aGp3VnppbWhydmZfd3hXU2g0?oc=5",
+          "source": "Tallahassee Reports",
+          "when": "Fri 4:41 PM",
+          "ts": 1798839693.0
+        },
+        {
+          "title": "Florida State needs to make Ousmane Kromah's return to Tallahassee next season happen",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2ljUy1MUlhoSWFMdjktY0lfQzIxZTdySjNxS19tZjhBQ3lTZ2JhYm9rQ1U2MkJrdUVNLUpBcmtXMUY3MlptSDZZRXZkVnEzaGs3aGw2dEVhcWtheWo0TDNZVy1BeXdkOTVBanI3dHFPc0kxa1pSaFpDNzR2dnhZTGV3R3hCODJfMWRJWjhtMS04LXpMYXNtZFAzTGJ4cHRyVFd2UUs5VzMzQQ?oc=5",
+          "source": "Chop Chat",
+          "when": "Wed 10:46 AM",
+          "ts": 1798645599.0
         }
       ]
     },
@@ -212,18 +212,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "Week 17 Friday Injury Report: Three ruled out for Seahawks",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZi1WT3dub3hLY2xPMUtTbFFtNUYwanpVemZNZzJPeU1TYTd4TE5ZbVdDQTJyN3ExSTRVV3hGSldYZEpqdnhLRGVKYll5czBxaG5MQ01Sc0tkR3lOV1B4SEhXQzJPUERDdVFZb1FZVzd3bDZEV0UyZlg3WjlzM3F1S0VpdXU3dG1MNXVIUG1oeTE?oc=5",
-          "source": "Carolina Panthers",
-          "when": "Sat 1:27 AM",
-          "ts": 1798871265.0
-        },
-        {
-          "title": "Behind Enemy Lines: Can the Seahawks lock up a playoff spot vs. Panthers?",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUm13NUZRN2s5TVVUQ3R4RTF4S2Zad3V0dGRWc1FaZDdTQ1N5SGJUZ3pTUlFJN21IZDJFZjVjM05KbFR5dlN4QzhadmVOY3Y1ZTNsanFkUTQ4ZTVsMjFITkNSNldYNDhka2FDTTQ2cDh1Ni1GOTkwTUZJa1dSdEdiMWRuOHNDT3pBMnBjRThrenBYR3dRWGYwdl9reGpsVzU0NzVZN2ZkY0RyTVZOMmQ4dy1pdWNDcGE2WVdBRjJ5WEdVdw?oc=5",
-          "source": "Field Gulls",
-          "when": "Fri 11:00 AM",
-          "ts": 1798819200.0
+          "title": "Biggest storylines for Panthers vs. Seahawks in Week 17",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZndPNGdJT1p4SmdseFd6N3BEN3NuYTFETUlwdFk4Nm9OckkxcHNiMWxuQjBzbmpHcTFfWXd6ZWI5b0RseEFlRDNwUVF6d295MDB6bVI0R1NXSHUySXFackt5Z3hENzlDR3dieExpelJDZGYyOVJpRGZwblpHQmowaE5fSHE5aGZOLUNPYkNxakdmZ1hkNm9R?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Sat 6:04 AM",
+          "ts": 1798887845.0
         },
         {
           "title": "Panthers Veteran Robert Hunt Is Heating Up at the Perfect Time for Carolina",
@@ -245,6 +238,13 @@
           "source": "Panthers Wire",
           "when": "Fri 7:03 AM",
           "ts": 1798804980.0
+        },
+        {
+          "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjBBOTVHcHV6SWQxNV9xOWlkd1FUd2J1NWxpYmhDN0NCeWVJeFlwNXhiMkZRRUVUUHMtanIya1loS2FCR1diaHl6YkZLTV93MU5VZl9xT3ZMeHFadHI3UV9kNDd5aWF6ZDJyWHZlSldsaGF6eVFJMm8yRXduazdQY3lHWjBtS0dOZG1xZnc0dlFqSUE?oc=5",
+          "source": "ESPN",
+          "when": "Thu 5:26 PM",
+          "ts": 1798755960.0
         }
       ]
     },
@@ -297,62 +297,62 @@
         {
           "symbol": "USO",
           "title": "United States Oil Fund",
-          "watchlist_count": 75914
+          "watchlist_count": 75917
         },
         {
-          "symbol": "CRWD",
-          "title": "Crowdstrike Holdings Inc",
-          "watchlist_count": 66287
+          "symbol": "CVX",
+          "title": "Chevron Corp.",
+          "watchlist_count": 37515
         },
         {
-          "symbol": "IWM",
-          "title": "iShares Russell 2000 ETF",
-          "watchlist_count": 50458
+          "symbol": "API3.X",
+          "title": "Api3",
+          "watchlist_count": 987
+        },
+        {
+          "symbol": "CIBR",
+          "title": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
+          "watchlist_count": 3333
+        },
+        {
+          "symbol": "ADA.X",
+          "title": "Cardano",
+          "watchlist_count": 135647
+        },
+        {
+          "symbol": "CRVS",
+          "title": "Corvus Pharmaceuticals Inc",
+          "watchlist_count": 6842
+        },
+        {
+          "symbol": "FCX",
+          "title": "Freeport-McMoRan Inc",
+          "watchlist_count": 28733
+        },
+        {
+          "symbol": "COHR",
+          "title": "Coherent Corp",
+          "watchlist_count": 12651
+        },
+        {
+          "symbol": "QNT.X",
+          "title": "Quant",
+          "watchlist_count": 12429
+        },
+        {
+          "symbol": "LMT",
+          "title": "Lockheed Martin Corp.",
+          "watchlist_count": 37769
+        },
+        {
+          "symbol": "XOM",
+          "title": "Exxon Mobil Corp",
+          "watchlist_count": 99907
         },
         {
           "symbol": "RSP",
           "title": "Invesco S&P 500 Equal Weight ETF",
           "watchlist_count": 2790
-        },
-        {
-          "symbol": "COHR",
-          "title": "Coherent Corp",
-          "watchlist_count": 12649
-        },
-        {
-          "symbol": "XLE",
-          "title": "Energy Select Sector SPDR Fund",
-          "watchlist_count": 24971
-        },
-        {
-          "symbol": "BNB.X",
-          "title": "BNB",
-          "watchlist_count": 24357
-        },
-        {
-          "symbol": "AVAX.X",
-          "title": "Avalanche",
-          "watchlist_count": 18567
-        },
-        {
-          "symbol": "WMT",
-          "title": "Walmart Inc",
-          "watchlist_count": 139832
-        },
-        {
-          "symbol": "ALOY",
-          "title": "REalloys Inc.",
-          "watchlist_count": 21117
-        },
-        {
-          "symbol": "AGLT",
-          "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
-          "watchlist_count": 16053
-        },
-        {
-          "symbol": "ICP.X",
-          "title": "Internet Computer",
-          "watchlist_count": 12401
         }
       ]
     },
@@ -382,11 +382,11 @@
           "ts": 1798884662.0
         },
         {
-          "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlNDNU5zOEZmbkxVakRnaWJrZEdzR2o3TDFzVk8zeW1sNlp6bldkdmk4bElva1M0V0V4STZ6UVc0NWdLNmZMOElSUi05OWhKV2diWDc0YXVSVW55dkxneENIYmZBTGNELUF5d1N3bUl6ZWF2ZXlrTHNpMkZXNXZ5QWFmX2FtUTdmQjMzSTJhTXJLcnBETE5qZmVLUkZ3N0gzcHhiVTd3?oc=5",
+          "title": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy?",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzZfdlg3bE5OOEVzc3ZoMlJUb0JDVlhEZ0pSMGRfZ1lZSEl6WDUtZXRPQkpIYW9zU1o1QkRBTjkxZmRGekJwLVdEZ3FpYXlmQTBpckNlY2dsQVo3a0gyTG9HM2RCMTk3aWtnZlRKWjNNSDk0bXdCbWtDdkxoWXA3c0dSQ0NBSkRVMGh1d2l6UnB1QUdnWldOMWpfR0t6aU0xUVo1eEd2em96bFYwem4wNzVtVjBqdFFid2xocEl3?oc=5",
           "source": "The Motley Fool",
-          "when": "Sat 5:43 AM",
-          "ts": 1798886581.0
+          "when": "Sat 6:04 AM",
+          "ts": 1798887841.0
         },
         {
           "title": "Is It Still Safe to Invest in the Stock Market in 2027? Here's My Honest Opinion.",
@@ -434,12 +434,12 @@
           "label": "Meta Muse"
         },
         {
-          "title": "Grok 5 beta ranks fourth in AI tests, behind Anthropic and OpenAI",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlZSWmlMbVF1TnRPNzlNNTBoWHU3SDl5SVZrd3ZETTVDcURDV2VyT1dNNS1ZVGF6SE1fM2IwR0E0S0FORzV2Rkk1V2ZoRTRpbGFDU0o4TExkSTRzd1owb2llVGFsVWxtVGtFb2NyLXZRbHY1QUJ5VXVSX0g3ekxjc2ZZN08xaVN2dEFnVw?oc=5",
-          "source": "The Next Web",
-          "when": "Fri 6:23 AM",
-          "ts": 1798802628.0,
-          "label": "Grok"
+          "title": "The Rundown\u2019s 2027 AI predictions",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZdXBvZF91RDJXbGJFaWNweWFJMU1aX09tRG9DcGJUMWEzdWdBWUpWMjVrbzEtZ0p1Q3RRMlV6MVJDRThHS1haeW9ROXNtOVozYkxSNVVfWk93czBfUGVKTWw0aVVRbE84c3VsdldTMHN1bGhxaFI0?oc=5",
+          "source": "The Rundown AI",
+          "when": "Fri 8:01 AM",
+          "ts": 1798808463.0,
+          "label": "Claude"
         }
       ]
     }
@@ -448,62 +448,62 @@
     {
       "symbol": "USO",
       "title": "United States Oil Fund",
-      "watchlist_count": 75914
+      "watchlist_count": 75917
     },
     {
-      "symbol": "CRWD",
-      "title": "Crowdstrike Holdings Inc",
-      "watchlist_count": 66287
+      "symbol": "CVX",
+      "title": "Chevron Corp.",
+      "watchlist_count": 37515
     },
     {
-      "symbol": "IWM",
-      "title": "iShares Russell 2000 ETF",
-      "watchlist_count": 50458
+      "symbol": "API3.X",
+      "title": "Api3",
+      "watchlist_count": 987
+    },
+    {
+      "symbol": "CIBR",
+      "title": "First Trust Exchange-Traded Fund III - First Trust NASDAQ Cybersecurity ETF",
+      "watchlist_count": 3333
+    },
+    {
+      "symbol": "ADA.X",
+      "title": "Cardano",
+      "watchlist_count": 135647
+    },
+    {
+      "symbol": "CRVS",
+      "title": "Corvus Pharmaceuticals Inc",
+      "watchlist_count": 6842
+    },
+    {
+      "symbol": "FCX",
+      "title": "Freeport-McMoRan Inc",
+      "watchlist_count": 28733
+    },
+    {
+      "symbol": "COHR",
+      "title": "Coherent Corp",
+      "watchlist_count": 12651
+    },
+    {
+      "symbol": "QNT.X",
+      "title": "Quant",
+      "watchlist_count": 12429
+    },
+    {
+      "symbol": "LMT",
+      "title": "Lockheed Martin Corp.",
+      "watchlist_count": 37769
+    },
+    {
+      "symbol": "XOM",
+      "title": "Exxon Mobil Corp",
+      "watchlist_count": 99907
     },
     {
       "symbol": "RSP",
       "title": "Invesco S&P 500 Equal Weight ETF",
       "watchlist_count": 2790
-    },
-    {
-      "symbol": "COHR",
-      "title": "Coherent Corp",
-      "watchlist_count": 12649
-    },
-    {
-      "symbol": "XLE",
-      "title": "Energy Select Sector SPDR Fund",
-      "watchlist_count": 24971
-    },
-    {
-      "symbol": "BNB.X",
-      "title": "BNB",
-      "watchlist_count": 24357
-    },
-    {
-      "symbol": "AVAX.X",
-      "title": "Avalanche",
-      "watchlist_count": 18567
-    },
-    {
-      "symbol": "WMT",
-      "title": "Walmart Inc",
-      "watchlist_count": 139832
-    },
-    {
-      "symbol": "ALOY",
-      "title": "REalloys Inc.",
-      "watchlist_count": 21117
-    },
-    {
-      "symbol": "AGLT",
-      "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
-      "watchlist_count": 16053
-    },
-    {
-      "symbol": "ICP.X",
-      "title": "Internet Computer",
-      "watchlist_count": 12401
     }
   ],
   "stocktwits_status": "ok",
