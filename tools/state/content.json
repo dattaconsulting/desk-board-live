@@ -1,6 +1,6 @@
 {
-  "generated": "Saturday, January 2, 2027 \u00b7 4:56 AM ET",
-  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: \u2018Didn\u2019t anticipate it\u2019: Tallahassee\u2019s first baby of 2027 born in same hospital as her mother  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $XLE $SPY $HBAR.X $MRNA $REGN $CIFR $XCN.X  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: AI Companies Face Backlash Over Mishandling of User Data",
+  "generated": "Saturday, January 2, 2027 \u00b7 5:29 AM ET",
+  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: \u2018Didn\u2019t anticipate it\u2019: Tallahassee\u2019s first baby of 2027 born in same hospital as her mother  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $BA $TLT $CVX $GFS $XLK $SPY $HBAR.X  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: AI Companies Face Backlash Over Mishandling of User Data",
   "desks": [
     {
       "name": "US Headlines",
@@ -10,15 +10,15 @@
           "title": "Live updates: U.S. and Israel launch major new attack on Iran",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
           "source": "NBC News",
-          "when": "Sat 4:48 AM",
-          "ts": 1798883328.0
+          "when": "Sat 5:20 AM",
+          "ts": 1798885223.0
         },
         {
           "title": "New US-Israeli attacks target Iran\u2019s top leaders and suspected chemical weapons sites: Live updates",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
           "source": "CNN",
-          "when": "Sat 4:34 AM",
-          "ts": 1798882457.0
+          "when": "Sat 5:18 AM",
+          "ts": 1798885080.0
         },
         {
           "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
@@ -28,7 +28,7 @@
           "ts": 1798777973.0
         },
         {
-          "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+          "title": "U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
           "source": "CBS News",
           "when": "Sat 4:16 AM",
@@ -69,18 +69,18 @@
           "ts": 1798830600.0
         },
         {
-          "title": "Glenn Schumann steals the show in UGA's CFP win, much to FSU football fans delight",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSEJMTlJibWNtYmt1R1otc2hRTHFqbDBmSHZqWFU5eG9GY1hjQnJOZzk0aUEyMkVFeHcyVlhnaVNic1FUcVVMUVQtUWUtaVVKLWVOZ0JwX1d5aGp0ZkRZU3NiQ1AtbEFpLTZmRkdhMHZGc0RFRzdwa1BpcUJ0dlJpa05TcWFybm5pMkV0aWdSSHZMUUlqdUlmbkN4YjRQRHA4cnhhYVZCczBpekRFM3VGX0hVWHMtSGtJQWd5ZlJITnJGWk9jQ28zZ1J3Z2NzQ2dTOW5SUmJZV0otMVdaZUcyQ2NGNVl3SDduSHBWcF83UEpQTHlrOXNlVmtrVVhaR3J0ZU9PZ3BrQXpwQ28?oc=5",
+          "title": "FAMU, FSU stakeholders make up Byron Donalds' transition picks",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1lfbVhVVDJCMWVtSjhNcXBITk4xZlhXOU5UWkhQNmFUX1hVY1JMVlF1b2FkbWJNelVVQUliUk1GYVB1TW1UNXB3YkkwZk1tZzN4SmxsY2t4YmFldjR4U3g1QkQyTVJmUHR3ZFYySjVNRDFCdzB6MDRETmJpQnM5dnV0dXVHTzNlZE02UlJtbnN3aERiYVBVWkJsS1RhWHY4cHhwZlk1bXpvRjV0WlNIcElibDdlMTRZYWYxN0RQYkhuRUQ3TW85QnB5VHpmUQ?oc=5",
           "source": "Tallahassee Democrat",
-          "when": "Fri 9:45 PM",
-          "ts": 1798857900.0
+          "when": "Fri 5:04 AM",
+          "ts": 1798797840.0
         },
         {
-          "title": "State Agrees to Delay Volleyball Decision; Chamber Criticizes Leon County\u2019s Approach",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXlvSWRYNGhUZVNtSEk1Umo5eUVqVlVQYWpXazZFTnFZc0JDeXY1UUdhZTZCM0plTV9ZWTJoQld4aTdOTnZwMGpadGowOTNfZzNMQkVabXFuZjhZN1Y0SE04TGZKclBSQ2ZXU2NZdVdRQ3NIdEtwaDU0TjZjWEgtWHBlQndNRUJPdmNQYVNnWjUtaGhlTDRGWkRXd3ZhalFSTDcyMTVob2ZOaG9fd0ZyY1E3NE5GY01QYlpJZ2V4RERIdU0?oc=5",
-          "source": "Tallahassee Reports",
-          "when": "Thu 5:10 AM",
-          "ts": 1798711853.0
+          "title": "Special meeting called to discuss city attorney",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFlFNEExUnRNMnZYOXNqUjNkdkg3Si12cl9vLXdtSXBvOTdEblV6U0xmazktVFJuUnBtNDB2cFlSZ3EyQ25VY2dBMk02Ym96OXZQcUszNkNxRGVCX0Npdlk1NEowdVhIUzY5d3pMbWJlVmV2OFF1dTEwT1hZMGZiWUdB0gGWAUFVX3lxTFBPcTl0bG05aE5vNllVT2pKZFpzb0lfaHdGVmJVQWVBU3RFZEJJQVhTcmd6TWRqSVZDbHQ2ek9JbTFjbTJ5ODFMVzRtTm4wdXdwU0ZaU2RRMjQ3VG52ZnVuOF9wOUhZcjFUenYxLXM5V0NWME9IWEJMcjRrT1hlY3JVd3dyMWVGbzNmNXNfU01WcXFvbnRKdw?oc=5",
+          "source": "WCTV",
+          "when": "Thu 6:19 PM",
+          "ts": 1798759140.0
         }
       ]
     },
@@ -158,11 +158,11 @@
           "ts": 1798606716.0
         },
         {
-          "title": "Syracuse drops ACC opener to FSU 67-53, snaps 9-game win streak",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUi1TVjY4cWRkT0Z6WUNNR3NGcElVUTRDLWxXSHdUVm1LdHNHSFZPNklzTXFzN0ozU2FyaUtPNTdTVC1CTzB5ZzB1ZlpxeVlBb083SjJDRExkenRnZkVYZVA1cVN5bVdzQ3VESDBkSzNDd2NzVUJ3YldleEZIUzNqVQ?oc=5",
-          "source": "The Daily Orange",
-          "when": "Tue 8:22 PM",
-          "ts": 1798593733.0
+          "title": "Syracuse falls at Florida State in ACC opener",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazZoWklwMjZYRDktbjk5Wmk0OXVwVDNaeXNyV2pFZ0xxbm5MdnJUZVhscTM5clRrNVFUVTd2ZGV5VDhidDBYLXp2WlB1aVBDSXNxMkFZVDhjaXNUQUkzVFppdlVYTTFUUExkbkJwVVNhNTdHNHZITXptSko2d3hRWm9HZktMbVk4YWtvWUNFbUtMWDN6?oc=5",
+          "source": "247Sports",
+          "when": "Tue 8:01 PM",
+          "ts": 1798592460.0
         }
       ]
     },
@@ -219,11 +219,11 @@
           "ts": 1798871265.0
         },
         {
-          "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjBBOTVHcHV6SWQxNV9xOWlkd1FUd2J1NWxpYmhDN0NCeWVJeFlwNXhiMkZRRUVUUHMtanIya1loS2FCR1diaHl6YkZLTV93MU5VZl9xT3ZMeHFadHI3UV9kNDd5aWF6ZDJyWHZlSldsaGF6eVFJMm8yRXduazdQY3lHWjBtS0dOZG1xZnc0dlFqSUE?oc=5",
+          "title": "Bears 59-37 Panthers (Sep 13, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0TTNxbGtHQ041amJzT2lkYTRPNGRoc2hpOUdNQzgxX29LVjFFbnljeXdqZlllaWZJYjZHZzNLY1BMam1HaElrQUhlS0JJUmZSVEd2LWdZczhyRU1JN1NqZkpuMkR2YlBMamlBaVk5UHI?oc=5",
           "source": "ESPN",
-          "when": "Thu 5:26 PM",
-          "ts": 1798755960.0
+          "when": "Thu 8:34 PM",
+          "ts": 1778805287.0
         },
         {
           "title": "Bryce Young has perfect response to Panthers being snubbed from 2027 Pro Bowl roster",
@@ -233,18 +233,18 @@
           "ts": 1798804980.0
         },
         {
+          "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjBBOTVHcHV6SWQxNV9xOWlkd1FUd2J1NWxpYmhDN0NCeWVJeFlwNXhiMkZRRUVUUHMtanIya1loS2FCR1diaHl6YkZLTV93MU5VZl9xT3ZMeHFadHI3UV9kNDd5aWF6ZDJyWHZlSldsaGF6eVFJMm8yRXduazdQY3lHWjBtS0dOZG1xZnc0dlFqSUE?oc=5",
+          "source": "ESPN",
+          "when": "Thu 5:26 PM",
+          "ts": 1798755960.0
+        },
+        {
           "title": "No Panthers named to NFL's Pro Bowl roster despite career years from Young, Hubbard",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa05DdFRlZ05LX3gxTUkycDRhUF9KaHczWi1WR0VrQ1NXSjRhOHAyWDdlakkzSkVWMlRNcEpKNGZjQnB4OFNFMVBrallnYkxFZzNRbTdwR2h3Vjc5VTZMZGJBNGlQOHhiWUtPQ1dZZGR0SWtZY1pUN3NvZDdCellvbkwzSmkxWU1MY1FFYmU1SEc3N3hNcm9ub3h4NVNQRDNV?oc=5",
           "source": "WRAL",
           "when": "Wed 11:10 PM",
           "ts": 1798690228.0
-        },
-        {
-          "title": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzhuMEhPdV9lVVkzVWxIZE10QUw5QXgxMmo3NFV3NVpNamhndG9jWjhJNkZweDBkRjNibnc5b296WThUZVVhbWFxYVV2Y1JzQ0plMmUyM0g4MV9CT1RLS0JVaUtZY1Q3alRlYXlTX1BPa2tMUERVV214ZkJWclZ5aWNpU2hLRk41ZzJvQzhJanJ0MzRHUzFrOGVSTkZoN3FIdWNGY1p4SHRJVUV1dVpXMW5MVXR3R3U4SVlqbWlsUTUtMTBsNXpUVzBUSldsd2UzZW9vTE1WLTk?oc=5",
-          "source": "Behind the Steel Curtain",
-          "when": "Fri 12:00 PM",
-          "ts": 1798822800.0
         }
       ]
     },
@@ -297,62 +297,62 @@
         {
           "symbol": "USO",
           "title": "United States Oil Fund",
-          "watchlist_count": 75910
-        },
-        {
-          "symbol": "XLE",
-          "title": "Energy Select Sector SPDR Fund",
-          "watchlist_count": 24970
-        },
-        {
-          "symbol": "SPY",
-          "title": "SPDR S&P 500 ETF Trust",
-          "watchlist_count": 642561
-        },
-        {
-          "symbol": "HBAR.X",
-          "title": "Hedera",
-          "watchlist_count": 36399
-        },
-        {
-          "symbol": "MRNA",
-          "title": "Moderna Inc",
-          "watchlist_count": 118509
-        },
-        {
-          "symbol": "REGN",
-          "title": "Regeneron Pharmaceuticals, Inc.",
-          "watchlist_count": 17741
-        },
-        {
-          "symbol": "CIFR",
-          "title": "Cipher Digital Inc.",
-          "watchlist_count": 24866
-        },
-        {
-          "symbol": "XCN.X",
-          "title": "Onyxcoin",
-          "watchlist_count": 8390
-        },
-        {
-          "symbol": "ICP.X",
-          "title": "Internet Computer",
-          "watchlist_count": 12401
-        },
-        {
-          "symbol": "TLT",
-          "title": "iShares 20+ Year Treasury Bond ETF",
-          "watchlist_count": 31901
-        },
-        {
-          "symbol": "XBI",
-          "title": "SPDR S&P Biotech ETF",
-          "watchlist_count": 29518
+          "watchlist_count": 75912
         },
         {
           "symbol": "BA",
           "title": "Boeing Co",
-          "watchlist_count": 198313
+          "watchlist_count": 198315
+        },
+        {
+          "symbol": "TLT",
+          "title": "iShares 20+ Year Treasury Bond ETF",
+          "watchlist_count": 31902
+        },
+        {
+          "symbol": "CVX",
+          "title": "Chevron Corp.",
+          "watchlist_count": 37513
+        },
+        {
+          "symbol": "GFS",
+          "title": "GlobalFoundries Inc",
+          "watchlist_count": 5587
+        },
+        {
+          "symbol": "XLK",
+          "title": "Technology Select Sector SPDR Fund",
+          "watchlist_count": 12144
+        },
+        {
+          "symbol": "SPY",
+          "title": "SPDR S&P 500 ETF Trust",
+          "watchlist_count": 642562
+        },
+        {
+          "symbol": "HBAR.X",
+          "title": "Hedera",
+          "watchlist_count": 36400
+        },
+        {
+          "symbol": "CGEM",
+          "title": "Cullinan Oncology Inc",
+          "watchlist_count": 708
+        },
+        {
+          "symbol": "AGLT",
+          "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
+          "watchlist_count": 16052
+        },
+        {
+          "symbol": "AMAT",
+          "title": "Applied Materials Inc.",
+          "watchlist_count": 36946
+        },
+        {
+          "symbol": "KTOS",
+          "title": "Kratos Defense & Security Solutions Inc",
+          "watchlist_count": 22169
         }
       ]
     },
@@ -375,11 +375,11 @@
           "ts": 1798750952.0
         },
         {
-          "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTjBBWTc2TGliSTlTSVlleVk1MTA4YUR2TmthaU9sWHJNNEpTelhMQTdzWDZhV3pIZlVSWVd5YUdoUzVVZlc2NWVaVTBWMXE4QWw3Wm93X29JSkhzQ3FrUFdMOHZEbHJoLXVkX3RxdDYwTnAxNjhMSWVhWmpaQ3hPenZtMWdadWZ6eVJwQVdiVTA2QXlaTExlS3RYazlpOXRIQXpqUV9fUU0?oc=5",
+          "title": "The Hottest Sector in the Market Isn\u2019t AI. It\u2019s Up 40% vs. 13%",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkV4NWRFakxqRE5hMUZPbWRNa0UxS1lOMWFRWHRCdk1iQzRrT1ROY09kYjNaWU9RdC1qUHJhQmxWWDNlaTM0eE10aWthVHpNcFNWYnhfSEc3QXU3dXBGaU1RVG01N0NfSTdTd2xjT0pNdEd6eWViYWhhSzVSenJ4ekd2OXlWMUVkeFZsa1VsZHZtOXNmNlVlVUotQWFvdkVZcFZZ?oc=5",
           "source": "The Motley Fool",
-          "when": "Sat 4:53 AM",
-          "ts": 1798883582.0
+          "when": "Sat 5:11 AM",
+          "ts": 1798884662.0
         },
         {
           "title": "Could Buying Realty Income Stock Today Help Set You Up for Life?",
@@ -389,11 +389,11 @@
           "ts": 1798881302.0
         },
         {
-          "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY21sN2NfMEY0RDJWNFhNbXBmSk55UVNDczFxSEsxUkMtT3J4Y0hBQ1FGZTY5VlJTWGxGYVE2NmQtUldWdnNlbWR0b0JacTlsYjU0QVU2RlNTU0MtOFFfOEtyZXZVc2hvelE3WHNIUjI3d2ZNd0xNMkNBeDBCNjNxWkpDNU84TDlPMm1rcGxTUHFXQ1FHMkVRWEZPN3dtRkVZSDdZNUZkeDlxSzBaWVE?oc=5",
+          "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWREVHl2T0poY3YxTzNENnpWV0hLQTNMZWVydEVZTHdPOU1BQ212SHdRX2VtTG05M0g2ajVGZ1pTVmZBUGtGOTRHdGpndHRFS0l4a29UUE04Skd1U29hY29lV09yOExvcWZQWEo4LTV5WEpabXBWeUNzbjE5TS1OeWVCb3NFWnRwTmFnQVpyN2VYT010Sm5IZ2lFbWo?oc=5",
           "source": "Yahoo Finance",
-          "when": "Sat 4:26 AM",
-          "ts": 1798881961.0
+          "when": "Sat 5:08 AM",
+          "ts": 1798884481.0
         }
       ]
     },
@@ -448,62 +448,62 @@
     {
       "symbol": "USO",
       "title": "United States Oil Fund",
-      "watchlist_count": 75910
-    },
-    {
-      "symbol": "XLE",
-      "title": "Energy Select Sector SPDR Fund",
-      "watchlist_count": 24970
-    },
-    {
-      "symbol": "SPY",
-      "title": "SPDR S&P 500 ETF Trust",
-      "watchlist_count": 642561
-    },
-    {
-      "symbol": "HBAR.X",
-      "title": "Hedera",
-      "watchlist_count": 36399
-    },
-    {
-      "symbol": "MRNA",
-      "title": "Moderna Inc",
-      "watchlist_count": 118509
-    },
-    {
-      "symbol": "REGN",
-      "title": "Regeneron Pharmaceuticals, Inc.",
-      "watchlist_count": 17741
-    },
-    {
-      "symbol": "CIFR",
-      "title": "Cipher Digital Inc.",
-      "watchlist_count": 24866
-    },
-    {
-      "symbol": "XCN.X",
-      "title": "Onyxcoin",
-      "watchlist_count": 8390
-    },
-    {
-      "symbol": "ICP.X",
-      "title": "Internet Computer",
-      "watchlist_count": 12401
-    },
-    {
-      "symbol": "TLT",
-      "title": "iShares 20+ Year Treasury Bond ETF",
-      "watchlist_count": 31901
-    },
-    {
-      "symbol": "XBI",
-      "title": "SPDR S&P Biotech ETF",
-      "watchlist_count": 29518
+      "watchlist_count": 75912
     },
     {
       "symbol": "BA",
       "title": "Boeing Co",
-      "watchlist_count": 198313
+      "watchlist_count": 198315
+    },
+    {
+      "symbol": "TLT",
+      "title": "iShares 20+ Year Treasury Bond ETF",
+      "watchlist_count": 31902
+    },
+    {
+      "symbol": "CVX",
+      "title": "Chevron Corp.",
+      "watchlist_count": 37513
+    },
+    {
+      "symbol": "GFS",
+      "title": "GlobalFoundries Inc",
+      "watchlist_count": 5587
+    },
+    {
+      "symbol": "XLK",
+      "title": "Technology Select Sector SPDR Fund",
+      "watchlist_count": 12144
+    },
+    {
+      "symbol": "SPY",
+      "title": "SPDR S&P 500 ETF Trust",
+      "watchlist_count": 642562
+    },
+    {
+      "symbol": "HBAR.X",
+      "title": "Hedera",
+      "watchlist_count": 36400
+    },
+    {
+      "symbol": "CGEM",
+      "title": "Cullinan Oncology Inc",
+      "watchlist_count": 708
+    },
+    {
+      "symbol": "AGLT",
+      "title": "Agility Robotics Inc. - Ordinary Shares - Class A",
+      "watchlist_count": 16052
+    },
+    {
+      "symbol": "AMAT",
+      "title": "Applied Materials Inc.",
+      "watchlist_count": 36946
+    },
+    {
+      "symbol": "KTOS",
+      "title": "Kratos Defense & Security Solutions Inc",
+      "watchlist_count": 22169
     }
   ],
   "stocktwits_status": "ok",
