@@ -1,24 +1,24 @@
 {
-  "generated": "Friday, January 1, 2027 \u00b7 10:29 PM ET",
-  "ticker": "US HEADLINES: US-Israeli attacks targeted Iran\u2019s top leaders as well as suspected chemical weapons sites: Live updates  \u2022  TALLAHASSEE LOCAL NEWS: A puppy with a purpose: How a Tallahassee hospital program is comforting young patients  \u2022  FSU FOOTBALL: Florida State freshman linebacker Noah LaVallee plans to enter the NCAA Transfer Portal  \u2022  FSU MEN'S BASKETBALL: Syracuse men\u2019s basketball: takeaways from the Orange\u2019s disappointing loss to FSU  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: 5 Burning Questions Ahead of Seahawks vs. Panthers in Week 17  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $TRUMP.X $LMT $RTX $NIGHT.X $MELANIA.X $TTD $VG  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+  "generated": "Friday, January 1, 2027 \u00b7 11:22 PM ET",
+  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: A puppy with a purpose: How a Tallahassee hospital program is comforting young patients  \u2022  FSU FOOTBALL: Florida State defensive back Jamari Howard plans to enter the NCAA Transfer Portal  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $USO $TRUMP.X $LMT $RTX $NIGHT.X $MELANIA.X $TTD $VG  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: Why OpenAI could be opening retail stores in 2027",
   "desks": [
     {
       "name": "US Headlines",
       "type": "rss",
       "items": [
         {
-          "title": "US-Israeli attacks targeted Iran\u2019s top leaders as well as suspected chemical weapons sites: Live updates",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
-          "source": "CNN",
-          "when": "Fri 9:04 PM",
-          "ts": 1798855440.0
-        },
-        {
           "title": "Live updates: U.S. and Israel launch major new attack on Iran",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
           "source": "NBC News",
-          "when": "Fri 10:00 PM",
-          "ts": 1798858800.0
+          "when": "Fri 11:13 PM",
+          "ts": 1798863180.0
+        },
+        {
+          "title": "New US-Israeli attacks target Iran\u2019s top leaders and suspected chemical weapons sites: Live updates",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
+          "source": "CNN",
+          "when": "Fri 10:28 PM",
+          "ts": 1798860480.0
         },
         {
           "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
@@ -31,15 +31,15 @@
           "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
           "source": "CBS News",
-          "when": "Fri 10:06 PM",
-          "ts": 1798859160.0
+          "when": "Fri 11:18 PM",
+          "ts": 1798863480.0
         },
         {
-          "title": "U.S. intelligence officials declassify details about Cuba drone program",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQam80Y3RkQ0gzRFNaMEtmSENxQ0g3UV9LODRyTEVZQWhPclVPalhWMG9jeC1ickVSelNfM282SFdHMld4UURIdTA2dUNzVThFVEtlcWs4NGtyZS1IclVKc2NLXzVSdFY2TWtfVWV5djk4MWJfaXRsU3hfQjFpWmVXbDE4dm9OU1JJbmR0dnRocEtxX0lLeUQ3YzdTRktnenlt?oc=5",
-          "source": "CBS News",
-          "when": "Fri 11:03 AM",
-          "ts": 1798819380.0
+          "title": "U.S. and Israel launch major new attacks on Iran",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzdPRXUycHZTUU5aR1RkaUx6bnItemNQNVVQNFRlZmVKdnM5WGUzWXZYSzVMdXJJTk14dmI1TTBFZ3hiNldVYmdLV01ENVQ3MkU1NWktM2ltVy04RnBpWnhDQlNDZV80dmNoZjN6Q3NVMElZeW9aQzFsN2hrOUdWUVc4X0YwM0cycG1wUHBReFVKYnkwNDMwT25rQUlIREl0ODltRDhn?oc=5",
+          "source": "NBC News",
+          "when": "Fri 7:20 PM",
+          "ts": 1798849228.0
         }
       ]
     },
@@ -55,18 +55,18 @@
           "ts": 1798855716.0
         },
         {
-          "title": "Tallahassee streets to be temporarily renamed for Byron Donalds\u2019 inauguration",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjFiWDUwLUEtUlpSWllQaGljU2ZRY0hlckw3YnNxXy16MGgtU0Y0V29Sc3RFdjVuTVJHSDJKdUxvYWR2eXlYUWE4QXF2b0lCdjF2SGJBU3lUYS1PZ3hpQjhLX3NHRTdsYzNud0xpd056SHdkWWZrQzFEOXhCVzFHaFNKaFVnMzE5eWFwV2dkYWNoSzAxMGluSEdOdTJXdjNzSlBj0gG3AUFVX3lxTE8zUUVfcWtfTGhwT1VreG8wRllfR015RmdfalhPRFBkczhxSlhfOTNndExYMi1iSzBfTGRWQUE5Z3RQRU81YjF5dF8tNnNuT2k0dERQUjJzUGpsUVc1N0VIOWdkbWlkSklzaWhzMDA4WndFRmVXZE00TUV4b25aWEZ0TERtWW9hZEt1Rkc2Tjh6WmU3d01tUnpTcmpka24yY0hxWWVPX09mc2ZZLWhvM0J4dTFwSU1tMA?oc=5",
-          "source": "WCTV",
-          "when": "Fri 7:52 PM",
-          "ts": 1798851120.0
-        },
-        {
           "title": "A puppy with a purpose: How a Tallahassee hospital program is comforting young patients",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlBoQV80SVJIX2tpV1MzSXp6cmFZZGNiQ29MSlUtV0F1OWh2RnF6RTYzQzM0dm8yc2V3V1VveFJoYkRhNkhCLVV4STAydXF1U0VUbllRMERrVWJjWjVQLUdtUnB5NWxiUE1RNWtBWUNTMmpIQ1FjUzE1amVHS3k4dHZMZjlmd01vMENrcGZOUk1BSmUzUlhvLUNQalpSaU5mOGhVLVlhclNnNkxDbWkwcGJuTVNGQ1VaeGFfbzdUbXNsX0ZoSEJoYWtDdGdUcXNMQ1E?oc=5",
           "source": "WTXL ABC 27 Tallahassee News",
           "when": "Fri 8:59 PM",
           "ts": 1798855172.0
+        },
+        {
+          "title": "FAMU, FSU stakeholders make up Byron Donalds' transition picks",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1lfbVhVVDJCMWVtSjhNcXBITk4xZlhXOU5UWkhQNmFUX1hVY1JMVlF1b2FkbWJNelVVQUliUk1GYVB1TW1UNXB3YkkwZk1tZzN4SmxsY2t4YmFldjR4U3g1QkQyTVJmUHR3ZFYySjVNRDFCdzB6MDRETmJpQnM5dnV0dXVHTzNlZE02UlJtbnN3aERiYVBVWkJsS1RhWHY4cHhwZlk1bXpvRjV0WlNIcElibDdlMTRZYWYxN0RQYkhuRUQ3TW85QnB5VHpmUQ?oc=5",
+          "source": "Tallahassee Democrat",
+          "when": "Fri 5:04 AM",
+          "ts": 1798797840.0
         },
         {
           "title": "Special meeting called to discuss city attorney",
@@ -76,11 +76,11 @@
           "ts": 1798759140.0
         },
         {
-          "title": "Another longtime exec exiting as Tallahassee City Hall shake-up continues",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVc0M2dGU3pDUVZveVBrME5tY2dVaXZSWW1kMXF0clVrUGtzOWE2UlNraUtPVy1ydmxjcDU2c2Z3akd0VHdSNGIyUzlKYjQ0eWdfemItRGdrYjhSWGxjOGJQZ1lqVzVVdTZMbW9JcHVlY0NjQ0VHTXpHZE9GVF9ZUmNqWl82a3NucHV2azc0cFVOODFxT0tLRHdSejZkZVdVSGhqY0lJVGp2U09ieGlQMUo5N1gxM3ctQy03ckY2QzdkbmJs?oc=5",
-          "source": "Tallahassee Democrat",
-          "when": "Wed 8:12 PM",
-          "ts": 1798679520.0
+          "title": "Immigrant rights advocates plan to protest Byron Donalds' inauguration after his warnings to Tallahassee",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSndueWlUbG9DY0pCckR3Z2piVXRXbWN6QmZ3Z0V0YmpSWi1RaEJMLXhrcFVFNnJMVUxiaC1RVjNDQ3pmN0hzY3pfWUFYanl2TElPQ3AzdGRteDJTcnAzY2doNnRzRUswcS1faUpMOVVESUhpdEhldFF1SUUzWEljbFVORWVyVjdRcERoYnV4WVFTZw?oc=5",
+          "source": "Yahoo",
+          "when": "Fri 5:48 PM",
+          "ts": 1798843703.0
         }
       ]
     },
@@ -89,13 +89,6 @@
       "type": "rss",
       "items": [
         {
-          "title": "Florida State freshman linebacker Noah LaVallee plans to enter the NCAA Transfer Portal",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1VOdUNQTDZ3el8tOHdvX0NYaE91dkl0Q0F1dnpJMS1hTUxVUkVjb1RoenVyMVZEMWNCSXczVHFKQWFyWHhBcVFiSnktMjZmTy14S19mYmxweUtaeHdTOWdZaEpROGhEZEdHM09aMFd0SGx2WWFSbmFlSEhPTmNNaF8zMlFqTnIwZTZZSzlyems3X2FqR2Zxc09helloUmhmOUt5YllnS00wbHlVdWI4?oc=5",
-          "source": "247Sports",
-          "when": "Fri 6:15 PM",
-          "ts": 1798845304.0
-        },
-        {
           "title": "Florida State defensive back Jamari Howard plans to enter the NCAA Transfer Portal",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1A2Q3RjMk5naGxTVlYwYmZXN0VKUFRSSV9xc19YbF9raVI3WC11RXhYRFdPbU1iZGJFaXExZjlJZnRURDBpem91Sjh4cmdra1hYWEEyaUJRaGU1UUw3T0ZLa2RxczNuT1ZjRlVuY1B2YTRJc3M0VWNkdGZQU1dIQ29QeHU0aTN5U3VTOXpId09kem5wdjZQQTJRQmMtSnV2YU1iZE11Y0RxSUdsU0VMXw?oc=5",
           "source": "247Sports",
@@ -103,25 +96,32 @@
           "ts": 1798838404.0
         },
         {
-          "title": "New Transfer Portal Quarterback Could Be Worth a Look for FSU",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0dYendYdUtuZEpOWVdrbkU2MmFtX2I5VldBWkNSUWdYLV8zUW1OWVpoSWRZdFFpVEdGbS1WT0NQTlRQZy1YX3kteDBxRnFtVUFnZ3BEU2ItQ2VTRzF5cDRpanJKNzZkTXY4a0RCVWtGSlNtQ3loNEFYOFE4cUN4QUxHMVpPTjZQNzNJNUdzOFk3TDJFWHJxMl9QUGhrVFZ3UkNNUDZVX3A?oc=5",
+          "title": "Florida State freshman linebacker Noah LaVallee plans to enter the NCAA Transfer Portal",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1VOdUNQTDZ3el8tOHdvX0NYaE91dkl0Q0F1dnpJMS1hTUxVUkVjb1RoenVyMVZEMWNCSXczVHFKQWFyWHhBcVFiSnktMjZmTy14S19mYmxweUtaeHdTOWdZaEpROGhEZEdHM09aMFd0SGx2WWFSbmFlSEhPTmNNaF8zMlFqTnIwZTZZSzlyems3X2FqR2Zxc09helloUmhmOUt5YllnS00wbHlVdWI4?oc=5",
+          "source": "247Sports",
+          "when": "Fri 6:15 PM",
+          "ts": 1798845304.0
+        },
+        {
+          "title": "Florida State Linebacker's Departure Could Trigger Another Roster Loss",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdDZFS3pWenZ4akIyaTdybjh1Wi1FMkpmc1pBSzRKbC1yTEZQN0dxNlFkQTlpV3ktSGh3SWdWS1VVeVI5V3g4UHVSWlptTFJEYUxVOVdsTUI3SmxDZVIzdS1HT0RSVkwya2ZCc1dYSzcwNlhEcTA4dElUSEljOGcxLThmSC1BaE5BZDIyRU1nc0E0RkNlVVk0OUNmNXAwUUFwXzlZMzZDa1ktZTg?oc=5",
           "source": "Yahoo Sports",
-          "when": "Fri 6:00 PM",
-          "ts": 1798844402.0
+          "when": "Fri 6:50 PM",
+          "ts": 1798847452.0
         },
         {
-          "title": "Noles News: FSU gaining momentum with multiple elite 2028 recruits",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOEp2ajhocnI4bUpaVHZEd2JEajZaM2x0U0NYcEFkZ21jYlBoeDlpTDc1QWlxa3Q5V3hXdTJSU1ZVWXhSeVFXYVJjV0ZKeHR4ZnpKNnZJWTNENGdmRmJBVWVDZWVuUDB3NTFpSGtuRGVVNnk2bVBaTHR5aGtqYVhUNTk3TThkN19mOS03TUVSb3dsTVh1Uy1zMVlGck1LSlY5UFhhWUxXMXgyX05oRFFNb3dCZFdJNHQwN1djeWhWU2VUZEhnSDJ5b0xTT09Ia1VyaVFscnRjNENyOXF5dWo4aTNIdVNvTGhHckRBOXc5NA?oc=5",
+          "title": "Roundtable: Analyzing, grading Glenn Schumann\u2019s inaugural FSU coaching staff",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSlYyZnVJMXlRM3U1bWtoX1BDZ1NlbDRKRXJVYzlrXzJrWVlHR0FnQjYzQzN2UnluRm9xRVdueE9PS0V5ek5zZkFzM2daUm9OWkVWTW95ZXk3MTlnd2NQblp6X21Kc3ptTUF4LWZZYmJ1VTVYX29hZllzX2hPMmh1VFRTQ2hxQzRCQUktNENYdDRBWUk5RHlJTm8xUzY1S0M4NmtIaDJIZ0luLWwzSG5yTWtuR084RnR6UkJBTGlMa01uRHViekZfY0JYUzVHeC1uMGJENVJ3WEdoSHo0QzdZVXdQOU04a2ZRZVZ4bXZKQkZxbGppeTBzLVh5MktBelhud3c?oc=5",
           "source": "Tomahawk Nation",
-          "when": "Fri 6:00 AM",
-          "ts": 1798801200.0
+          "when": "Wed 7:00 AM",
+          "ts": 1798632000.0
         },
         {
-          "title": "Portal Possibilities: 3 Offensive Tackles that make sense for FSU",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTl4QWpnQlo1Ym52bFBFMHFlbjdlZHBjUlFxdXdGbXJGbG9RalRiODBWSTA2TS02TkhCUjlpY3hEMkUtaUpKeWdRVGF5MnhHZnhManVMTXpXUW5TaW9YbEpkYTZlNldkY2dNV3hYNUsxa0EySFMzT21uRGFVaUlKTE5FOGFpZE12Ni1idTVRbGtMY0VldmJPVmJraU5EQ1BHTDQ4eXAzZUtoU21sT3BuQ3REeDV6OTdrbzhqTg?oc=5",
-          "source": "On3",
-          "when": "Fri 2:20 PM",
-          "ts": 1798831233.0
+          "title": "Florida State Junior Day Visitors List",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWxfY3ZrZjk3Wkw3bGJCcjEwd1Bud0Z1TExUQUFRb2RGdV84ZnRUc1QxRnh0X1lWdHUtTWF2OElDSXRUX2lHUnVWVDVBZGppMUFyOEtqMXdNakZvTy1wVUdzRDhtRWozbEFjV2NETXg2MDBtOC1jOVd0dlhfN2g0cEc1RWlrOVpidldWWVR1UVdLWGZBTC1oV0hmX29NcWxMdHcxVHpVR29UUUcyTVE?oc=5",
+          "source": "247Sports",
+          "when": "Fri 7:06 AM",
+          "ts": 1798805180.0
         }
       ]
     },
@@ -130,18 +130,18 @@
       "type": "rss",
       "items": [
         {
-          "title": "Syracuse men\u2019s basketball: takeaways from the Orange\u2019s disappointing loss to FSU",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObV96UjNySnZVQkZad3RFdEFoNHliTzZUbnltS0wwOWJkdWU0ek5wcU9yOFRFTlpuTlIxY3A5UW1sVmtnRzhJeXZLLUQxeU5NaklGZS00dkZsTElONjJfUHlkaU4yV1Y4bFdXUkk3MEVzeFZoWHN1ZFBWTUlGZGduVmFsZGdSSzhWNFcyX1ZnWlhfVDlSUWVyNm8yRmNkNUFQSk9nQjFXR2V1d2ZKODNsdXdMVEtqSmZCNEgzSjFmdHRIWDh4dERmeE81cnFUcERRLXRpQzRkRi02WVk1T19rQ3cxdVF1bjlhalVr?oc=5",
-          "source": "Troy Nunes Is An Absolute Magician",
-          "when": "Wed 9:22 AM",
-          "ts": 1798640547.0
+          "title": "Syracuse basketball got an early ACC reality check against Florida State | Axe",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnhadVpJUmxJSUdoTGFtbDVsWTBfN0FuOGx4bkJYUHR6WTl6WXFGdjc4N2NOcjFaR3pHeU0wZWwxNUg4TG1XU3pabDBmcDV0NFQ2aDJoTzFUMDI4dWFiWHktYnBJbHc1VTNubmxXU3lFck0zWlZ0bXJGdE56RE5aMko4WWJ2SV9WYjlCYzNIOHFCQnAwN21oTmd1Mk5LSHdiZ1VORWlGenMxMEIwUlJuT3kweWxKNjI4UnVaMW9BNTRxLVM1OW5CQlJ1Yw?oc=5",
+          "source": "Syracuse.com",
+          "when": "Wed 6:00 AM",
+          "ts": 1798628400.0
         },
         {
-          "title": "What the Box Score Won't Tell You From FSU Basketball's Massive Win Over Syracuse",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX2M2cTFadlBOWDhkX3BBQnM0YTM0UEFkRVZSZkRRdjIxaXVIb0pWcjFac0l2ZVdqYUdiSTJNZjhKOFc3ZzFPUlk2OFZWLURpVDFkR2tleFpxNHk4ZVEyb0x2Umw1WjFmU3RRanI0bmhzZU1hZENzU3ROaklhZGNPZ3E0TkU5MWJHalF1SHhXWEQ5WDZTSEl3WFY0UXJhaS0wNlhmOE1wS3VrNG1faWlhMXJ2bzFZMlFBVG1hS2pudHBPX0JycDRBVjdFZXF4a2JNYS0xVFFHa1AzeW9fN3huUmlkODRXak00U0xV?oc=5",
-          "source": "Sports Illustrated",
-          "when": "Tue 8:24 PM",
-          "ts": 1798593880.0
+          "title": "Syracuse men\u2019s basketball: game thread vs Florida State",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkU3UnVxYVlacy15TjNCbkFFTmNXdktuM1IyV3lGeS1ndTRoaFZkLTQyQWFZRmg0QnkyTzVUWjBLMVBIVm1ENk0yT3pOX25QUk5DRlZXQUV4Ykg4WFBJTElBZ3hoLWpFcjlrVUlBTUtoWG5aRHFUZlRXUGpwcHZBSUx1WVMycjBCWHpKczZIVmc2ZVljcllCUXZzbmR6UXhVOFRlcGN4dVV5eURuZ3ZFU2k2NGVHQnVrNHVlaUd4RDc2cXFST1RLVGU4UQ?oc=5",
+          "source": "Troy Nunes Is An Absolute Magician",
+          "when": "Tue 5:00 PM",
+          "ts": 1798581600.0
         },
         {
           "title": "Florida State basketball vs. Syracuse: Preview, how to watch, game thread",
@@ -151,18 +151,18 @@
           "ts": 1798570800.0
         },
         {
-          "title": "Florida State Stifles Syracuse to Win ACC Opener",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbEJENzJta3p4NV9TV3RRMzRwMFdSbUgtNkNLX3p0Y3ZZNVJWT2RPVE1vTU9zN3VHeWVrRXNLS0tHOFZwRUplNk1kMWluUHl5dFoxUHJWcVRVNGQyWk5vem0xQjFINDFxdVhGS1Brcy1fMjVBdmlvQzNjZnFqUlAteHhoOGpZT04xelNGTzZfelJWZXQ3ZWZIRXZ1aGw0U1hQczk0?oc=5",
-          "source": "Seminoles.com",
-          "when": "Tue 9:59 PM",
-          "ts": 1798599586.0
+          "title": "Kam Taylor scores 30 to lead short-handed Seminoles past Syracuse, 67-53",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNFNkMkRqUWhPYlRmNk9Sel82RkJ3dGpxSnN4WFM1eDd4ODdOeXBLcDNBUXdLdTlWNEN0Q2tPdVR6dUNFTEhaTnFLMVIySDhaZnBXbllnYjlXSGdEQVU4UDlfQ0gzOFpEMjI0cTlwUEZZa1pKUmJGcXB1ZGNhUUFEQm9uNmRjM0loNkllVVhHWlk2ODdyZEMzVGNxeHFxUUthUTA5UzVYNENfMlIxVVRPTFZZeXJVeURlZnlGeGNEdWs1NGowWVE?oc=5",
+          "source": "On3",
+          "when": "Tue 11:58 PM",
+          "ts": 1798606716.0
         },
         {
-          "title": "Tarleton State Men's Basketball set to open New Year against North Florida",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFJUdy1pVzhVZkVBMU4yaXAyTEdUdmpMRGd1eFlkZi1uSjhHUUhkLTNnQ0FxU1V2eW1pMThxeEtiaUxiRTBvRlAxVzRFSWZmcXZ1VnhMSERCbFY0MGI1S015SEhyUWo5Vjl6b001YWhUUnczZnUzSWRYT21LMkRBc2t1X0QwNzMtQlItMlVfWlFuUXBkRmI0MjdFa3NiOW43NkowcFNtbjluaEtYVmp4Tk9NRlJ5NDZBT1N3?oc=5",
-          "source": "Tarleton State University Athletics",
-          "when": "Fri 1:07 PM",
-          "ts": 1798826851.0
+          "title": "Syracuse drops ACC opener to FSU 67-53, snaps 9-game win streak",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUi1TVjY4cWRkT0Z6WUNNR3NGcElVUTRDLWxXSHdUVm1LdHNHSFZPNklzTXFzN0ozU2FyaUtPNTdTVC1CTzB5ZzB1ZlpxeVlBb083SjJDRExkenRnZkVYZVA1cVN5bVdzQ3VESDBkSzNDd2NzVUJ3YldleEZIUzNqVQ?oc=5",
+          "source": "The Daily Orange",
+          "when": "Tue 8:22 PM",
+          "ts": 1798593733.0
         }
       ]
     },
@@ -212,6 +212,27 @@
       "type": "rss",
       "items": [
         {
+          "title": "Week 17 Friday Injury Report: Three ruled out for Seahawks",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZi1WT3dub3hLY2xPMUtTbFFtNUYwanpVemZNZzJPeU1TYTd4TE5ZbVdDQTJyN3ExSTRVV3hGSldYZEpqdnhLRGVKYll5czBxaG5MQ01Sc0tkR3lOV1B4SEhXQzJPUERDdVFZb1FZVzd3bDZEV0UyZlg3WjlzM3F1S0VpdXU3dG1MNXVIUG1oeTE?oc=5",
+          "source": "Carolina Panthers",
+          "when": "Fri 4:07 PM",
+          "ts": 1798837658.0
+        },
+        {
+          "title": "Week 17 Thursday Injury Report: Darren Waller held out on Thursday",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGRIbWNaMDhPQTBYSmZmNlZFcmpvMElvZDFQR0Fic0M5RlNiUktJVGNMdlMwUHIwcmhlb1hWVVFISl9rTVVJd0x1dHdkZTJvYjFEbkRyYllyY0NXQlVoM0d5SU1BVUt1emVvZE14UThlS3dyc2FXeVlSa2k4SXNDYTZDM3piblJCVEF3aE8tdWR1NW9lS3lIejJ5OA?oc=5",
+          "source": "Carolina Panthers",
+          "when": "Thu 6:47 PM",
+          "ts": 1798760853.0
+        },
+        {
+          "title": "Ikem Ekwonu Faces a Difficult Return at Left Guard",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0cwcE8xdS03cFZFWEJUSWI4RVgyME1SNDJ6MG03QmpsaU55dTVCTU5vSTUxOHpmWFZjdmZRd2N0bGdFTnE2MXFucEJuU1lwY3RfSHBMd0QydVBDWVl6SGh3YzVDUXAwcl9zLWdYQXI3c2RyQ3hRRW9UdmVENzF5RU5hZm16UExoUXQ5bVIyclhXZjg?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Fri 8:49 PM",
+          "ts": 1798854540.0
+        },
+        {
           "title": "5 Burning Questions Ahead of Seahawks vs. Panthers in Week 17",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2VDa1N2aTB4Z0liUng3dUhiR2x4bVRKRXNKWGl4V1pYdmFYbkFzNlNubDluaU1wYWZ6cTJCMXQtNGhlY1dtS0Y3TjhUenJibzZvRXNkN00wSFNYR0QwOUdPLUNReG04LVBxVEt5MVUtamtYb2lneGMxLU1qcjNqVXhiYkVVdnhGVnV2ZmlITFVGTGVPRkhVNGNkMnlwUQ?oc=5",
           "source": "Sports Illustrated",
@@ -224,27 +245,6 @@
           "source": "ESPN",
           "when": "Thu 9:07 PM",
           "ts": 1778807261.0
-        },
-        {
-          "title": "The Carolina Panthers should have the courage to do something this offseason that several NFL franchises probably wish they'd done in hindsight",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVZmdUdMdUxGRDRwUzEyY0I1Sl9TVmsxNEthYmEtVXhROF9aQ0l4RnBZQS1nQWFtd09FdkFUZDdnVmNnaE9WWjYxb2Q2T2tGdmh4dldwLThOeF84NlhRZ2ZsR1NRMW1WWGlnU3A0Wmt5bWRWWDBxa3ltWjA4RzlGbEFDcUJoMDN1MnY4NVZTLTBRdEhsWDJJakFtLTFBX28?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Fri 12:04 PM",
-          "ts": 1798823096.0
-        },
-        {
-          "title": "Former Panther Brentson Buckner takes job as assistant coach at Clemson. What we know",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQdEJodnI2ZGRRUmZveXFJemNuOFhpOFpKYzZTZjB2dmRxY1pxbU10cW9EU3ZJZVNpbjZ1bC1xaDI5R3NuYzloaWpOSFM1MWhzZnlLUEVtcC1hdmNqYW5lbVJ5VU5TNkxUSjBfSnFxMVhMNm40TWc3RVl30gF6QVVfeXFMTlZaZGtLajVUamlmUTZTb215Q25PXzRyUWVsekVsYVhJaU1xaHk5TjZjZHNDY2JDMVNsbjNkd2pvdG5COTZQQ3lWTTIxd0p6VDlqNnR3QTNtTHc5U2R3OVZTODM2RHVCcnpMTTlNTWVfSzIxeUJvRWtlVGc?oc=5",
-          "source": "Charlotte Observer",
-          "when": "Fri 8:18 PM",
-          "ts": 1798852680.0
-        },
-        {
-          "title": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzhuMEhPdV9lVVkzVWxIZE10QUw5QXgxMmo3NFV3NVpNamhndG9jWjhJNkZweDBkRjNibnc5b296WThUZVVhbWFxYVV2Y1JzQ0plMmUyM0g4MV9CT1RLS0JVaUtZY1Q3alRlYXlTX1BPa2tMUERVV214ZkJWclZ5aWNpU2hLRk41ZzJvQzhJanJ0MzRHUzFrOGVSTkZoN3FIdWNGY1p4SHRJVUV1dVpXMW5MVXR3R3U4SVlqbWlsUTUtMTBsNXpUVzBUSldsd2UzZW9vTE1WLTk?oc=5",
-          "source": "Behind the Steel Curtain",
-          "when": "Fri 12:00 PM",
-          "ts": 1798822800.0
         }
       ]
     },
@@ -274,18 +274,18 @@
           "ts": 1798855500.0
         },
         {
-          "title": "3 Matchups the Cavaliers Must Win to Get Revenge Against the Hornets",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGFIWFJ6S1I4Mm9zT1hSTE04Yl8yUG5wblNCZnZiZlJXeFlja0l0TXVjV3JXSTQ5cXdacnAxRUljSXZIc3g2QkNsc0owOVNzd1E4d0pmZ0FndFlMR0stMzdfZlM4YVJtN0dRS2NQTFhpYnZHbFBoMTB6RHgyZWJQUzgzY3pFSml3cHc?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Fri 4:48 PM",
-          "ts": 1798840100.0
+          "title": "Hawks 111-97 Hornets (Nov 20, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FOGxlUC00M1VQMDhvY0pmZGlkcXMwZkx0YlhrM1R1UWkyNTdtU3NCSE9XeEtaTnVWODBIZWZRbnlmbDlva1d4Qm5WMkVCY09tOEg1X0R0TUdRcElVVC1EdGctenkwc0gyZTB0UkVxYw?oc=5",
+          "source": "ESPN",
+          "when": "Thu 4:32 PM",
+          "ts": 1786653143.0
         },
         {
-          "title": "Spurs vs Hornets Predictions, Odds, NBA Picks: Charlotte\u2019s Recipe For An Upset",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmlLUjg2Ym1kTm53Q1ZyWjBKaC1NX1BiU3JxdlFRNWtOZHNjRU5pZnZYelVOUWpTcGMzWVZ1OHcxT3RqQ3doQV9TcGJXaUJHUHc0OWswcVdINzV6dDFjWHhEZ2hhUzdRSk1HbU5MLTB5bUhwUjRZQ3J0amFHNlpDR2pwNDNFSGdiNElYWXJNN28zejBpaHZnMmIwR25kTjBHTmZ0RnlNaTlpR19NYXFSd2xpRnlVZkIweVE?oc=5",
-          "source": "Action Network",
-          "when": "Thu 11:39 AM",
-          "ts": 1798735140.0
+          "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
+          "source": "Al Jazeera",
+          "when": "Fri 8:22 AM",
+          "ts": 1798809734.0
         }
       ]
     },
@@ -382,18 +382,18 @@
           "ts": 1798756200.0
         },
         {
-          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFF5SUhQdDVUYTVFSHJwemFqa3NSTkptMVhkSmlsMWF0elJ2aURHZnNBZE5LWUR6ajV0LWZ3M3Vzb1BmZ2dqX2NNODBxekJ6ZVBnRGlibXotczJZUmlKU1RkQktPMXB3a3FCX2NjMTlSdDJfTVdQUjQtUGVUOWd2bDFocUQxUjF3T01abmpUbnZzU3BDNWNOOURXZENuanpVdmFR?oc=5",
-          "source": "Yahoo Finance",
-          "when": "Fri 8:53 PM",
-          "ts": 1798854818.0
+          "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQjdqaEpSSDUzYXZSblhXRmFqMGkwd3RHLXB3RU5qR0JUWUt5bnVoRVlYcXY1Q0M3MlJqc2ZMY3RDSTIwQUR1UTlWelhZaDRzZ1VCVW9VbVBfQ01tZkxyMV9uOE50ZHpKVkR4bmM4TEIwZ0htUVFhTDdjSW5GMk5qMzlYRHpjOGNMY1RxY2Y5WUtySHdWcXJjdTNSZklsc0FXTnp6SzVqWElpeEJfMWFTV1d0X0hVemZCUmFHczg3bnpmWWlwYmNYZTRKX1VJUGFRYXYxNGhFMkZ4RTNfUXh4cWJ2RzdNdmMyU0tCUDdFN21sUQ?oc=5",
+          "source": "The Motley Fool",
+          "when": "Fri 11:12 PM",
+          "ts": 1798863120.0
         },
         {
-          "title": "Why Police Keep Buying More From Axon",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZHdpNm5DUW1mMUg2bGtabXRmcF9MQUJoRVdRUXN4ZERoNUxRMlg4Mzh4c2hrYUlydldNR1RfUDBJNUJlb0tsZGw4OXVWRmNQMzljcThXOGpQY0RlQUZnaEhFelg0UmRna1I3d2lyVXp4MVppX0t2cXE2S3dOcGNfOEJ4ck5QNFk?oc=5",
-          "source": "The Motley Fool",
-          "when": "Fri 9:16 PM",
-          "ts": 1798856160.0
+          "title": "Triple Flag Precious Metals (TSX:TFPM) Stock May Be 41% Undervalued On Cash Flow",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXZzQmxFbm13Y0MtWGVxM1V1SkdHMmxXMnUwNDdJQ1BwUGRsUXVuTmQ0OWZGRDc2MHVLOEExblktUkNac1VrcUVoTmRiNXdZRHJWTFlhSzJFZnBHQlBGSGN4dkNIaWY2ZW5OWl9KQTNCMUU2QUZGdGVWUUxnaHNuc0VQTWRYZmlYYnNjOC1CVWY3a3dxT3dFMTR4MVI?oc=5",
+          "source": "Yahoo Finance",
+          "when": "Fri 10:11 PM",
+          "ts": 1798859460.0
         }
       ]
     },
@@ -401,6 +401,14 @@
       "name": "AI Model Headlines",
       "type": "merged",
       "items": [
+        {
+          "title": "Why OpenAI could be opening retail stores in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGtueVkzV2lRTWxwXzh5QmQwQUNUNS1GcWRCUng3YTlsNFg2a1phVFVKMFAxcUFfQnBNZlRTYVc0RlJZbDdjTlc4bzZveDlWNGduSG1SSVhQWnM3MkgtY0IxNnRYZlQ0WE5HaTBRN2c0VmFUMTQ1WncyQ1F6V2ZzaWdxS0pEMmpW?oc=5",
+          "source": "Yahoo Tech",
+          "when": "Fri 8:59 PM",
+          "ts": 1798855140.0,
+          "label": "OpenAI"
+        },
         {
           "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUtUcUVoSXFsbUx2bmo0NFc1cHl1Y2VxQ1QtaVZvVHMzUjF4MGZIVWxTd0tram1NWWY5Z1UycHNYeUY0bTQzT29IMXAxbUpsSVJfZnA5eEVXNmtkb3pxcUNzTDdvNFZhSzFERjhxbnRaVFhOZk1xQmVITEFoalVUYzhFM3JPcWFOTDFNVjFQLUhTdk1IN09kcDBMLXRWNGxjUkJrRjdPd2FhRHU1d1Z3Q3hHM1hra210MENxY2dXNm5VS1lOWU85cUx2YUVQTUFyMzdZNkdKREE5aFctS01jSmdGNmk1UdIB6wFBVV95cUxPMkR3NktNZVMzS3plazY5a3VhVWpRWkhoYjdwQXlBWjJXRVAwdGdaTDdjRkY1eHk5dnNTYV9KbC1oaHBvenJTZDlTQnJSYmEtZHJ4Z0dnSmRRS1IyRm5MeVp6N2NkRnNncklXTkJlcFBCNU5CV0k4WmlxbkZoRzNQMS1hamwwZFZvZW9HM0R5T2R6eVdiVUpMVWlSWlk2ZFJ2NFVkMTVScWxmanVCQm9WcS1WYmxHSVBOR0puajV5Vm5nV2RCOUl1cVhHQ2kxQnNTU3ZjdGt6OGNEN1FabV85WjdCODU1S2xKY3g4?oc=5",
@@ -429,17 +437,9 @@
           "title": "Anthropic's data scandal grows as more tracking tools surface",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
           "source": "Axios",
-          "when": "Fri 6:41 AM",
-          "ts": 1798803700.0,
+          "when": "Fri 6:36 AM",
+          "ts": 1798803405.0,
           "label": "Claude"
-        },
-        {
-          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
-          "source": "CNBC",
-          "when": "Fri 6:00 AM",
-          "ts": 1798801201.0,
-          "label": "OpenAI"
         }
       ]
     }
@@ -506,7 +506,7 @@
       "watchlist_count": 18997
     }
   ],
-  "stocktwits_status": "ok",
+  "stocktwits_status": "FAILED: HTTPError: 403 Client Error: Forbidden for url: https://api.stocktwits.com/api/2/trending/symbols.json",
   "feed_report": {
     "US Headlines": {
       "count": 5,
@@ -537,8 +537,8 @@
       "status": "ok"
     },
     "Trending StockTwits Stocks": {
-      "count": 12,
-      "status": "ok"
+      "count": 0,
+      "status": "FAILED: HTTPError: 403 Client Error: Forbidden for url: https://api.stocktwits.com/api/2/trending/symbols.json"
     },
     "Stock Market Headlines": {
       "count": 5,
