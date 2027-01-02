@@ -1,6 +1,6 @@
 {
-  "generated": "Saturday, January 2, 2027 \u00b7 3:29 AM ET",
-  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: \u2018Didn\u2019t anticipate it\u2019: Tallahassee\u2019s first baby of 2027 born in same hospital as her mother  \u2022  FSU FOOTBALL: Florida State freshman offensive lineman Nikau Hepi shares plans to enter the NCAA Transfer Portal  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Injury Report: Seahawks at Panthers  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $ZEC.X $XLE $ICP.X $HBAR.X $PL $USO $GBTC $AAOI  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+  "generated": "Saturday, January 2, 2027 \u00b7 4:14 AM ET",
+  "ticker": "US HEADLINES: Live updates: U.S. and Israel launch major new attack on Iran  \u2022  TALLAHASSEE LOCAL NEWS: \u2018Didn\u2019t anticipate it\u2019: Tallahassee\u2019s first baby of 2027 born in same hospital as her mother  \u2022  FSU FOOTBALL: Noles News: FSU gaining momentum with multiple elite 2028 recruits  \u2022  FSU MEN'S BASKETBALL: Syracuse basketball got an early ACC reality check against Florida State | Axe  \u2022  FSU BASEBALL: Florida State Baseball\u2019s 2027 Schedule Unveiled - Florida State University  \u2022  CAROLINA PANTHERS: Week 17 Friday Injury Report: Three ruled out for Seahawks  \u2022  CHARLOTTE HORNETS: Brandon Miller takes leadership role with surging Charlotte Hornets  \u2022  TRENDING: $ETC.X $ZEC.X $USO $AGNC $AG $ICP.X $TAO.X $EXK  \u2022  STOCK MARKET HEADLINES: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%  \u2022  AI MODEL HEADLINES: Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
   "desks": [
     {
       "name": "US Headlines",
@@ -10,15 +10,15 @@
           "title": "Live updates: U.S. and Israel launch major new attack on Iran",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHJBRHlOTGhmZTN5LUhpRVpORk9IZzVZeWZXUTFxRjVMMXBubThCTWhEUG5kVUl3Sk5tVWh5aElaeHpGOFBJekFTRkdmNEVoV3RSNm5FU3g1YUY5cXVoNm5ZX20tNG1rN3htRWlZVDZsa0w4S2YxV0l5WGFPZG40OFpheWdPVDJvZUxiVV81dEUyUkgwMDZDcVdhdG1oUEVVYkcwNUZMR3VORmRxLTlZTVpoRGpCOTRsR1ByNktVSDBZRldtZkE?oc=5",
           "source": "NBC News",
-          "when": "Sat 3:22 AM",
-          "ts": 1798878164.0
+          "when": "Sat 4:11 AM",
+          "ts": 1798881105.0
         },
         {
           "title": "New US-Israeli attacks target Iran\u2019s top leaders and suspected chemical weapons sites: Live updates",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5",
           "source": "CNN",
-          "when": "Sat 3:06 AM",
-          "ts": 1798877160.0
+          "when": "Sat 3:49 AM",
+          "ts": 1798879792.0
         },
         {
           "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
@@ -31,8 +31,8 @@
           "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
           "source": "CBS News",
-          "when": "Sat 3:07 AM",
-          "ts": 1798877220.0
+          "when": "Sat 3:55 AM",
+          "ts": 1798880100.0
         },
         {
           "title": "U.S. and Israel launch major new attacks on Iran",
@@ -89,27 +89,6 @@
       "type": "rss",
       "items": [
         {
-          "title": "Florida State freshman offensive lineman Nikau Hepi shares plans to enter the NCAA Transfer Portal",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUkUxcl9lR2hfV2hFTUVKTTZOYU9DYS1LMDlTTmlDQU5pMjFUWUNsbHZic0g5UnZtWEpNRnlwRGlZWXJSNnNaZEVwSGdRQkprN1JZUXVTMENscEhCSTFGWG5tTXY3MEI5MGZWQWVtakJ2Mk1sUzZCOTRCY0NZZGZVSVVRUElfZTBrN0t0azFrRk9rNzZyMGFObTgtSXN3UUxzUHM1Mg?oc=5",
-          "source": "247Sports",
-          "when": "Fri 9:31 PM",
-          "ts": 1798857098.0
-        },
-        {
-          "title": "Florida State Linebacker's Departure Could Trigger Another Roster Loss",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdDZFS3pWenZ4akIyaTdybjh1Wi1FMkpmc1pBSzRKbC1yTEZQN0dxNlFkQTlpV3ktSGh3SWdWS1VVeVI5V3g4UHVSWlptTFJEYUxVOVdsTUI3SmxDZVIzdS1HT0RSVkwya2ZCc1dYSzcwNlhEcTA4dElUSEljOGcxLThmSC1BaE5BZDIyRU1nc0E0RkNlVVk0OUNmNXAwUUFwXzlZMzZDa1ktZTg?oc=5",
-          "source": "Yahoo Sports",
-          "when": "Fri 6:50 PM",
-          "ts": 1798847452.0
-        },
-        {
-          "title": "FSU center Chavez \u201cSandman\u201d Thompson plans to enter transfer portal",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVhGbVV6SlNNbWI5UGJTcExhZ1lVZzg0MC1NdHI2SmF5U1RWVVFwT0lLdmdxclVzaVd6LWVzcmJCOTJxSlU5Wm1SUGxpQUstVVk2ZHV1MkJMb0FCTmhHQmkySWZUdjdWamYwUmFvV1ZPRWhZVHBtS3FLaGttQ2lOU3ZsRnpKcnZTZGJvZkF3MUI3eFVjV0hEZHIyQTc5YWE3V1lzOHNuQXhvZFc4VVcyU2JkbGM2U2FTLWZ5VjdB?oc=5",
-          "source": "Tomahawk Nation",
-          "when": "Wed 6:48 PM",
-          "ts": 1798674490.0
-        },
-        {
           "title": "Noles News: FSU gaining momentum with multiple elite 2028 recruits",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOEp2ajhocnI4bUpaVHZEd2JEajZaM2x0U0NYcEFkZ21jYlBoeDlpTDc1QWlxa3Q5V3hXdTJSU1ZVWXhSeVFXYVJjV0ZKeHR4ZnpKNnZJWTNENGdmRmJBVWVDZWVuUDB3NTFpSGtuRGVVNnk2bVBaTHR5aGtqYVhUNTk3TThkN19mOS03TUVSb3dsTVh1Uy1zMVlGck1LSlY5UFhhWUxXMXgyX05oRFFNb3dCZFdJNHQwN1djeWhWU2VUZEhnSDJ5b0xTT09Ia1VyaVFscnRjNENyOXF5dWo4aTNIdVNvTGhHckRBOXc5NA?oc=5",
           "source": "Tomahawk Nation",
@@ -117,11 +96,32 @@
           "ts": 1798801200.0
         },
         {
+          "title": "Ohio State Losing National Title-Winning Coach to FSU",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnFYOUNPU0ZmaXJtMkNwZ2VQTnpoM3g5aVoyMXpPbkFfeHFVRk1lXzhGc0plUjFER0UzUDBwdmhGVXlLcnhrTXo4U1NJYUYzLTdQUEVPSVNOQkw4M2NNVjBwOG0yYWpyTzBYUWw2ZDM1eXlPOUVwVlNfYi1FdEMtMDRpMDcycGhFZXdnUlhUZUdiYlFGUTVKOVozWGs5ZDg?oc=5",
+          "source": "Yahoo Sports",
+          "when": "Thu 5:44 PM",
+          "ts": 1798757046.0
+        },
+        {
+          "title": "Florida State defensive back Jamari Howard plans to enter the NCAA Transfer Portal",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1A2Q3RjMk5naGxTVlYwYmZXN0VKUFRSSV9xc19YbF9raVI3WC11RXhYRFdPbU1iZGJFaXExZjlJZnRURDBpem91Sjh4cmdra1hYWEEyaUJRaGU1UUw3T0ZLa2RxczNuT1ZjRlVuY1B2YTRJc3M0VWNkdGZQU1dIQ29QeHU0aTN5U3VTOXpId09kem5wdjZQQTJRQmMtSnV2YU1iZE11Y0RxSUdsU0VMXw?oc=5",
+          "source": "247Sports",
+          "when": "Fri 4:20 PM",
+          "ts": 1798838404.0
+        },
+        {
           "title": "Portal Possibilities: 3 Offensive Tackles that make sense for FSU",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTl4QWpnQlo1Ym52bFBFMHFlbjdlZHBjUlFxdXdGbXJGbG9RalRiODBWSTA2TS02TkhCUjlpY3hEMkUtaUpKeWdRVGF5MnhHZnhManVMTXpXUW5TaW9YbEpkYTZlNldkY2dNV3hYNUsxa0EySFMzT21uRGFVaUlKTE5FOGFpZE12Ni1idTVRbGtMY0VldmJPVmJraU5EQ1BHTDQ4eXAzZUtoU21sT3BuQ3REeDV6OTdrbzhqTg?oc=5",
           "source": "On3",
           "when": "Fri 2:20 PM",
           "ts": 1798831233.0
+        },
+        {
+          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY202dUNYLUdLbUd0QmJ5NlY2VzFuTnExaXFPaEdVQ1FVUmQzZWFQT3ktQ2M5aHBXTm0xSXhCV0xQODRBX1lveFhtZk1aX1BHQ3JvSWNsQXJkTk0yN0lWVWliMzF2Z2swRUhKdVZ3bGNrM3RCejBmSFdNUlVZS1kxRTB5MXRRdnc?oc=5",
+          "source": "ESPN",
+          "when": "Wed 2:07 PM",
+          "ts": 1769022445.0
         }
       ]
     },
@@ -212,11 +212,11 @@
       "type": "rss",
       "items": [
         {
-          "title": "Week 17 Injury Report: Seahawks at Panthers",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanBHSVByaW5OaXpib0ltQURKb3BaTmE0b2pldnF1clB6dkJNRGczd0ozMWJndlFmeXNfOUh4ZHRDb2dtLVpNM2NCczB3alIzdHU3YW94SWlTVGl1bHp3a25wclpFUkFWeGdHMDh4UUdUWkNRSzRRRkloT0xVV29KY3ZfUVo?oc=5",
-          "source": "Seattle Seahawks",
-          "when": "Fri 3:36 PM",
-          "ts": 1798835792.0
+          "title": "Week 17 Friday Injury Report: Three ruled out for Seahawks",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZi1WT3dub3hLY2xPMUtTbFFtNUYwanpVemZNZzJPeU1TYTd4TE5ZbVdDQTJyN3ExSTRVV3hGSldYZEpqdnhLRGVKYll5czBxaG5MQ01Sc0tkR3lOV1B4SEhXQzJPUERDdVFZb1FZVzd3bDZEV0UyZlg3WjlzM3F1S0VpdXU3dG1MNXVIUG1oeTE?oc=5",
+          "source": "Carolina Panthers",
+          "when": "Sat 1:27 AM",
+          "ts": 1798871265.0
         },
         {
           "title": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
@@ -267,13 +267,6 @@
           "ts": 1798837544.0
         },
         {
-          "title": "Cleveland Cavaliers vs Charlotte Hornets Prediction, Picks & Odds | NBA Saturday",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFBZX2xsclRtMDUwMFFpaU9YR0FSOWdaaDBTY25PZ0V5OXNqcjd2NWR3d0ExaTJSWlJ2UC12UUVRUHk5TVRNeThrQVpnemRDdTZiWEdqdjRMbVpHVGZjd3NXNjlXaGJsRV9CZC1aeHpFTDlFeXhmZXdYNUcyMnZ0RExWR05LZmFMMkJGU3RfLUViaDR6VlI1QUcyOGh1SjNibmZ4MklEaFRnWjYzQ2doRHhNaU9ITkF3WG8w?oc=5",
-          "source": "Sportsgambler",
-          "when": "Fri 11:24 PM",
-          "ts": 1798863853.0
-        },
-        {
           "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
           "source": "Al Jazeera",
@@ -286,6 +279,13 @@
           "source": "NBA.com",
           "when": "Tue 7:15 PM",
           "ts": 1798589730.0
+        },
+        {
+          "title": "Wemby, Muggsy Bogues Pose for Photo Showcasing Wild Height Difference After Spurs-Hornets",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkpEenFRTWtRSEpuZ0ttYnlVeGZOVGZrQm9KT05aNmhHOHpDLXFVV0dtYzVZc2E3eDJjYWdJWWlFbXRSTzJkTFNJYjhpUnRpWTJ6WkJHTkpVcTQxVXU1dHVBODhZOVBnZTJLN20zdVVHOVdmYkpNVXNmNjVxVDhVMFlVSUdjS3c1V09uMDRianh6UWtmd2pjY3ZwQU54TmRKeVZmRWlnYWRHUk9Pb1RXTU01U201Y1ZuWDJEUWhSa0JYUS1nWVNfSw?oc=5",
+          "source": "Bleacher Report",
+          "when": "Thu 4:48 PM",
+          "ts": 1798753683.0
         }
       ]
     },
@@ -295,14 +295,29 @@
       "items": [],
       "symbols": [
         {
-          "symbol": "ZEC.X",
-          "title": "Zcash",
-          "watchlist_count": 13652
+          "symbol": "ETC.X",
+          "title": "Ethereum Classic",
+          "watchlist_count": 47642
         },
         {
-          "symbol": "XLE",
-          "title": "Energy Select Sector SPDR Fund",
-          "watchlist_count": 24968
+          "symbol": "ZEC.X",
+          "title": "Zcash",
+          "watchlist_count": 13655
+        },
+        {
+          "symbol": "USO",
+          "title": "United States Oil Fund",
+          "watchlist_count": 75907
+        },
+        {
+          "symbol": "AGNC",
+          "title": "AGNC Investment Corp",
+          "watchlist_count": 13140
+        },
+        {
+          "symbol": "AG",
+          "title": "First Majestic Silver Corporation",
+          "watchlist_count": 20076
         },
         {
           "symbol": "ICP.X",
@@ -310,49 +325,34 @@
           "watchlist_count": 12399
         },
         {
-          "symbol": "HBAR.X",
-          "title": "Hedera",
-          "watchlist_count": 36399
-        },
-        {
-          "symbol": "PL",
-          "title": "Planet Labs PBC",
-          "watchlist_count": 16700
-        },
-        {
-          "symbol": "USO",
-          "title": "United States Oil Fund",
-          "watchlist_count": 75905
-        },
-        {
-          "symbol": "GBTC",
-          "title": "Grayscale Bitcoin Trust",
-          "watchlist_count": 45707
-        },
-        {
-          "symbol": "AAOI",
-          "title": "Applied Optoelectronics Inc",
-          "watchlist_count": 27791
-        },
-        {
-          "symbol": "AAL",
-          "title": "American Airlines Group Inc",
-          "watchlist_count": 109848
-        },
-        {
-          "symbol": "APLD",
-          "title": "Applied Digital Corporation",
-          "watchlist_count": 49123
-        },
-        {
-          "symbol": "MELANIA.X",
-          "title": "Official Melania Meme",
-          "watchlist_count": 3752
-        },
-        {
           "symbol": "TAO.X",
           "title": "Bittensor",
           "watchlist_count": 3251
+        },
+        {
+          "symbol": "EXK",
+          "title": "Endeavour Silver Corp.",
+          "watchlist_count": 5648
+        },
+        {
+          "symbol": "RBRK",
+          "title": "Rubrik Inc. - Class A",
+          "watchlist_count": 7290
+        },
+        {
+          "symbol": "SOXS",
+          "title": "Direxion Daily Semiconductor Bear 3X ETF",
+          "watchlist_count": 19994
+        },
+        {
+          "symbol": "CIFR",
+          "title": "Cipher Digital Inc.",
+          "watchlist_count": 24866
+        },
+        {
+          "symbol": "BA",
+          "title": "Boeing Co",
+          "watchlist_count": 198313
         }
       ]
     },
@@ -382,18 +382,18 @@
           "ts": 1798756200.0
         },
         {
-          "title": "Sandisk's Nearly $94 Billion in Contracted Revenue Could Signal a New Era for Memory Stocks",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXNsdml6WVlQbzZkbER4SFdxakdtb2drTEt2SmhZNjFXTDMtS05fenA3bHpKdmRLVmtXUWV1NFlxZmo4ZEJ2bGs3ZDVDSUZGWkl6bzZ4RUNzWENpenZBZGVheXBGeTFDTHBjcC1YdUZiTXhvQ0tkdVlYaE96ZjRtWVR0TTRLeDVKY3FreWg4cnJLdVhzOGdyeHRaNktKbFkyeGpPelFUOS13VG14Y28xeFRGOWNEcmhqdTNVYWcxVmR0VTJkcG16U1IwNjNUNVpyUXc?oc=5",
+          "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHNvZzB4TUFIMl9uM3RYLTloNFZSOVpVXzJuNEVkSTBRNThXVmJTRGtFcUpBT2FaSUdSQTJqSnVKY0gybm1yZmxpNWI5UDRCRXY0X093Q1hfRWVwUWxPenhqdW9OMXdYc2Y4M05ENHhEeGVjQmF2blFfdVpqbFBPd1loRW1oX1pjdU5JZks0MV9jclNFUmlfSjF4Sm01UVlBenRsbkI4U3RjZXMtSzhPWE1VRC1LVEIzOGJhWDJfTGtFYXhMT2c?oc=5",
           "source": "The Motley Fool",
-          "when": "Sat 2:40 AM",
-          "ts": 1798875601.0
+          "when": "Sat 3:30 AM",
+          "ts": 1798878601.0
         },
         {
-          "title": "Dan Ives Says Microsoft Is The \u2018Most Underrated\u2019 Big Tech Stock, Sees Shares Soaring Over 53% To $700",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVJvekljVHUyaUdWWlRSVFh0NFM1WEdBLXA3d0VxUjhWQVdwS0JpNFZxMEhBZjlWOE5VZUMxb3huaGJ6RmY1Zm9uY3paSXRsSXU3OVRiVHA5OUItZEx4MDE0dFJzVW5mdUFYUUF5bUp0Q3ZWbV9xV1FPREg3N1Y2THVScDh4WVpLaXRwdlNBal9KZm1uQXA5eg?oc=5",
+          "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2x0dElQaGRZVk0yV0ZaR3BNSTk3M1lVMkg4OTZRbzRDV2pPNUFmTGZqZUd4Q1d1WTJ1MUZVZVB2X0RGeXBzZ2NpNGMzWTZKNktFV0JvTDhXb1JkeEVuOU9oMVFrUTNqV3VRV1dLUzVNdVBQNjZHZlZLNnYzUy1KOWxMSUFqWVowbDUzb1JoTQ?oc=5",
           "source": "Yahoo Finance",
-          "when": "Sat 1:33 AM",
-          "ts": 1798871580.0
+          "when": "Sat 2:03 AM",
+          "ts": 1798873380.0
         }
       ]
     },
@@ -410,20 +410,20 @@
           "label": "DeepSeek Flash"
         },
         {
+          "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+          "source": "The Verge",
+          "when": "Fri 11:56 AM",
+          "ts": 1798822607.0,
+          "label": "Claude"
+        },
+        {
           "title": "Meta Muse Charm Is $299, but OpenAI, Apple Lack Prices",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWlfQ2EySElLYW5pVThhUU5jY2tRd1M3T2x4UXVsVVJETHdWU1Z6MFFuVnBITUxtdlA3QUI3TUhfNVk4c0F2RVN1MEN2cDBFYkYzbkZMUkVnMG5rRWI4dURxOFM4a0lPN2dRbmtXUG52cThTSW5mRjV2dVRoV1JoX1hfWjNZZG1hQ1E?oc=5",
           "source": "shattered.io",
           "when": "Fri 10:00 AM",
           "ts": 1798815654.0,
           "label": "Meta Muse"
-        },
-        {
-          "title": "Anthropic's data scandal grows as more tracking tools surface",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
-          "source": "Axios",
-          "when": "Fri 6:36 AM",
-          "ts": 1798803366.0,
-          "label": "Claude"
         },
         {
           "title": "Grok 5 beta ranks fourth in AI tests, behind Anthropic and OpenAI",
@@ -446,14 +446,29 @@
   ],
   "trending": [
     {
-      "symbol": "ZEC.X",
-      "title": "Zcash",
-      "watchlist_count": 13652
+      "symbol": "ETC.X",
+      "title": "Ethereum Classic",
+      "watchlist_count": 47642
     },
     {
-      "symbol": "XLE",
-      "title": "Energy Select Sector SPDR Fund",
-      "watchlist_count": 24968
+      "symbol": "ZEC.X",
+      "title": "Zcash",
+      "watchlist_count": 13655
+    },
+    {
+      "symbol": "USO",
+      "title": "United States Oil Fund",
+      "watchlist_count": 75907
+    },
+    {
+      "symbol": "AGNC",
+      "title": "AGNC Investment Corp",
+      "watchlist_count": 13140
+    },
+    {
+      "symbol": "AG",
+      "title": "First Majestic Silver Corporation",
+      "watchlist_count": 20076
     },
     {
       "symbol": "ICP.X",
@@ -461,49 +476,34 @@
       "watchlist_count": 12399
     },
     {
-      "symbol": "HBAR.X",
-      "title": "Hedera",
-      "watchlist_count": 36399
-    },
-    {
-      "symbol": "PL",
-      "title": "Planet Labs PBC",
-      "watchlist_count": 16700
-    },
-    {
-      "symbol": "USO",
-      "title": "United States Oil Fund",
-      "watchlist_count": 75905
-    },
-    {
-      "symbol": "GBTC",
-      "title": "Grayscale Bitcoin Trust",
-      "watchlist_count": 45707
-    },
-    {
-      "symbol": "AAOI",
-      "title": "Applied Optoelectronics Inc",
-      "watchlist_count": 27791
-    },
-    {
-      "symbol": "AAL",
-      "title": "American Airlines Group Inc",
-      "watchlist_count": 109848
-    },
-    {
-      "symbol": "APLD",
-      "title": "Applied Digital Corporation",
-      "watchlist_count": 49123
-    },
-    {
-      "symbol": "MELANIA.X",
-      "title": "Official Melania Meme",
-      "watchlist_count": 3752
-    },
-    {
       "symbol": "TAO.X",
       "title": "Bittensor",
       "watchlist_count": 3251
+    },
+    {
+      "symbol": "EXK",
+      "title": "Endeavour Silver Corp.",
+      "watchlist_count": 5648
+    },
+    {
+      "symbol": "RBRK",
+      "title": "Rubrik Inc. - Class A",
+      "watchlist_count": 7290
+    },
+    {
+      "symbol": "SOXS",
+      "title": "Direxion Daily Semiconductor Bear 3X ETF",
+      "watchlist_count": 19994
+    },
+    {
+      "symbol": "CIFR",
+      "title": "Cipher Digital Inc.",
+      "watchlist_count": 24866
+    },
+    {
+      "symbol": "BA",
+      "title": "Boeing Co",
+      "watchlist_count": 198313
     }
   ],
   "stocktwits_status": "ok",
